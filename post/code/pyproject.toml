@@ -1,0 +1,22 @@
+[project]
+name = "rag-bake-off"
+version = "0.1.0"
+description = "PageIndex vs standard RAG comparison on Apple 10-K"
+requires-python = ">=3.11"
+dependencies = [
+    "litellm>=1.83",
+    "pymupdf>=1.26",
+    "PyPDF2>=3.0",
+    "pyyaml>=6.0",
+    "openai>=1.40",
+    "pypdf>=4.3",
+    "faiss-cpu>=1.8",
+    "numpy>=1.26",
+    "tiktoken>=0.7",
+    "python-dotenv>=1.0",
+    "tabulate>=0.9",
+    "matplotlib>=3.8",
+    "moviepy>=2.0",
+    "imageio>=2.34",
+    "imageio-ffmpeg>=0.5",
+]

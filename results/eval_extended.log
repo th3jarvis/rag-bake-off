@@ -1,0 +1,80 @@
+=== eval amd/bn_ml ===
+    -> Yes — in the **Customers** section, AMD said **one customer accounted for 16% of consolidated net revenue for FY2022**.
+
+wrote /Users/onyx/rag-bake-off/results/runs_amd_bn_ml.jsonl
+=== eval boeing/bn_ml ===
+    -> Boeing’s effective income tax rate decreased from **14.8% in FY2021** to **(0.6)% in FY2022**. **[Consolidated Results o
+
+wrote /Users/onyx/rag-bake-off/results/runs_boeing_bn_ml.jsonl
+=== eval apple/bn_ml ===
+    -> $364,980 million as of September 28, 2024 (Consolidated Balance Sheets)
+
+wrote /Users/onyx/rag-bake-off/results/runs_apple_bn_ml.jsonl
+=== eval berkshire/bn_ml ===
+    -> $286,472 million at December 31, 2024 vs $129,619 million at December 31, 2023 (Consolidated Balance Sheets)
+
+wrote /Users/onyx/rag-bake-off/results/runs_berkshire_bn_ml.jsonl
+=== eval amd/bn_fs ===
+    -> Not in document.
+
+wrote /Users/onyx/rag-bake-off/results/runs_amd_bn_fs.jsonl
+=== eval boeing/bn_fs ===
+    -> Boeing’s effective income tax rate decreased to **(0.6)% in FY2022** from **14.8% in FY2021**, a decline of **15.4 perce
+
+wrote /Users/onyx/rag-bake-off/results/runs_boeing_bn_fs.jsonl
+=== eval apple/bn_fs ===
+    -> $364,980 million as of September 28, 2024 (Consolidated Balance Sheets).
+
+wrote /Users/onyx/rag-bake-off/results/runs_apple_bn_fs.jsonl
+=== eval berkshire/bn_fs ===
+    -> Short-term investments in U.S. Treasury Bills were **$286.5 billion at December 31, 2024** versus **$129.6 billion at De
+
+wrote /Users/onyx/rag-bake-off/results/runs_berkshire_bn_fs.jsonl
+=== eval amd/bt_ms ===
+    -> Not in document.
+
+wrote /Users/onyx/rag-bake-off/results/runs_amd_bt_ms.jsonl
+=== eval boeing/bt_ms ===
+    -> FY2022’s effective income tax rate was **(0.6)%**, compared with **14.8% in FY2021** — a decrease of **15.4 percentage p
+
+wrote /Users/onyx/rag-bake-off/results/runs_boeing_bt_ms.jsonl
+=== eval apple/bt_ms ===
+    -> $364,980 million for FY2024 (Consolidated Balance Sheets)
+
+wrote /Users/onyx/rag-bake-off/results/runs_apple_bt_ms.jsonl
+=== eval berkshire/bt_ms ===
+    -> Not in document.
+
+wrote /Users/onyx/rag-bake-off/results/runs_berkshire_bt_ms.jsonl
+=== eval amd/bt_fs ===
+    -> Not in document.
+
+wrote /Users/onyx/rag-bake-off/results/runs_amd_bt_fs.jsonl
+=== eval boeing/bt_fs ===
+    -> Boeing’s effective income tax rate decreased to **(0.6)% in FY2022** from **14.8% in FY2021** — a decline of **15.4 perc
+
+wrote /Users/onyx/rag-bake-off/results/runs_boeing_bt_fs.jsonl
+=== eval apple/bt_fs ===
+    -> $364,980 million as of September 28, 2024 (Consolidated Balance Sheets).
+
+wrote /Users/onyx/rag-bake-off/results/runs_apple_bt_fs.jsonl
+=== eval berkshire/bt_fs ===
+    -> Berkshire’s short-term investments in **U.S. Treasury Bills with maturities of three months or less when purchased** wer
+
+wrote /Users/onyx/rag-bake-off/results/runs_berkshire_bt_fs.jsonl
+=== eval amd/bt_fl ===
+    -> Yes. AMD reported customer concentration in FY2022: **one customer accounted for 16% of consolidated net revenue for the
+
+wrote /Users/onyx/rag-bake-off/results/runs_amd_bt_fl.jsonl
+=== eval boeing/bt_fl ===
+    -> Boeing’s effective income tax rate decreased to **(0.6)% in FY2022** from **14.8% in FY2021** — a decline of **15.4 perc
+
+wrote /Users/onyx/rag-bake-off/results/runs_boeing_bt_fl.jsonl
+=== eval apple/bt_fl ===
+    -> $364,980 million as of September 28, 2024 (Consolidated Balance Sheets).
+
+wrote /Users/onyx/rag-bake-off/results/runs_apple_bt_fl.jsonl
+=== eval berkshire/bt_fl ===
+    -> Berkshire’s short-term investments in U.S. Treasury Bills were **$286,472 million at December 31, 2024** versus **$129,6
+
+wrote /Users/onyx/rag-bake-off/results/runs_berkshire_bt_fl.jsonl

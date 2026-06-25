@@ -1,0 +1,374 @@
+[apple/tuned] loaded baseline index (241 chunks), 25 questions
+
+[1/25] L1 (lookup): What was Apple's total net sales for fiscal year 2024?
+  Baseline:  1619ms, $0.0029, chunks=[54, 76, 55, 77, 66, 58, 56, 75]
+    -> $391,035 million for FY2024 (Consolidated Statements of Operations)
+
+[2/25] L2 (lookup): What was Apple's net income in fiscal year 2024?
+  Baseline:  662ms, $0.0030, chunks=[54, 77, 58, 66, 68, 87, 67, 86]
+    -> $93,736 million for FY2024 (Consolidated Statements of Operations)
+
+[3/25] L3 (lookup): Where is Apple's corporate headquarters located?
+  Baseline:  761ms, $0.0027, chunks=[229, 47, 0, 6, 122, 98, 5, 127]
+    -> Cupertino, California (Item 2. Properties)
+
+[4/25] L4 (lookup): As of October 18, 2024, how many shareholders of record did Apple report?
+  Baseline:  1370ms, $0.0028, chunks=[50, 68, 69, 70, 94, 77, 127, 71]
+    -> 23,301 shareholders of record as of October 18, 2024 (Item 5. Market for Registrant’s Common Equity, Related Stockholder
+
+[5/25] L5 (lookup): What was the size of the new share repurchase program Apple authorized in May 2024?
+  Baseline:  913ms, $0.0031, chunks=[51, 50, 94, 60, 70, 68, 58, 77]
+    -> $110 billion for May 2024 (Capital Return Program)
+
+[6/25] L6 (lookup): What is Apple's quarterly cash dividend per share as of fiscal year-end 2024?
+  Baseline:  1640ms, $0.0032, chunks=[71, 77, 70, 94, 60, 58, 54, 50]
+    -> $0.25 per share for FY2024 (Capital Return Program)
+
+[7/25] L7 (lookup): How does the 10-K describe Apple Intelligence?
+  Baseline:  1239ms, $0.0030, chunks=[14, 5, 6, 12, 47, 4, 45, 7]
+    -> Not in document.
+
+[8/25] L8 (lookup): Who has overall responsibility at Apple for managing cybersecurity risks?
+  Baseline:  1319ms, $0.0031, chunks=[46, 45, 14, 232, 47, 233, 109, 42]
+    -> The Company’s management, led by its Head of Corporate Information Security, has overall responsibility for managing cyb
+
+[9/25] M1 (multi_section): What major antitrust actions in the U.S. and EU did Apple disclose in fiscal 2024, and what is at stake in each?
+  Baseline:  1790ms, $0.0037, chunks=[48, 47, 38, 37, 98, 33, 84, 60]
+    -> In **Item 3. Legal Proceedings**, Apple disclosed:
+
+- **U.S. antitrust actions:** The DOJ filed a lawsuit on March 21, 2
+
+[10/25] M2 (multi_section): How did Greater China and Japan segment net sales perform in 2024 vs 2023, and what drove the difference?
+  Baseline:  1482ms, $0.0026, chunks=[54, 55, 100, 101, 99, 76, 56, 57]
+    -> Greater China net sales decreased to $66,952 million for FY2024 from $72,559 million for FY2023, driven primarily by low
+
+[11/25] M3 (multi_section): How did R&D and SG&A operating expenses change in 2024 vs 2023, and what drove the changes?
+  Baseline:  1199ms, $0.0031, chunks=[57, 56, 54, 58, 55, 100, 77, 97]
+    -> R&D expense increased to $31,370 million in 2024 from $29,915 million in 2023, driven primarily by increases in headcoun
+
+[12/25] M4 (multi_section): What risks does Apple disclose specifically related to artificial intelligence and machine learning?
+  Baseline:  1065ms, $0.0032, chunks=[39, 14, 32, 35, 45, 36, 42, 23]
+    -> The introduction of new and complex technologies, such as artificial intelligence features, can increase safety risks, i
+
+[13/25] M5 (multi_section): What new hardware products did Apple announce in the fourth quarter of fiscal 2024?
+  Baseline:  1703ms, $0.0033, chunks=[52, 55, 6, 7, 54, 77, 75, 98]
+    -> Fourth Quarter 2024: iPhone 16, iPhone 16 Plus, iPhone 16 Pro and iPhone 16 Pro Max; Apple Watch Series 10; and AirPods 
+
+[14/25] M6 (multi_section): What drove the year-over-year growth in Services revenue in fiscal 2024?
+  Baseline:  949ms, $0.0027, chunks=[55, 75, 56, 76, 54, 52, 57, 77]
+    -> Higher net sales from advertising, the App Store, and cloud services drove the year-over-year growth in Services revenue
+
+[15/25] M7 (multi_section): Why was Apple's effective tax rate in fiscal 2024 higher than in 2023?
+  Baseline:  1693ms, $0.0030, chunks=[87, 88, 86, 58, 44, 54, 60, 89]
+    -> The effective tax rate in fiscal 2024 was higher than in 2023 primarily due to a one-time income tax charge of $10.2 bil
+
+[16/25] M8 (multi_section): Describe Apple's State Aid Decision tax obligation and how it was funded as of fiscal year-end 2024.
+  Baseline:  1161ms, $0.0032, chunks=[60, 86, 84, 58, 87, 85, 88, 89]
+    -> The State Aid Decision tax obligation was €14.2 billion, or $15.8 billion, payable to Ireland as of September 28, 2024, 
+
+[17/25] M9 (multi_section): What new accounting standards updates will Apple adopt, and when?
+  Baseline:  1015ms, $0.0033, chunks=[60, 73, 61, 77, 94, 90, 84, 67]
+    -> ASU 2023-09 in its fourth quarter of 2026 using a prospective transition method; ASU 2023-07 in its fourth quarter of 20
+
+[18/25] M10 (multi_section): How does Apple measure foreign exchange risk on its derivative positions, and what is the disclosed maximum one-day loss?
+  Baseline:  1183ms, $0.0028, chunks=[64, 63, 82, 81, 42, 65, 16, 98]
+    -> Item 7A. Quantitative and Qualitative Disclosures About Market Risk: Apple applies a value-at-risk (VAR) model to its fo
+
+[19/25] N1 (numeric_table): What were iPhone net sales in fiscal 2024, and how did they compare to fiscal 2023?
+  Baseline:  929ms, $0.0030, chunks=[54, 55, 76, 77, 75, 56, 58, 66]
+    -> $201,183 million for FY2024, compared with $200,583 million in FY2023; iPhone net sales were relatively flat year over y
+
+[20/25] N2 (numeric_table): What were Services net sales in fiscal 2024 and fiscal 2023?
+  Baseline:  874ms, $0.0027, chunks=[76, 55, 75, 54, 56, 66, 77, 57]
+    -> Services net sales were $96,169 million for FY2024 and $85,200 million for FY2023. (Products and Services Performance)
+
+[21/25] N3 (numeric_table): What was Apple's total cost of sales in fiscal 2024 vs fiscal 2023?
+  Baseline:  819ms, $0.0027, chunks=[54, 56, 58, 76, 55, 77, 66, 57]
+    -> $210,352 million for FY2024 vs $214,137 million for FY2023 (Consolidated Statements of Operations)
+
+[22/25] N4 (numeric_table): What was the Products gross margin percentage for fiscal years 2024, 2023, and 2022?
+  Baseline:  921ms, $0.0029, chunks=[56, 54, 55, 66, 57, 52, 77, 87]
+    -> Products gross margin percentage was 37.2% for FY2024, 36.5% for FY2023, and 36.3% for FY2022 (Gross Margin).
+
+[23/25] N5 (numeric_table): What was Apple's diluted earnings per share in fiscal 2024 and fiscal 2023?
+  Baseline:  730ms, $0.0032, chunks=[77, 67, 70, 54, 71, 68, 94, 66]
+    -> $6.08 for FY2024 and $6.13 for FY2023 (Note 3 – Earnings Per Share)
+
+[24/25] N6 (numeric_table): What was cash generated by operating activities in fiscal 2024?
+  Baseline:  637ms, $0.0029, chunks=[71, 72, 54, 58, 77, 66, 73, 76]
+    -> $118,254 million for FY2024 (Consolidated Statements of Cash Flows)
+
+[25/25] N7 (numeric_table): What were Apple's total assets as of September 28, 2024?
+  Baseline:  1088ms, $0.0030, chunks=[68, 77, 84, 101, 70, 58, 88, 102]
+    -> $364,980 million as of September 28, 2024 (Consolidated Balance Sheets)
+
+wrote /Users/onyx/rag-bake-off/results/runs_apple_tuned.jsonl
+[berkshire/tuned] loaded baseline index (324 chunks), 15 questions
+
+[1/15] BL1 (lookup): Who are Berkshire Hathaway's named executive officers per the 2024 10-K, and what is each one's role?
+  Baseline:  1374ms, $0.0027, chunks=[322, 321, 113, 315, 1, 317, 316, 36]
+    -> Warren E. Buffett — Chairman and Chief Executive Officer; Gregory E. Abel — Vice Chairman – Non-Insurance Operations; Aj
+
+[2/15] BL2 (lookup): When did Berkshire last declare a cash dividend?
+  Baseline:  790ms, $0.0032, chunks=[115, 309, 308, 8, 10, 114, 31, 169]
+    -> January 3, 1967 (Dividends)
+
+[3/15] BL3 (lookup): What is the minimum cash and Treasury holdings threshold below which Berkshire will not repurchase its common stock?
+  Baseline:  784ms, $0.0029, chunks=[273, 272, 274, 271, 169, 115, 220, 114]
+    -> $30 billion for FY2024 (section: Management’s Discussion and Analysis)
+
+[4/15] BL4 (lookup): What were Berkshire Hathaway's total revenues for the year ended December 31, 2024?
+  Baseline:  1074ms, $0.0029, chunks=[194, 274, 161, 0, 145, 117, 309, 169]
+    -> $371,433 million for FY2024 (Consolidated Statements of Earnings)
+
+[5/15] BL5 (lookup): What was the year-end 2024 aggregate market value of Berkshire's five Japanese trading-company investments, and what was the cost basis?
+  Baseline:  1038ms, $0.0030, chunks=[20, 309, 220, 19, 274, 219, 169, 168]
+    -> $23.5 billion aggregate market value and $13.8 billion cost basis for FY2024 (section: “Berkshire Increases its Japanese
+
+[6/15] BM1 (multi_section): What insurance subsidiaries make up Berkshire's underwriting business, and what is the long-term underwriting goal?
+  Baseline:  1668ms, $0.0033, chunks=[41, 42, 45, 120, 124, 49, 44, 123]
+    -> Berkshire’s underwriting business includes GEICO, Berkshire Hathaway Primary Group, and Berkshire Hathaway Reinsurance G
+
+[7/15] BM2 (multi_section): How did GEICO's underwriting earnings change in 2024 vs 2023, and what were the main drivers?
+  Baseline:  1300ms, $0.0032, chunks=[122, 121, 118, 120, 117, 129, 123, 130]
+    -> GEICO’s pre-tax underwriting earnings increased to **$7,813 million in 2024 from $3,635 million in 2023**. The increase 
+
+[8/15] BM3 (multi_section): What significant catastrophe events affected Berkshire's 2024 insurance results, and what subsequent event is disclosed?
+  Baseline:  1434ms, $0.0032, chunks=[119, 117, 41, 131, 39, 101, 126, 120]
+    -> Hurricanes Milton and Helene affected Berkshire’s 2024 insurance results, and the subsequent event disclosed is the Janu
+
+[9/15] BM4 (multi_section): How does Berkshire govern cybersecurity risk at both the holding-company and subsidiary level?
+  Baseline:  1395ms, $0.0031, chunks=[106, 105, 107, 98, 97, 36, 101, 39]
+    -> The Audit Committee of Berkshire’s Board oversees Berkshire’s cybersecurity risk management program at the holding-compa
+
+[10/15] BM5 (multi_section): What does the 2024 chairman's letter disclose about the five Japanese trading-company investments and the matched yen-denominated borrowings?
+  Baseline:  1967ms, $0.0028, chunks=[20, 19, 21, 259, 309, 185, 170, 169]
+    -> The 2024 chairman’s letter says Berkshire’s holdings in the five Japanese companies are for the very long term, with own
+
+[11/15] BM6 (multi_section): What regulatory and coal-revenue exposures does Berkshire disclose for BNSF?
+  Baseline:  1789ms, $0.0036, chunks=[104, 50, 52, 135, 53, 292, 105, 137]
+    -> BNSF is exposed to federal, state, local and Canadian rail regulations, including STB, DOT, OSHA and EPA jurisdiction, a
+
+[12/15] BN1 (numeric_table): What were GEICO's pre-tax underwriting earnings in 2024?
+  Baseline:  991ms, $0.0032, chunks=[121, 122, 120, 118, 117, 174, 129, 285]
+    -> $7,813 million for 2024 (Management’s Discussion and Analysis, Insurance—Underwriting, GEICO)
+
+[13/15] BN2 (numeric_table): What were Berkshire Hathaway's total assets as of December 31, 2024?
+  Baseline:  1122ms, $0.0032, chunks=[192, 193, 169, 220, 309, 170, 198, 194]
+    -> $1,153,881 million as of December 31, 2024 (Consolidated Balance Sheets)
+
+[14/15] BN3 (numeric_table): What was net earnings attributable to Berkshire shareholders in 2024 (and how did it compare with 2023)?
+  Baseline:  1023ms, $0.0032, chunks=[117, 194, 196, 169, 168, 143, 141, 308]
+    -> $88,995 million for 2024, compared with $96,223 million for 2023 (Results of Operations).
+
+[15/15] BN4 (numeric_table): What were Berkshire's short-term investments in U.S. Treasury Bills at December 31, 2024 vs December 31, 2023?
+  Baseline:  877ms, $0.0031, chunks=[220, 193, 170, 169, 198, 309, 192, 259]
+    -> $286,472 million at December 31, 2024 vs $129,619 million at December 31, 2023 (Consolidated Balance Sheets)
+
+wrote /Users/onyx/rag-bake-off/results/runs_berkshire_tuned.jsonl
+[boeing/small] loaded baseline index (158 chunks), tree, 7 questions
+
+[1/7] FB00517 (multi_section): Are there any product categories / service categories that represent more than 20% of Boeing's revenue for FY2022?
+  PageIndex: 3969ms, $0.0485, nodes=['0132', '0075', '0070']
+    -> Yes. No single product or service category exceeds 20% of Boeing’s FY2022 revenue; the largest disclosed categories are 
+  Baseline:  1062ms, $0.0033, chunks=[21, 2, 22, 56, 28]
+    -> Yes — Commercial Airplanes represented 39% of total company revenues in FY2022, which is more than 20% (Segment Results 
+
+[2/7] FB01091 (lookup): Has Boeing reported any materially important ongoing legal battles from FY2022?
+  PageIndex: 3179ms, $0.0497, nodes=['0131', '0117']
+    -> Yes. In **Note 21 – Legal Proceedings**, Boeing says multiple legal actions remain pending from the 737 MAX accidents, a
+  Baseline:  1946ms, $0.0033, chunks=[101, 11, 16, 41, 9]
+    -> Yes. In **Note 21 – Legal Proceedings**, Boeing says various legal proceedings, claims, and investigations were pending,
+
+[3/7] FB00678 (multi_section): Does Boeing have an improving gross margin profile as of FY2022? If gross margin is not a useful metric for a company like this, then state that and explain why.
+  PageIndex: 2525ms, $0.0482, nodes=['0070', '0075', '0026']
+    -> Not in document.
+  Baseline:  935ms, $0.0032, chunks=[57, 21, 22, 56, 52]
+    -> Not in document.
+
+[4/7] FB01290 (multi_section): Who are the primary customers of Boeing as of FY2022?
+  PageIndex: 3372ms, $0.0478, nodes=['0132', '0133', '0134']
+    -> Boeing’s primary customers as of FY2022 were the commercial airline industry worldwide for BCA, the U.S. government for 
+  Baseline:  1047ms, $0.0033, chunks=[21, 2, 11, 1, 56]
+    -> Commercial airline customers worldwide and defense customers worldwide, including U.S. and non-U.S. customers (Section: 
+
+[5/7] FB00464 (multi_section): Is Boeing's business subject to cyclicality?
+  PageIndex: 3610ms, $0.0553, nodes=['0001', '0002']
+    -> Yes. Boeing states that “historically, the airline industry has been cyclical and very competitive,” which affects deman
+  Baseline:  882ms, $0.0033, chunks=[21, 11, 9, 7, 6]
+    -> Yes. Boeing states that “the airline industry has been cyclical and very competitive” and that market conditions signifi
+
+[6/7] FB00494 (multi_section): What production rate changes is Boeing forecasting for FY2023?
+  PageIndex: 3190ms, $0.0501, nodes=['0028', '0026', '0027']
+    -> 737: further gradual production rate increases; 787: gradually return to 5 per month in 2023; 777/777X: production pause
+  Baseline:  1181ms, $0.0034, chunks=[8, 34, 32, 31, 21]
+    -> The 737 program is expected to **gradually increase production rates** based on **market demand and supply chain capacit
+
+[7/7] FB00585 (multi_section): How does Boeing's effective tax rate in FY2022 compare to FY2021?
+  PageIndex: 2605ms, $0.0460, nodes=['0014']
+    -> Boeing’s effective income tax rate decreased from **14.8% in FY2021** to **(0.6)% in FY2022**. [Consolidated Results of 
+  Baseline:  1225ms, $0.0034, chunks=[25, 56, 41, 22, 52]
+    -> Boeing’s effective income tax rate in FY2022 was **(0.6)%**, compared with **14.8% in FY2021** — a decrease of **15.4 pe
+
+wrote /Users/onyx/rag-bake-off/results/runs_boeing_small.jsonl
+[boeing/large] loaded baseline index (158 chunks), 7 questions
+
+[1/7] FB00517 (multi_section): Are there any product categories / service categories that represent more than 20% of Boeing's revenue for FY2022?
+  Baseline:  3347ms, $0.0117, chunks=[21, 2, 28, 22, 37]
+    -> Yes. All three major segments exceeded 20% of FY2022 revenue: Commercial Airplanes was **39% of total company revenues f
+
+[2/7] FB01091 (lookup): Has Boeing reported any materially important ongoing legal battles from FY2022?
+  Baseline:  2786ms, $0.0124, chunks=[27, 101, 102, 5, 4]
+    -> Yes. In **Note 21 – Legal Proceedings**, Boeing says that, **except as described below**, legal matters are not expected
+
+[3/7] FB00678 (multi_section): Does Boeing have an improving gross margin profile as of FY2022? If gross margin is not a useful metric for a company like this, then state that and explain why.
+  Baseline:  3655ms, $0.0138, chunks=[21, 22, 29, 28, 39]
+    -> Gross margin is **not a useful metric here based on the provided context**. The document reports **operating margins**, 
+
+[4/7] FB01290 (multi_section): Who are the primary customers of Boeing as of FY2022?
+  Baseline:  2414ms, $0.0116, chunks=[21, 2, 22, 103, 28]
+    -> Boeing’s primary customers in FY2022 were the **commercial airline industry worldwide** and the **U.S. government**. Com
+
+[5/7] FB00464 (multi_section): Is Boeing's business subject to cyclicality?
+  Baseline:  1577ms, $0.0110, chunks=[21, 7, 6, 5, 9]
+    -> Yes. Boeing says in the **Risk Factors** section that “**Historically, the airline industry has been cyclical**,” which 
+
+[6/7] FB00494 (multi_section): What production rate changes is Boeing forecasting for FY2023?
+  Baseline:  2559ms, $0.0122, chunks=[32, 33, 21, 31, 8]
+    -> Boeing forecasts these FY2023 production rate changes:
+
+- **737:** further **gradual production rate increases** from **
+
+[7/7] FB00585 (multi_section): How does Boeing's effective tax rate in FY2022 compare to FY2021?
+  Baseline:  1436ms, $0.0111, chunks=[71, 72, 22, 25, 26]
+    -> Boeing’s effective income tax rate decreased to **(0.6)% in FY2022 from 14.8% in FY2021**. Section: **Consolidated Resul
+
+wrote /Users/onyx/rag-bake-off/results/runs_boeing_large.jsonl
+[boeing/tuned] loaded baseline index (328 chunks), 7 questions
+
+[1/7] FB00517 (multi_section): Are there any product categories / service categories that represent more than 20% of Boeing's revenue for FY2022?
+  Baseline:  1346ms, $0.0029, chunks=[53, 69, 4, 44, 74, 209, 45, 57]
+    -> Yes — Commercial Airplanes represented 39% of total company revenues in FY2022, which is more than 20% (Results of Opera
+
+[2/7] FB01091 (lookup): Has Boeing reported any materially important ongoing legal battles from FY2022?
+  Baseline:  1180ms, $0.0034, chunks=[205, 53, 31, 12, 44, 69, 59, 71]
+    -> Yes. Boeing says it is involved in “a number of litigation matters,” and that adverse resolution could have a material i
+
+[3/7] FB00678 (multi_section): Does Boeing have an improving gross margin profile as of FY2022? If gross margin is not a useful metric for a company like this, then state that and explain why.
+  Baseline:  831ms, $0.0025, chunks=[96, 44, 57, 53, 47, 97, 45, 74]
+    -> Not in document.
+
+[4/7] FB01290 (multi_section): Who are the primary customers of Boeing as of FY2022?
+  Baseline:  1119ms, $0.0032, chunks=[69, 53, 44, 9, 55, 43, 209, 41]
+    -> Commercial airlines and government customers, including the U.S. government and non-U.S. governments, as described in th
+
+[5/7] FB00464 (multi_section): Is Boeing's business subject to cyclicality?
+  Baseline:  1310ms, $0.0033, chunks=[43, 16, 12, 15, 18, 41, 42, 55]
+    -> Yes. Boeing says its commercial aircraft business is affected by economic fluctuations and that “macroeconomic, industry
+
+[6/7] FB00494 (multi_section): What production rate changes is Boeing forecasting for FY2023?
+  Baseline:  1124ms, $0.0031, chunks=[17, 64, 62, 61, 65, 63, 53, 42]
+    -> The 787 program is expected to gradually increase to 5 per month in 2023, the 777X production pause is expected to resum
+
+[7/7] FB00585 (multi_section): How does Boeing's effective tax rate in FY2022 compare to FY2021?
+  Baseline:  1126ms, $0.0027, chunks=[50, 146, 143, 57, 47, 45, 44, 82]
+    -> Boeing’s effective income tax rate decreased from **14.8% in FY2021** to **(0.6)% in FY2022**. **[Section: Consolidated 
+
+wrote /Users/onyx/rag-bake-off/results/runs_boeing_tuned.jsonl
+[amd/small] loaded baseline index (120 chunks), 7 questions
+
+[1/7] FB00222 (multi_section): Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.
+  Baseline:  879ms, $0.0032, chunks=[47, 48, 49, 51, 110]
+    -> Not in document.
+
+[2/7] FB00995 (lookup): What are the major products and services that AMD sells as of FY22?
+  Baseline:  1631ms, $0.0033, chunks=[4, 50, 3, 11, 49]
+    -> AMD sells CPUs, GPUs, DPUs, FPGAs, Adaptive SoCs, APUs, chipsets, semi-custom SoC products, development services, and em
+
+[3/7] FB01198 (lookup): What drove revenue change as of the FY22 for AMD?
+  Baseline:  1128ms, $0.0034, chunks=[49, 48, 50, 15, 4]
+    -> The revenue increase was driven by a 64% increase in Data Center segment revenue, a 21% increase in Gaming segment reven
+
+[4/7] FB00917 (multi_section): What drove operating margin change as of the FY22 for AMD? If operating margin is not a useful metric for a company like this, then please state that and explain why.
+  Baseline:  647ms, $0.0032, chunks=[48, 49, 3, 47, 2]
+    -> Not in document.
+
+[5/7] FB01279 (numeric_table): Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for AMD in FY22?
+  Baseline:  988ms, $0.0033, chunks=[49, 48, 64, 61, 47]
+    -> Operating activities brought in the most cash flow in FY22: **$3,565 million for FY2022** (Consolidated Statements of Ca
+
+[6/7] FB00563 (multi_section): From FY21 to FY22, excluding Embedded, in which AMD reporting segment did sales proportionally increase the most?
+  Baseline:  909ms, $0.0032, chunks=[5, 74, 49, 8, 48]
+    -> Embedded segment, from the Overview section.
+
+[7/7] FB00757 (multi_section): Did AMD report customer concentration in FY22?
+  Baseline:  728ms, $0.0031, chunks=[49, 48, 4, 15, 3]
+    -> Not in document.
+
+wrote /Users/onyx/rag-bake-off/results/runs_amd_small.jsonl
+[amd/large] loaded baseline index (120 chunks), 7 questions
+
+[1/7] FB00222 (multi_section): Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.
+  Baseline:  2577ms, $0.0121, chunks=[49, 65, 50, 62, 63]
+    -> Yes. AMD’s quick ratio for FY2022 was about **1.57x for FY2022** based on **cash and cash equivalents ($4,835 million) +
+
+[2/7] FB00995 (lookup): What are the major products and services that AMD sells as of FY22?
+  Baseline:  4830ms, $0.0151, chunks=[7, 8, 6, 11, 50]
+    -> As of FY2022, AMD’s major products and services include:
+
+- **Client processors and chipsets**: AMD Ryzen, Ryzen PRO, Ry
+
+[3/7] FB01198 (lookup): What drove revenue change as of the FY22 for AMD?
+  Baseline:  2132ms, $0.0123, chunks=[56, 55, 50, 49, 74]
+    -> AMD’s FY2022 revenue increase was driven by:
+- **Data Center**: higher sales of **EPYC server processors** (+64%)
+- **Ga
+
+[4/7] FB00917 (multi_section): What drove operating margin change as of the FY22 for AMD? If operating margin is not a useful metric for a company like this, then please state that and explain why.
+  Baseline:  4060ms, $0.0139, chunks=[56, 55, 49, 48, 50]
+    -> AMD’s operating margin worsened in FY2022. Using total operating income over net revenue, it fell to about **5.4% for FY
+
+[5/7] FB01279 (numeric_table): Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for AMD in FY22?
+  Baseline:  1743ms, $0.0114, chunks=[64, 49, 50, 59, 65]
+    -> Operating activities brought in the most cash flow for FY2022: **$3,565 million for FY2022**, versus **$1,999 million fr
+
+[6/7] FB00563 (multi_section): From FY21 to FY22, excluding Embedded, in which AMD reporting segment did sales proportionally increase the most?
+  Baseline:  2077ms, $0.0110, chunks=[8, 5, 55, 74, 56]
+    -> Data Center, with a 64% increase from FY2021 to FY2022. Gaming increased 21%, while Client decreased 10% (Results of Ope
+
+[7/7] FB00757 (multi_section): Did AMD report customer concentration in FY22?
+  Baseline:  1570ms, $0.0110, chunks=[11, 50, 49, 12, 4]
+    -> Yes. AMD reported customer concentration in FY2022: one customer accounted for 16% of consolidated net revenue for the y
+
+wrote /Users/onyx/rag-bake-off/results/runs_amd_large.jsonl
+[amd/tuned] loaded baseline index (245 chunks), 7 questions
+
+[1/7] FB00222 (multi_section): Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.
+  Baseline:  858ms, $0.0027, chunks=[130, 97, 116, 6, 128, 98, 101, 83]
+    -> Not in document.
+
+[2/7] FB00995 (lookup): What are the major products and services that AMD sells as of FY22?
+  Baseline:  894ms, $0.0031, chunks=[17, 24, 101, 20, 12, 102, 31, 99]
+    -> AMD sells client processors, graphics products, server microprocessors, embedded processors, FPGAs, adaptive SoCs, compu
+
+[3/7] FB01198 (lookup): What drove revenue change as of the FY22 for AMD?
+  Baseline:  1036ms, $0.0029, chunks=[99, 110, 111, 101, 12, 112, 102, 98]
+    -> The revenue increase was driven by higher Data Center revenue from EPYC server processors, higher Gaming revenue from se
+
+[4/7] FB00917 (multi_section): What drove operating margin change as of the FY22 for AMD? If operating margin is not a useful metric for a company like this, then please state that and explain why.
+  Baseline:  1180ms, $0.0029, chunks=[111, 99, 112, 110, 113, 98, 97, 101]
+    -> Operating margin change is **not directly discussed** in the provided context. The document instead explains that **oper
+
+[5/7] FB01279 (numeric_table): Among operations, investing, and financing activities, which brought in the most (or lost the least) cash flow for AMD in FY22?
+  Baseline:  706ms, $0.0028, chunks=[128, 118, 130, 99, 119, 101, 111, 110]
+    -> Operating activities brought in the most cash flow in FY22: **$3,565 million for FY2022** (Consolidated Statements of Ca
+
+[6/7] FB00563 (multi_section): From FY21 to FY22, excluding Embedded, in which AMD reporting segment did sales proportionally increase the most?
+  Baseline:  810ms, $0.0029, chunks=[110, 12, 20, 147, 99, 102, 112, 148]
+    -> Data Center, with sales increasing from $3,694 million in FY21 to $6,043 million in FY22, a 64% increase for FY2022 (Res
+
+[7/7] FB00757 (multi_section): Did AMD report customer concentration in FY22?
+  Baseline:  883ms, $0.0027, chunks=[101, 43, 99, 31, 98, 26, 7, 53]
+    -> Yes. AMD reported that one customer accounted for 16% of consolidated net revenue for FY2022, and noted that the loss of
+
+wrote /Users/onyx/rag-bake-off/results/runs_amd_tuned.jsonl

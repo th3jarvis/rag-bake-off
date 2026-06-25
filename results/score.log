@@ -1,0 +1,29 @@
+loaded 50 runs
+  judged 10/50
+  judged 20/50
+  judged 30/50
+  judged 40/50
+  judged 50/50
+judging cost: $0.0034
+
+| Metric                 | PageIndex    | Baseline RAG   |
+|------------------------|--------------|----------------|
+| Accuracy (overall)     | 25/25 (100%) | 22/25 (88%)    |
+| · lookup               | 8/8          | 7/8            |
+| · multi_section        | 10/10        | 9/10           |
+| · numeric_table        | 7/7          | 6/7            |
+| Faithfulness           | 100%         | 96%            |
+| Avg latency / Q (ms)   | 7154         | 1828           |
+| Median latency (ms)    | 5637         | 1450           |
+| Eval prompt tokens     | 800,393      | 103,959        |
+| Eval completion tokens | 2,224        | 1,232          |
+| Eval embed tokens      | 0            | 441            |
+| Total eval cost (USD)  | $0.1214      | $0.0164        |
+
+Disagreements (one wins, one loses):
+| Q   | bucket        | winner    | question                                                     |
+|-----|---------------|-----------|--------------------------------------------------------------|
+| L7  | lookup        | PageIndex | How does the 10-K describe Apple Intelligence?               |
+| M10 | multi_section | PageIndex | How does Apple measure foreign exchange risk on its derivati |
+| N5  | numeric_table | PageIndex | What was Apple's diluted earnings per share in fiscal 2024 a |
+wrote /Users/onyx/rag-bake-off/results/comparison.md

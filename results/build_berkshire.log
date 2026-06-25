@@ -1,0 +1,70 @@
+[92m14:25:28 - LiteLLM:ERROR[0m: logging_worker.py:103 - LoggingWorker error: 
+Traceback (most recent call last):
+  File "/Users/onyx/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/onyx/rag-bake-off/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/logging_worker.py", line 98, in _process_log_task
+    await asyncio.wait_for(
+    ...<2 lines>...
+    )
+  File "/Users/onyx/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/tasks.py", line 506, in wait_for
+    async with timeouts.timeout(timeout):
+               ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/onyx/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/timeouts.py", line 116, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+doc: berkshire
+PDF: /Users/onyx/rag-bake-off/data/brk-ar2024.pdf (1809 KB)
+[PageIndex] building tree (gpt-4o-2024-11-20, 2-4 min)...
+Parsing PDF...
+start find_toc_pages
+toc found
+start detect_page_index
+index found
+process_toc_with_page_numbers
+start_index: 1
+start toc_transformer
+start toc_index_extractor
+Document validation: 150 pages, max allowed index: 150
+start verify_toc
+process_toc_no_page_numbers
+start_index: 1
+start toc_transformer
+divide page_list to groups 8
+Document validation: 150 pages, max allowed index: 150
+start verify_toc
+check all items
+accuracy: 100.00%
+large node: Preface start_index: 1 end_index: 135 token_num: 123980
+process_no_toc
+start_index: 1
+divide page_list to groups 8
+start generate_toc_init
+start generate_toc_continue
+start generate_toc_continue
+start generate_toc_continue
+start generate_toc_continue
+start generate_toc_continue
+start generate_toc_continue
+start generate_toc_continue
+Document validation: 135 pages, max allowed index: 135
+start verify_toc
+check all items
+accuracy: 85.80%
+start fix_incorrect_toc
+Fixing 23 incorrect results
+start fix_incorrect_toc with 23 incorrect results
+Fixing 22 incorrect results
+start fix_incorrect_toc with 22 incorrect results
+Fixing 21 incorrect results
+start fix_incorrect_toc with 21 incorrect results
+[PageIndex] built in 177s -> pageindex_tree_berkshire.json
+[PageIndex] tree nodes: 167
+[Baseline] extracting + chunking + embedding...
+[Baseline] built 175 chunks in 5.8s, $0.0028 (139845 tokens)
+Done.

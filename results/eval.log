@@ -1,0 +1,157 @@
+loaded PageIndex tree + baseline index (130 chunks)
+
+[1/25] L1 (lookup): What was Apple's total net sales for fiscal year 2024?
+  PageIndex: 15297ms, $0.0059, nodes=['0004', '0005']
+    -> $391,035 million for FY2024. (Section: Item 8. Financial Statements and Supplementary Data)
+  Baseline:  1772ms, $0.0006, chunks=[28, 40, 29, 30, 54]
+    -> $391,035 million for FY2024. (Section: Segment Operating Performance)
+
+[2/25] L2 (lookup): What was Apple's net income in fiscal year 2024?
+  PageIndex: 3426ms, $0.0059, nodes=['0004', '0005']
+    -> Apple's net income in fiscal year 2024 was $93,736 million. (Section: Item 8. Financial Statements and Supplementary Dat
+  Baseline:  1843ms, $0.0006, chunks=[40, 28, 30, 29, 38]
+    -> $93,736 million for FY2024.
+
+[3/25] L3 (lookup): Where is Apple's corporate headquarters located?
+  PageIndex: 7544ms, $0.0030, nodes=['0001']
+    -> Apple’s headquarters is located in Cupertino, California. (Item 2. Properties)
+  Baseline:  906ms, $0.0006, chunks=[3, 6, 38, 123, 0]
+    -> Apple's corporate headquarters is located at One Apple Park Way, Cupertino, California 95014. (Section: chunk 0 | pages 
+
+[4/25] L4 (lookup): As of October 18, 2024, how many shareholders of record did Apple report?
+  PageIndex: 3254ms, $0.0031, nodes=['0002', '0003']
+    -> 23,301 shareholders of record. (Item 5. Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Pu
+  Baseline:  1009ms, $0.0006, chunks=[27, 36, 0, 1, 26]
+    -> 23,301 shareholders of record. (Holders)
+
+[5/25] L5 (lookup): What was the size of the new share repurchase program Apple authorized in May 2024?
+  PageIndex: 11617ms, $0.0031, nodes=['0002', '0003']
+    -> $110 billion for the share repurchase program authorized on May 2, 2024 (Section: Item 5).
+  Baseline:  1543ms, $0.0006, chunks=[27, 50, 51, 32, 26]
+    -> $110 billion for the new share repurchase program authorized in May 2024 (Section: Capital Return Program).
+
+[6/25] L6 (lookup): What is Apple's quarterly cash dividend per share as of fiscal year-end 2024?
+  PageIndex: 19927ms, $0.0059, nodes=['0004', '0005']
+    -> $0.25 per share. (Section: Capital Return Program)
+  Baseline:  1503ms, $0.0006, chunks=[27, 36, 32, 38, 37]
+    -> $0.25 per share. (Capital Return Program)
+
+[7/25] L7 (lookup): How does the 10-K describe Apple Intelligence?
+  PageIndex: 11086ms, $0.0035, nodes=['0004']
+    -> Apple Intelligence™ is described as a personal intelligence system that uses generative models (Section: Product, Servic
+  Baseline:  1046ms, $0.0006, chunks=[2, 6, 5, 3, 38]
+    -> Not in document.
+
+[8/25] L8 (lookup): Who has overall responsibility at Apple for managing cybersecurity risks?
+  PageIndex: 10062ms, $0.0055, nodes=['0000', '00011']
+    -> The Head of Corporate Information Security has overall responsibility at Apple for managing cybersecurity risks. (Item 1
+  Baseline:  1005ms, $0.0006, chunks=[24, 25, 17, 56, 16]
+    -> The Head of Corporate Information Security has overall responsibility at Apple for managing cybersecurity risks. (Item 1
+
+[9/25] M1 (multi_section): What major antitrust actions in the U.S. and EU did Apple disclose in fiscal 2024, and what is at stake in each?
+  PageIndex: 4690ms, $0.0031, nodes=['0001']
+    -> In fiscal 2024, Apple disclosed two major antitrust actions: 
+
+1. **Digital Markets Act Investigations (EU)**: The Europ
+  Baseline:  7391ms, $0.0008, chunks=[25, 20, 26, 45, 32]
+    -> In fiscal 2024, Apple disclosed two major antitrust actions:
+
+1. **Digital Markets Act Investigations (EU)**: On March 2
+
+[10/25] M2 (multi_section): How did Greater China and Japan segment net sales perform in 2024 vs 2023, and what drove the difference?
+  PageIndex: 5637ms, $0.0060, nodes=['0004', '0005']
+    -> In 2024, Greater China segment net sales decreased to $66,952 million, an 8% decline from $72,559 million in 2023. This 
+  Baseline:  2292ms, $0.0007, chunks=[53, 29, 28, 52, 40]
+    -> In 2024, Greater China segment net sales were $66,952 million, a decrease of 8% from $72,559 million in 2023. This decli
+
+[11/25] M3 (multi_section): How did R&D and SG&A operating expenses change in 2024 vs 2023, and what drove the changes?
+  PageIndex: 2249ms, $0.0036, nodes=['0004']
+    -> Research and development (R&D) operating expenses increased by 5% to $31,370 million in 2024 compared to 2023, driven pr
+  Baseline:  2250ms, $0.0007, chunks=[30, 28, 29, 53, 52]
+    -> Research and development (R&D) expenses increased by 5% to $31,370 million in 2024 compared to 2023, driven primarily by
+
+[12/25] M4 (multi_section): What risks does Apple disclose specifically related to artificial intelligence and machine learning?
+  PageIndex: 3051ms, $0.0056, nodes=['0000']
+    -> The Company’s products and services can be affected by design and manufacturing defects, which may increase safety risks
+  Baseline:  1450ms, $0.0007, chunks=[25, 21, 7, 17, 12]
+    -> The Company’s products and services may be affected by design and manufacturing defects that could materially adversely 
+
+[13/25] M5 (multi_section): What new hardware products did Apple announce in the fourth quarter of fiscal 2024?
+  PageIndex: 2768ms, $0.0036, nodes=['0004']
+    -> Apple announced the following new hardware products in the fourth quarter of fiscal 2024: iPhone 16, iPhone 16 Plus, iPh
+  Baseline:  2147ms, $0.0007, chunks=[28, 40, 4, 3, 5]
+    -> The new hardware products Apple announced in the fourth quarter of fiscal 2024 included the iPhone 16, iPhone 16 Plus, i
+
+[14/25] M6 (multi_section): What drove the year-over-year growth in Services revenue in fiscal 2024?
+  PageIndex: 3697ms, $0.0036, nodes=['0004']
+    -> The year-over-year growth in Services revenue in fiscal 2024 was driven primarily by higher net sales from advertising, 
+  Baseline:  1331ms, $0.0006, chunks=[29, 30, 40, 28, 34]
+    -> The year-over-year growth in Services revenue in fiscal 2024 was driven primarily by higher net sales from advertising, 
+
+[15/25] M7 (multi_section): Why was Apple's effective tax rate in fiscal 2024 higher than in 2023?
+  PageIndex: 5601ms, $0.0036, nodes=['0004']
+    -> Apple's effective tax rate for 2024 was higher than in 2023 primarily due to a one-time income tax charge of $10.2 billi
+  Baseline:  1262ms, $0.0006, chunks=[30, 46, 45, 47, 32]
+    -> Apple's effective tax rate for 2024 was higher than in 2023 due primarily to a one-time income tax charge of $10.2 billi
+
+[16/25] M8 (multi_section): Describe Apple's State Aid Decision tax obligation and how it was funded as of fiscal year-end 2024.
+  PageIndex: 6741ms, $0.0060, nodes=['0004', '0005']
+    -> As of September 28, 2024, Apple had an obligation to pay €14.2 billion or $15.8 billion to Ireland in connection with th
+  Baseline:  1438ms, $0.0007, chunks=[45, 46, 32, 47, 38]
+    -> As of September 28, 2024, Apple had a tax obligation of €14.2 billion or $15.8 billion to Ireland in connection with the
+
+[17/25] M9 (multi_section): What new accounting standards updates will Apple adopt, and when?
+  PageIndex: 4049ms, $0.0036, nodes=['0004']
+    -> Apple will adopt ASU No. 2023-09, Income Taxes (Topic 740), in its fourth quarter of 2026, and ASU No. 2023-07, Segment 
+  Baseline:  2555ms, $0.0006, chunks=[32, 54, 56, 57, 38]
+    -> Apple will adopt ASU No. 2023-09 in its fourth quarter of 2026 and ASU No. 2023-07 in its fourth quarter of 2025. (Recen
+
+[18/25] M10 (multi_section): How does Apple measure foreign exchange risk on its derivative positions, and what is the disclosed maximum one-day loss?
+  PageIndex: 16221ms, $0.0060, nodes=['0004', '0005']
+    -> Apple measures foreign exchange risk on its derivative positions using a value-at-risk (VAR) model, which applies a Mont
+  Baseline:  1446ms, $0.0007, chunks=[43, 33, 7, 22, 123]
+    -> Apple measures foreign exchange risk on its derivative positions by using derivative instruments such as forwards, optio
+
+[19/25] N1 (numeric_table): What were iPhone net sales in fiscal 2024, and how did they compare to fiscal 2023?
+  PageIndex: 6012ms, $0.0060, nodes=['0004', '0005']
+    -> iPhone net sales in fiscal 2024 were $201,183 million, which was relatively flat compared to fiscal 2023's net sales of 
+  Baseline:  2630ms, $0.0006, chunks=[40, 29, 28, 30, 34]
+    -> iPhone net sales in fiscal 2024 were $201,183 million, which was relatively flat compared to fiscal 2023's net sales of 
+
+[20/25] N2 (numeric_table): What were Services net sales in fiscal 2024 and fiscal 2023?
+  PageIndex: 3380ms, $0.0060, nodes=['0004', '0005']
+    -> Services net sales in fiscal 2024 were $96,169 million and in fiscal 2023 were $85,200 million. (Section: Item 8. Financ
+  Baseline:  1159ms, $0.0006, chunks=[29, 40, 30, 28, 34]
+    -> Services net sales were $96,169 million for FY2024 and $85,200 million for FY2023. (Products and Services Performance se
+
+[21/25] N3 (numeric_table): What was Apple's total cost of sales in fiscal 2024 vs fiscal 2023?
+  PageIndex: 12102ms, $0.0060, nodes=['0004', '0005']
+    -> Apple's total cost of sales was $210,352 million for fiscal 2024 and $214,137 million for fiscal 2023. (Section: Item 8.
+  Baseline:  2372ms, $0.0006, chunks=[28, 29, 40, 30, 34]
+    -> Apple's total cost of sales was $210,352 million for fiscal 2024 and $214,137 million for fiscal 2023. (Section: Consoli
+
+[22/25] N4 (numeric_table): What was the Products gross margin percentage for fiscal years 2024, 2023, and 2022?
+  PageIndex: 6872ms, $0.0060, nodes=['0004', '0005']
+    -> The Products gross margin percentages were as follows: 37.2% for fiscal year 2024, 36.5% for fiscal year 2023, and 36.3%
+  Baseline:  1915ms, $0.0007, chunks=[29, 30, 28, 40, 34]
+    -> Products gross margin percentage for fiscal years 2024, 2023, and 2022 were as follows: 37.2%, 36.5%, and 36.3% respecti
+
+[23/25] N5 (numeric_table): What was Apple's diluted earnings per share in fiscal 2024 and fiscal 2023?
+  PageIndex: 4810ms, $0.0060, nodes=['0004', '0005']
+    -> Apple's diluted earnings per share for fiscal 2024 was $6.08 and for fiscal 2023 was $6.13 (Section: Item 8. Financial S
+  Baseline:  1358ms, $0.0006, chunks=[40, 36, 27, 34, 28]
+    -> Apple's diluted earnings per share were $5.80 for fiscal 2024 and $5.98 for fiscal 2023 (Note 3 – Earnings Per Share).
+
+[24/25] N6 (numeric_table): What was cash generated by operating activities in fiscal 2024?
+  PageIndex: 3030ms, $0.0059, nodes=['0005', '0004']
+    -> $118,254 million for FY2024. (Section: CONSOLIDATED STATEMENTS OF CASH FLOWS)
+  Baseline:  902ms, $0.0006, chunks=[37, 31, 41, 34, 35]
+    -> $118,254 million for FY2024. (Section: CONSOLIDATED STATEMENTS OF CASH FLOWS)
+
+[25/25] N7 (numeric_table): What were Apple's total assets as of September 28, 2024?
+  PageIndex: 5733ms, $0.0053, nodes=['0005']
+    -> $364,980 million as of September 28, 2024 (Consolidated Balance Sheets).
+  Baseline:  1193ms, $0.0006, chunks=[35, 54, 42, 36, 44]
+    -> $364,980 million as of September 28, 2024 (Consolidated Balance Sheets).
+
+wrote /Users/onyx/rag-bake-off/results/runs.jsonl

@@ -1,0 +1,74 @@
+=== apple/bn_ml ===
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 130 chunks in 3.3s, $0.0134
+Done.
+=== berkshire/bn_ml ===
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 175 chunks in 3.9s, $0.0182
+Done.
+skip amd/bn_ml (exists)
+=== boeing/bn_ml ===
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 158 chunks in 5.7s, $0.0164
+Done.
+=== apple/bn_fs ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 130 chunks in 3.3s, $0.0021
+Done.
+=== berkshire/bn_fs ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 175 chunks in 4.5s, $0.0028
+Done.
+=== amd/bn_fs ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 120 chunks in 5.1s, $0.0019
+Done.
+=== boeing/bn_fs ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 158 chunks in 5.5s, $0.0025
+Done.
+=== apple/bt_ms ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 241 chunks in 3.7s, $0.0019
+Done.
+=== berkshire/bt_ms ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 324 chunks in 5.1s, $0.0026
+Done.
+skip amd/bt_ms (exists)
+=== boeing/bt_ms ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 328 chunks in 9.3s, $0.0024
+Done.
+=== apple/bt_fs ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 241 chunks in 3.5s, $0.0019
+Done.
+=== berkshire/bt_fs ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 324 chunks in 5.1s, $0.0026
+Done.
+=== amd/bt_fs ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 245 chunks in 5.7s, $0.0019
+Done.
+=== boeing/bt_fs ===
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 328 chunks in 6.8s, $0.0024
+Done.
+=== apple/bt_fl ===
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 241 chunks in 3.8s, $0.0127
+Done.
+=== berkshire/bt_fl ===
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 324 chunks in 8.6s, $0.0170
+Done.
+=== amd/bt_fl ===
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 245 chunks in 10.0s, $0.0122
+Done.
+=== boeing/bt_fl ===
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 328 chunks in 6.9s, $0.0158
+Done.

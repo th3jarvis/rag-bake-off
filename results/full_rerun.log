@@ -1,0 +1,448 @@
+doc: apple
+PDF: /Users/onyx/rag-bake-off/data/apple-10k.pdf (941 KB)
+[PageIndex] building tree (gpt-4o-2024-11-20, 2-4 min)...
+Parsing PDF...
+start find_toc_pages
+toc found
+start detect_page_index
+index found
+process_toc_with_page_numbers
+start_index: 1
+start toc_transformer
+start toc_index_extractor
+Document validation: 121 pages, max allowed index: 121
+start verify_toc
+process_toc_no_page_numbers
+start_index: 1
+start toc_transformer
+divide page_list to groups 6
+start verify_toc
+process_no_toc
+start_index: 1
+divide page_list to groups 6
+start generate_toc_init
+start generate_toc_continue
+start generate_toc_continue
+start generate_toc_continue
+start generate_toc_continue
+start generate_toc_continue
+Document validation: 121 pages, max allowed index: 121
+start verify_toc
+check all items
+accuracy: 100.00%
+[PageIndex] built in 104s -> pageindex_tree_apple.json
+[PageIndex] tree nodes: 193
+[Baseline] cached baseline_apple.faiss with 130 chunks
+Done.
+[92m14:51:15 - LiteLLM:ERROR[0m: logging_worker.py:103 - LoggingWorker error: 
+Traceback (most recent call last):
+  File "/Users/onyx/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/onyx/rag-bake-off/.venv/lib/python3.13/site-packages/litellm/litellm_core_utils/logging_worker.py", line 98, in _process_log_task
+    await asyncio.wait_for(
+    ...<2 lines>...
+    )
+  File "/Users/onyx/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/tasks.py", line 506, in wait_for
+    async with timeouts.timeout(timeout):
+               ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/onyx/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/timeouts.py", line 116, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+doc: berkshire
+PDF: /Users/onyx/rag-bake-off/data/brk-ar2024.pdf (1809 KB)
+[PageIndex] building tree (gpt-4o-2024-11-20, 2-4 min)...
+Parsing PDF...
+start find_toc_pages
+toc found
+start detect_page_index
+index found
+process_toc_with_page_numbers
+start_index: 1
+start toc_transformer
+start toc_index_extractor
+Document validation: 150 pages, max allowed index: 150
+start verify_toc
+process_toc_no_page_numbers
+start_index: 1
+start toc_transformer
+divide page_list to groups 8
+Document validation: 150 pages, max allowed index: 150
+start verify_toc
+check all items
+accuracy: 88.89%
+start fix_incorrect_toc
+Fixing 1 incorrect results
+start fix_incorrect_toc with 1 incorrect results
+Fixing 1 incorrect results
+start fix_incorrect_toc with 1 incorrect results
+Fixing 1 incorrect results
+start fix_incorrect_toc with 1 incorrect results
+large node: Preface start_index: 1 end_index: 45 token_num: 39920
+process_no_toc
+start_index: 1
+divide page_list to groups 3
+start generate_toc_init
+start generate_toc_continue
+start generate_toc_continue
+Document validation: 45 pages, max allowed index: 45
+start verify_toc
+check all items
+large node: Management’s Discussion start_index: 55 end_index: 85 token_num: 31659
+process_no_toc
+start_index: 55
+divide page_list to groups 2
+start generate_toc_init
+start generate_toc_continue
+Document validation: 31 pages, max allowed index: 85
+start verify_toc
+check all items
+large node: Notes to Consolidated Financial Statements start_index: 93 end_index: 150 token_num: 50705
+process_no_toc
+start_index: 93
+divide page_list to groups 3
+start generate_toc_init
+start generate_toc_continue
+start generate_toc_continue
+Document validation: 58 pages, max allowed index: 150
+start verify_toc
+check all items
+accuracy: 100.00%
+accuracy: 100.00%
+accuracy: 100.00%
+[PageIndex] built in 198s -> pageindex_tree_berkshire.json
+[PageIndex] tree nodes: 159
+[Baseline] cached baseline_berkshire.faiss with 175 chunks
+Done.
+[apple] loaded tree + baseline index (130 chunks), 25 questions
+
+[1/25] L1 (lookup): What was Apple's total net sales for fiscal year 2024?
+  PageIndex: 1944ms, $0.0111, nodes=['0095']
+    -> $391,035 million for FY2024 (Consolidated Statements of Operations)
+  Baseline:  2291ms, $0.0011, chunks=[28, 40, 29, 30, 54]
+    -> $391,035 million for FY2024 (Segment Operating Performance)
+
+[2/25] L2 (lookup): What was Apple's net income in fiscal year 2024?
+  PageIndex: 2716ms, $0.0111, nodes=['0095']
+    -> $93,736 million for FY2024 (Consolidated Statements of Operations)
+  Baseline:  1842ms, $0.0011, chunks=[40, 28, 30, 29, 38]
+    -> $93,736 million for FY2024 (Note 3 – Earnings Per Share)
+
+[3/25] L3 (lookup): Where is Apple's corporate headquarters located?
+  PageIndex: 2004ms, $0.0111, nodes=['0066']
+    -> Cupertino, California (Item 2. Properties)
+  Baseline:  730ms, $0.0011, chunks=[3, 6, 38, 123, 0]
+    -> One Apple Park Way, Cupertino, California 95014 (Available Information)
+
+[4/25] L4 (lookup): As of October 18, 2024, how many shareholders of record did Apple report?
+  PageIndex: 1860ms, $0.0110, nodes=['0070']
+    -> 23,301 shareholders of record as of October 18, 2024 (Holders).
+  Baseline:  694ms, $0.0011, chunks=[27, 36, 0, 1, 26]
+    -> 23,301 shareholders of record as of October 18, 2024 (Holders section).
+
+[5/25] L5 (lookup): What was the size of the new share repurchase program Apple authorized in May 2024?
+  PageIndex: 2354ms, $0.0112, nodes=['0069', '0085']
+    -> $110 billion in May 2024 (Capital Return Program)
+  Baseline:  656ms, $0.0011, chunks=[27, 50, 51, 32, 26]
+    -> $110 billion for May 2024 (Capital Return Program)
+
+[6/25] L6 (lookup): What is Apple's quarterly cash dividend per share as of fiscal year-end 2024?
+  PageIndex: 2398ms, $0.0114, nodes=['0085', '0098']
+    -> $0.25 per share for FY2024 (Capital Return Program)
+  Baseline:  842ms, $0.0011, chunks=[27, 36, 32, 38, 37]
+    -> $0.25 per share for FY2024 (Capital Return Program)
+
+[7/25] L7 (lookup): How does the 10-K describe Apple Intelligence?
+  PageIndex: 2415ms, $0.0110, nodes=['0075']
+    -> [Product, Service and Software Announcements] Apple Intelligence™ is described as “a personal intelligence system that u
+  Baseline:  641ms, $0.0010, chunks=[2, 6, 5, 3, 38]
+    -> Not in document.
+
+[8/25] L8 (lookup): Who has overall responsibility at Apple for managing cybersecurity risks?
+  PageIndex: 2570ms, $0.0113, nodes=['0063', '0062']
+    -> The Company’s management, led by its Head of Corporate Information Security, has overall responsibility for managing cyb
+  Baseline:  786ms, $0.0011, chunks=[24, 25, 17, 56, 16]
+    -> The Company’s management, led by its Head of Corporate Information Security, has overall responsibility for identifying,
+
+[9/25] M1 (multi_section): What major antitrust actions in the U.S. and EU did Apple disclose in fiscal 2024, and what is at stake in each?
+  PageIndex: 2700ms, $0.0117, nodes=['0067', '0053']
+    -> In **Item 3. Legal Proceedings**, Apple disclosed:
+
+- **U.S. DOJ antitrust lawsuit**: the DOJ and state attorneys genera
+  Baseline:  1301ms, $0.0013, chunks=[25, 20, 26, 45, 32]
+    -> In the **Legal Proceedings** section, Apple disclosed two major antitrust actions:  
+- **U.S. DOJ lawsuit**: the DOJ and
+
+[10/25] M2 (multi_section): How did Greater China and Japan segment net sales perform in 2024 vs 2023, and what drove the difference?
+  PageIndex: 2552ms, $0.0112, nodes=['0078']
+    -> Greater China net sales were **$66,952 million in 2024 vs. $72,559 million in 2023** (down **8%**), driven primarily by 
+  Baseline:  1311ms, $0.0012, chunks=[53, 29, 28, 52, 40]
+    -> Greater China net sales decreased to $66,952 million in 2024 from $72,559 million in 2023, driven primarily by lower iPh
+
+[11/25] M3 (multi_section): How did R&D and SG&A operating expenses change in 2024 vs 2023, and what drove the changes?
+  PageIndex: 2287ms, $0.0112, nodes=['0081']
+    -> R&D expense increased to **$31,370 million in 2024** from **$29,915 million in 2023** (**up 5%**), driven primarily by *
+  Baseline:  1323ms, $0.0013, chunks=[30, 28, 29, 53, 52]
+    -> Research and development expense increased to $31,370 million in 2024 from $29,915 million in 2023, a 5% increase, drive
+
+[12/25] M4 (multi_section): What risks does Apple disclose specifically related to artificial intelligence and machine learning?
+  PageIndex: 3939ms, $0.0117, nodes=['0037', '0051']
+    -> The risks specifically related to artificial intelligence and machine learning are that introducing these technologies c
+  Baseline:  1307ms, $0.0012, chunks=[25, 21, 7, 17, 12]
+    -> In the **Risk Factors** section, Apple says artificial intelligence features can increase safety risks, including exposi
+
+[13/25] M5 (multi_section): What new hardware products did Apple announce in the fourth quarter of fiscal 2024?
+  PageIndex: 2504ms, $0.0111, nodes=['0075']
+    -> [Product, Service and Software Announcements] iPhone 16, iPhone 16 Plus, iPhone 16 Pro and iPhone 16 Pro Max; Apple Watc
+  Baseline:  1201ms, $0.0011, chunks=[28, 40, 4, 3, 5]
+    -> Fourth Quarter 2024 announcements included iPhone 16, iPhone 16 Plus, iPhone 16 Pro and iPhone 16 Pro Max; Apple Watch S
+
+[14/25] M6 (multi_section): What drove the year-over-year growth in Services revenue in fiscal 2024?
+  PageIndex: 1923ms, $0.0113, nodes=['0079', '0080', '0078']
+    -> [Products and Services Performance] Services net sales increased during 2024 compared to 2023 due primarily to higher ne
+  Baseline:  1155ms, $0.0011, chunks=[29, 30, 40, 28, 34]
+    -> Services net sales increased during 2024 compared to 2023 due primarily to higher net sales from advertising, the App St
+
+[15/25] M7 (multi_section): Why was Apple's effective tax rate in fiscal 2024 higher than in 2023?
+  PageIndex: 2488ms, $0.0118, nodes=['0082', '0107']
+    -> [Provision for Income Taxes] Apple’s effective tax rate in fiscal 2024 was higher than in 2023 primarily due to a one-ti
+  Baseline:  861ms, $0.0011, chunks=[30, 46, 45, 47, 32]
+    -> Due primarily to the one-time income tax charge of $10.2 billion from the European Commission State Aid Decision, which 
+
+[16/25] M8 (multi_section): Describe Apple's State Aid Decision tax obligation and how it was funded as of fiscal year-end 2024.
+  PageIndex: 2481ms, $0.0119, nodes=['0107', '0084']
+    -> As of fiscal year-end 2024, Apple had an obligation to pay €14.2 billion ($15.8 billion) to Ireland under the State Aid 
+  Baseline:  1732ms, $0.0013, chunks=[45, 46, 32, 47, 38]
+    -> As of fiscal year-end 2024, Apple had an obligation to pay €14.2 billion ($15.8 billion) to Ireland under the State Aid 
+
+[17/25] M9 (multi_section): What new accounting standards updates will Apple adopt, and when?
+  PageIndex: 2359ms, $0.0112, nodes=['0086']
+    -> In the **Recent Accounting Pronouncements** section, Apple will adopt **ASU 2023-07, Segment Reporting (Topic 280)** in 
+  Baseline:  1054ms, $0.0012, chunks=[32, 54, 56, 57, 38]
+    -> Apple will adopt ASU 2023-07, Segment Reporting (Topic 280): Improvements to Reportable Segment Disclosures, in its four
+
+[18/25] M10 (multi_section): How does Apple measure foreign exchange risk on its derivative positions, and what is the disclosed maximum one-day loss?
+  PageIndex: 2186ms, $0.0112, nodes=['0090', '0092']
+    -> [Foreign Exchange Rate Risk] Apple measures foreign exchange risk on its derivative positions using a value-at-risk (“VA
+  Baseline:  1247ms, $0.0012, chunks=[43, 33, 7, 22, 123]
+    -> Apple measures foreign exchange risk on derivative positions by using hypothetical exchange-rate scenarios in Item 7A, a
+
+[19/25] N1 (numeric_table): What were iPhone net sales in fiscal 2024, and how did they compare to fiscal 2023?
+  PageIndex: 2006ms, $0.0110, nodes=['0079']
+    -> $201,183 million for FY2024, compared with $200,583 million for FY2023; iPhone net sales were relatively flat. (Products
+  Baseline:  913ms, $0.0011, chunks=[40, 29, 28, 30, 34]
+    -> iPhone net sales were $201,183 million for FY2024, compared with $200,583 million for FY2023, essentially flat year over
+
+[20/25] N2 (numeric_table): What were Services net sales in fiscal 2024 and fiscal 2023?
+  PageIndex: 2170ms, $0.0112, nodes=['0079', '0095']
+    -> Services net sales were $96,169 million for FY2024 and $85,200 million for FY2023. [Products and Services Performance]
+  Baseline:  835ms, $0.0011, chunks=[29, 40, 30, 28, 34]
+    -> Services net sales were $96,169 million for FY2024 and $85,200 million for FY2023 (Products and Services Performance).
+
+[21/25] N3 (numeric_table): What was Apple's total cost of sales in fiscal 2024 vs fiscal 2023?
+  PageIndex: 2265ms, $0.0111, nodes=['0095']
+    -> [Consolidated Statements of Operations] Total cost of sales was **$210,352 million for FY2024** vs **$214,137 million fo
+  Baseline:  993ms, $0.0011, chunks=[28, 29, 40, 30, 34]
+    -> $210,352 million for FY2024 vs $214,137 million for FY2023 (Consolidated Statements of Operations)
+
+[22/25] N4 (numeric_table): What was the Products gross margin percentage for fiscal years 2024, 2023, and 2022?
+  PageIndex: 2249ms, $0.0111, nodes=['0080']
+    -> [Gross Margin] Products gross margin percentage was 37.2% for FY2024, 36.5% for FY2023, and 36.3% for FY2022.
+  Baseline:  1008ms, $0.0011, chunks=[29, 30, 28, 40, 34]
+    -> Products gross margin percentage was 37.2% for FY2024, 36.5% for FY2023, and 36.3% for FY2022 (Gross Margin).
+
+[23/25] N5 (numeric_table): What was Apple's diluted earnings per share in fiscal 2024 and fiscal 2023?
+  PageIndex: 2412ms, $0.0113, nodes=['0095', '0103']
+    -> $6.08 for FY2024 and $6.13 for FY2023 (Note 3 – Earnings Per Share)
+  Baseline:  1057ms, $0.0011, chunks=[40, 36, 27, 34, 28]
+    -> $6.08 in fiscal 2024 and $6.13 in fiscal 2023 (Note 3 – Earnings Per Share)
+
+[24/25] N6 (numeric_table): What was cash generated by operating activities in fiscal 2024?
+  PageIndex: 2127ms, $0.0112, nodes=['0099']
+    -> $118,254 million for FY2024 (Consolidated Statements of Cash Flows)
+  Baseline:  981ms, $0.0011, chunks=[37, 31, 41, 34, 35]
+    -> $118,254 million for FY2024 (Consolidated Statements of Cash Flows)
+
+[25/25] N7 (numeric_table): What were Apple's total assets as of September 28, 2024?
+  PageIndex: 1927ms, $0.0111, nodes=['0097']
+    -> $364,980 million for September 28, 2024 (Consolidated Balance Sheets)
+  Baseline:  808ms, $0.0011, chunks=[35, 54, 42, 36, 44]
+    -> $364,980 million for September 28, 2024 (Consolidated Balance Sheets)
+
+wrote /Users/onyx/rag-bake-off/results/runs_apple.jsonl
+[berkshire] loaded tree + baseline index (175 chunks), 15 questions
+
+[1/15] BL1 (lookup): Who are Berkshire Hathaway's named executive officers per the 2024 10-K, and what is each one's role?
+  PageIndex: 2898ms, $0.0192, nodes=['0038', '0158']
+    -> In the **Executive Officers of the Registrant** section, Berkshire Hathaway’s named executive officers are: Warren E. Bu
+  Baseline:  1574ms, $0.0011, chunks=[174, 171, 59, 170, 16]
+    -> Warren E. Buffett — Chairman and Chief Executive Officer; Gregory E. Abel — Vice Chairman – Non-Insurance Operations; Aj
+
+[2/15] BL2 (lookup): When did Berkshire last declare a cash dividend?
+  PageIndex: 2264ms, $0.0173, nodes=['0038']
+    -> Berkshire last declared a cash dividend in **1967**. **[Dividends]**
+  Baseline:  940ms, $0.0011, chunks=[60, 11, 61, 106, 90]
+    -> 1967 (Dividends section)
+
+[3/15] BL3 (lookup): What is the minimum cash and Treasury holdings threshold below which Berkshire will not repurchase its common stock?
+  PageIndex: 2519ms, $0.0177, nodes=['0137', '0066']
+    -> $30 billion for FY2024 (Common stock)
+  Baseline:  859ms, $0.0011, chunks=[60, 91, 147, 90, 106]
+    -> $30 billion for FY2024 (Market for Registrant’s Common Equity, Related Security Holder Matters and Issuer Purchases of E
+
+[4/15] BL4 (lookup): What were Berkshire Hathaway's total revenues for the year ended December 31, 2024?
+  PageIndex: 2496ms, $0.0182, nodes=['0081', '0039']
+    -> $371,433 million for FY2024 (Consolidated Statement of Earnings)
+  Baseline:  1646ms, $0.0011, chunks=[61, 149, 74, 67, 3]
+    -> $371,433 million for FY2024 (Notes to Consolidated Financial Statements, Revenues from contracts with customers)
+
+[5/15] BL5 (lookup): What was the year-end 2024 aggregate market value of Berkshire's five Japanese trading-company investments, and what was the cost basis?
+  PageIndex: 2324ms, $0.0175, nodes=['0113', '0074']
+    -> Not in document.
+  Baseline:  891ms, $0.0011, chunks=[8, 60, 90, 147, 142]
+    -> $23.5 billion aggregate market value and $13.8 billion cost basis for FY2024 (Berkshire Increases its Japanese Investmen
+
+[6/15] BM1 (multi_section): What insurance subsidiaries make up Berkshire's underwriting business, and what is the long-term underwriting goal?
+  PageIndex: 3136ms, $0.0181, nodes=['0006', '0042']
+    -> GEICO, Berkshire Hathaway Primary Group, and Berkshire Hathaway Reinsurance Group; the long-term goal is to generate pre
+  Baseline:  1491ms, $0.0012, chunks=[16, 7, 19, 23, 18]
+    -> Berkshire’s underwriting business is made up of **GEICO, Berkshire Hathaway Primary Group, and Berkshire Hathaway Reinsu
+
+[7/15] BM2 (multi_section): How did GEICO's underwriting earnings change in 2024 vs 2023, and what were the main drivers?
+  PageIndex: 3068ms, $0.0180, nodes=['0042', '0043']
+    -> GEICO’s pre-tax underwriting earnings increased to **$7,813 million in 2024 from $3,635 million in 2023**. The main driv
+  Baseline:  1079ms, $0.0012, chunks=[64, 65, 63, 62, 93]
+    -> GEICO’s pre-tax underwriting earnings increased to $7,813 million in 2024 from $3,635 million in 2023, a rise of $4,178 
+
+[8/15] BM3 (multi_section): What significant catastrophe events affected Berkshire's 2024 insurance results, and what subsequent event is disclosed?
+  PageIndex: 2898ms, $0.0182, nodes=['0042', '0043', '0125']
+    -> Hurricanes Helene and Milton affected Berkshire’s 2024 insurance results, and in January 2025 several wildfires broke ou
+  Baseline:  967ms, $0.0011, chunks=[61, 18, 53, 67, 94]
+    -> Hurricanes Helene and Milton affected Berkshire’s 2024 insurance results, and the subsequent event disclosed is estimate
+
+[9/15] BM4 (multi_section): How does Berkshire govern cybersecurity risk at both the holding-company and subsidiary level?
+  PageIndex: 3910ms, $0.0188, nodes=['0036', '0035']
+    -> Berkshire uses a cybersecurity framework across its businesses that lets each Business Group tailor risk identification,
+  Baseline:  1201ms, $0.0012, chunks=[55, 51, 56, 16, 50]
+    -> At the holding-company level, Berkshire’s Audit Committee oversees the cybersecurity risk management program and receive
+
+[10/15] BM5 (multi_section): What does the 2024 chairman's letter disclose about the five Japanese trading-company investments and the matched yen-denominated borrowings?
+  PageIndex: 2518ms, $0.0187, nodes=['0001']
+    -> [Chairman’s Letter] Berkshire’s five Japanese investments were bought for the very long term, with Berkshire committed t
+  Baseline:  1247ms, $0.0012, chunks=[8, 0, 122, 169, 168]
+    -> In the **Chairman’s Letter** section, Berkshire says it has invested in five Japanese trading companies for the long ter
+
+[11/15] BM6 (multi_section): What regulatory and coal-revenue exposures does Berkshire disclose for BNSF?
+  PageIndex: 3109ms, $0.0184, nodes=['0008', '0052']
+    -> Berkshire discloses that BNSF is subject to federal, state, local, and Canadian rail regulation, including STB jurisdict
+  Baseline:  1580ms, $0.0013, chunks=[54, 56, 55, 25, 24]
+    -> Regulatory Matters: BNSF is subject to federal, state, local and Canadian rail regulations, including STB, DOT, OSHA and
+
+[12/15] BN1 (numeric_table): What were GEICO's pre-tax underwriting earnings in 2024?
+  PageIndex: 2890ms, $0.0174, nodes=['0043']
+    -> $7,813 million for 2024 (GEICO)
+  Baseline:  1555ms, $0.0011, chunks=[64, 65, 63, 93, 154]
+    -> $7,813 million for 2024 (Management’s Discussion and Analysis, Insurance—Underwriting, GEICO)
+
+[13/15] BN2 (numeric_table): What were Berkshire Hathaway's total assets as of December 31, 2024?
+  PageIndex: 2733ms, $0.0180, nodes=['0081']
+    -> $1,153,881 million as of December 31, 2024 (Consolidated Financial Statements)
+  Baseline:  824ms, $0.0010, chunks=[91, 147, 142, 143, 61]
+    -> Not in document.
+
+[14/15] BN3 (numeric_table): What was net earnings attributable to Berkshire shareholders in 2024 (and how did it compare with 2023)?
+  PageIndex: 2558ms, $0.0183, nodes=['0040', '0081']
+    -> $88,995 million for 2024, compared with $96,223 million for 2023 (Management’s Discussion and Analysis of Financial Cond
+  Baseline:  1024ms, $0.0011, chunks=[90, 61, 106, 76, 75]
+    -> $88,995 million for 2024, compared with $96,223 million for 2023 (down $7,228 million). [Results of Operations]
+
+[15/15] BN4 (numeric_table): What were Berkshire's short-term investments in U.S. Treasury Bills at December 31, 2024 vs December 31, 2023?
+  PageIndex: 2972ms, $0.0186, nodes=['0086', '0081']
+    -> $286,472 million vs $129,619 million for December 31, 2024 and December 31, 2023, respectively (Consolidated Balance She
+  Baseline:  851ms, $0.0011, chunks=[91, 143, 147, 142, 100]
+    -> $318.0 billion at December 31, 2024 vs Not in document at December 31, 2023 (Management’s Discussion and Analysis)
+
+wrote /Users/onyx/rag-bake-off/results/runs_berkshire.jsonl
+scoring...
+  scoring 50 runs from runs_apple.jsonl
+  scoring 30 runs from runs_berkshire.jsonl
+  judge cost: $0.0127
+
+total scored: 80
+
+=== COMBINED (all docs) ===
+| Metric                  | PageIndex   | Baseline RAG   |
+|-------------------------|-------------|----------------|
+| n questions             | 40          | 40             |
+| Correct                 | 37/40 (92%) | 35/40 (88%)    |
+| Faithful                | 35/40 (88%) | 35/40 (88%)    |
+| Avg latency / Q (ms)    | 2528        | 1132           |
+| Median latency / Q      | 2484        | 1039           |
+| Total prompt tokens     | 2,185,842   | 165,907        |
+| Total completion tokens | 3,651       | 1,980          |
+| Total embed tokens      | 0           | 751            |
+| Total eval cost (USD)   | $0.5538     | $0.0454        |
+
+=== APPLE (25 Qs) ===
+| Metric                  | PageIndex   | Baseline RAG   |
+|-------------------------|-------------|----------------|
+| n questions             | 25          | 25             |
+| Correct                 | 24/25 (96%) | 23/25 (92%)    |
+| Faithful                | 23/25 (92%) | 23/25 (92%)    |
+| Avg latency / Q (ms)    | 2353        | 1102           |
+| Median latency / Q      | 2354        | 1008           |
+| Total prompt tokens     | 1,107,331   | 103,934        |
+| Total completion tokens | 2,288       | 1,179          |
+| Total embed tokens      | 0           | 441            |
+| Total eval cost (USD)   | $0.2814     | $0.0284        |
+
+| apple bucket   | PageIndex   | Baseline RAG   |
+|----------------|-------------|----------------|
+| lookup         | 8/8         | 7/8            |
+| multi_section  | 9/10        | 9/10           |
+| numeric_table  | 7/7         | 7/7            |
+
+=== BERKSHIRE (15 Qs) ===
+| Metric                  | PageIndex   | Baseline RAG   |
+|-------------------------|-------------|----------------|
+| n questions             | 15          | 15             |
+| Correct                 | 13/15 (87%) | 12/15 (80%)    |
+| Faithful                | 12/15 (80%) | 12/15 (80%)    |
+| Avg latency / Q (ms)    | 2819        | 1181           |
+| Median latency / Q      | 2890        | 1079           |
+| Total prompt tokens     | 1,078,511   | 61,973         |
+| Total completion tokens | 1,363       | 801            |
+| Total embed tokens      | 0           | 310            |
+| Total eval cost (USD)   | $0.2723     | $0.0171        |
+
+| berkshire bucket   | PageIndex   | Baseline RAG   |
+|--------------------|-------------|----------------|
+| lookup             | 4/5         | 5/5            |
+| multi_section      | 5/6         | 5/6            |
+| numeric_table      | 4/4         | 2/4            |
+
+=== 8 disagreements ===
+| Doc       | Q   | Bucket        | Winner    | Question                                                     |
+|-----------|-----|---------------|-----------|--------------------------------------------------------------|
+| apple     | L7  | lookup        | PageIndex | How does the 10-K describe Apple Intelligence?               |
+| apple     | M10 | multi_section | PageIndex | How does Apple measure foreign exchange risk on its derivati |
+| apple     | M9  | multi_section | Baseline  | What new accounting standards updates will Apple adopt, and  |
+| berkshire | BL5 | lookup        | Baseline  | What was the year-end 2024 aggregate market value of Berkshi |
+| berkshire | BM3 | multi_section | PageIndex | What significant catastrophe events affected Berkshire's 202 |
+| berkshire | BM5 | multi_section | Baseline  | What does the 2024 chairman's letter disclose about the five |
+| berkshire | BN2 | numeric_table | PageIndex | What were Berkshire Hathaway's total assets as of December 3 |
+| berkshire | BN4 | numeric_table | PageIndex | What were Berkshire's short-term investments in U.S. Treasur |
+
+wrote /Users/onyx/rag-bake-off/results/comparison.md
+loaded 80 runs
+  wrote chart_accuracy_by_bucket.png
+  wrote chart_accuracy_by_doc.png
+  wrote chart_latency.png
+  wrote chart_cost.png
+
+wrote 4 charts to post/images

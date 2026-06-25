@@ -1,0 +1,93 @@
+[berkshire] loaded tree + baseline index (175 chunks), 15 questions
+
+[1/15] BL1 (lookup): Who are Berkshire Hathaway's named executive officers per the 2024 10-K, and what is each one's role?
+  PageIndex: 7050ms, $0.0069, nodes=['0166']
+    -> Warren E. Buffett, Chairman and CEO; Gregory E. Abel, Vice Chairman - Non-Insurance Operations; Ajit Jain, Vice Chairman
+  Baseline:  1202ms, $0.0006, chunks=[174, 171, 59, 170, 16]
+    -> Warren E. Buffett, Chairman and Chief Executive Officer; Gregory E. Abel, Vice Chairman - Non-Insurance Operations; Ajit
+
+[2/15] BL2 (lookup): When did Berkshire last declare a cash dividend?
+  PageIndex: 2955ms, $0.0080, nodes=['0006', '0010', '0058']
+    -> Berkshire last declared a cash dividend on January 3, 1967. (Section: Where Your Money Is)
+  Baseline:  1516ms, $0.0006, chunks=[60, 11, 61, 106, 90]
+    -> Berkshire last declared a cash dividend in 1967. (Section: Dividends)
+
+[3/15] BL3 (lookup): What is the minimum cash and Treasury holdings threshold below which Berkshire will not repurchase its common stock?
+  PageIndex: 4258ms, $0.0075, nodes=['0079', '0094', '0096']
+    -> $30 billion. (Financial Condition)
+  Baseline:  1114ms, $0.0006, chunks=[60, 91, 147, 90, 106]
+    -> Berkshire will not repurchase its common stock if it reduces its consolidated cash, cash equivalents, and U.S. Treasury 
+
+[4/15] BL4 (lookup): What were Berkshire Hathaway's total revenues for the year ended December 31, 2024?
+  PageIndex: 3911ms, $0.0076, nodes=['0004', '0010', '0060']
+    -> Not in document.
+  Baseline:  1193ms, $0.0006, chunks=[61, 149, 74, 67, 3]
+    -> Berkshire Hathaway's total revenues for the year ended December 31, 2024, were $371,433 million. (Section: Notes to Cons
+
+[5/15] BL5 (lookup): What was the year-end 2024 aggregate market value of Berkshire's five Japanese trading-company investments, and what was the cost basis?
+  PageIndex: 13308ms, $0.0079, nodes=['0006', '0007', '0010']
+    -> The year-end 2024 aggregate market value of Berkshire's five Japanese trading-company investments was $23.5 billion, and
+  Baseline:  1568ms, $0.0006, chunks=[8, 60, 90, 147, 142]
+    -> The year-end 2024 aggregate market value of Berkshire's five Japanese trading-company investments was $23.5 billion, and
+
+[6/15] BM1 (multi_section): What insurance subsidiaries make up Berkshire's underwriting business, and what is the long-term underwriting goal?
+  PageIndex: 6052ms, $0.0085, nodes=['0011', '0016', '0061', '0063', '0064']
+    -> Berkshire's underwriting business is made up of the following insurance subsidiaries: GEICO, Berkshire Hathaway Primary 
+  Baseline:  9775ms, $0.0007, chunks=[16, 7, 19, 23, 18]
+    -> Berkshire's insurance underwriting operations include the following groups: (1) GEICO, (2) Berkshire Hathaway Primary Gr
+
+[7/15] BM2 (multi_section): How did GEICO's underwriting earnings change in 2024 vs 2023, and what were the main drivers?
+  PageIndex: 5670ms, $0.0076, nodes=['0004', '0061', '0062']
+    -> GEICO's pre-tax underwriting earnings increased to $7,813 million in 2024 from $3,635 million in 2023. The main drivers 
+  Baseline:  7248ms, $0.0007, chunks=[64, 65, 63, 62, 93]
+    -> GEICO's pre-tax underwriting earnings increased by $4,178 million, from $3,635 million in 2023 to $7,813 million in 2024
+
+[8/15] BM3 (multi_section): What significant catastrophe events affected Berkshire's 2024 insurance results, and what subsequent event is disclosed?
+  PageIndex: 13330ms, $0.0076, nodes=['0004', '0060', '0061']
+    -> In 2024, significant catastrophe events that affected Berkshire's insurance results included Hurricanes Milton and Helen
+  Baseline:  3875ms, $0.0007, chunks=[61, 18, 53, 67, 94]
+    -> Berkshire's 2024 insurance results were significantly affected by estimated claims from Hurricanes Helene and Milton, am
+
+[9/15] BM4 (multi_section): How does Berkshire govern cybersecurity risk at both the holding-company and subsidiary level?
+  PageIndex: 21537ms, $0.0083, nodes=['0010', '0013', '0052', '0056', '0054']
+    -> Berkshire governs cybersecurity risk by implementing a framework for cybersecurity and cyber-related information managem
+  Baseline:  5966ms, $0.0007, chunks=[55, 51, 56, 16, 50]
+    -> Berkshire governs cybersecurity risk through a framework that allows each Business Group to tailor solutions for identif
+
+[10/15] BM5 (multi_section): What does the 2024 chairman's letter disclose about the five Japanese trading-company investments and the matched yen-denominated borrowings?
+  PageIndex: 10561ms, $0.0077, nodes=['0001', '0006', '0007']
+    -> Berkshire's aggregate cost for the five Japanese trading-company investments was $13.8 billion, and the market value of 
+  Baseline:  2268ms, $0.0007, chunks=[8, 0, 122, 169, 168]
+    -> Berkshire's aggregate cost for the five Japanese trading-company investments was $13.8 billion, and the market value of 
+
+[11/15] BM6 (multi_section): What regulatory and coal-revenue exposures does Berkshire disclose for BNSF?
+  PageIndex: 7476ms, $0.0076, nodes=['0026', '0027', '0056']
+    -> Berkshire discloses that BNSF is subject to federal, state, and local laws and regulations applicable to its businesses,
+  Baseline:  3373ms, $0.0007, chunks=[54, 56, 55, 25, 24]
+    -> Berkshire discloses that BNSF is subject to a significant number of laws and regulations regarding rates, practices, tax
+
+[12/15] BN1 (numeric_table): What were GEICO's pre-tax underwriting earnings in 2024?
+  PageIndex: 7099ms, $0.0076, nodes=['0004', '0061', '0062']
+    -> $7,813 million for FY2024. (Section: Insurance—Underwriting)
+  Baseline:  992ms, $0.0006, chunks=[64, 65, 63, 93, 154]
+    -> $7,813 million for FY2024.
+
+[13/15] BN2 (numeric_table): What were Berkshire Hathaway's total assets as of December 31, 2024?
+  PageIndex: 3848ms, $0.0075, nodes=['0010', '0019', '0094']
+    -> $1,153,881 million for FY2024 (Consolidated Balance Sheets).
+  Baseline:  655ms, $0.0006, chunks=[91, 147, 142, 143, 61]
+    -> Not in document.
+
+[14/15] BN3 (numeric_table): What was net earnings attributable to Berkshire shareholders in 2024 (and how did it compare with 2023)?
+  PageIndex: 6040ms, $0.0075, nodes=['0004', '0059', '0060']
+    -> Net earnings attributable to Berkshire shareholders in 2024 were $88,995 million, compared to $96,223 million in 2023. (
+  Baseline:  1444ms, $0.0006, chunks=[90, 61, 106, 76, 75]
+    -> Net earnings attributable to Berkshire shareholders were $89.0 billion for 2024, a decrease from $96.2 billion in 2023. 
+
+[15/15] BN4 (numeric_table): What were Berkshire's short-term investments in U.S. Treasury Bills at December 31, 2024 vs December 31, 2023?
+  PageIndex: 6342ms, $0.0075, nodes=['0010', '0094', '0095']
+    -> Berkshire's short-term investments in U.S. Treasury Bills were $286,472 million at December 31, 2024, compared to $129,6
+  Baseline:  681ms, $0.0006, chunks=[91, 143, 147, 142, 100]
+    -> Not in document.
+
+wrote /Users/onyx/rag-bake-off/results/runs_berkshire.jsonl

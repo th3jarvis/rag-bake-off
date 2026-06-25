@@ -1,0 +1,41 @@
+PDF: /Users/onyx/rag-bake-off/data/apple-10k.pdf (941 KB)
+[PageIndex] building tree (this calls gpt-4o-2024-11-20 many times, ~2-4 min)...
+Parsing PDF...
+start find_toc_pages
+toc found
+start detect_page_index
+index found
+process_toc_with_page_numbers
+start_index: 1
+start toc_transformer
+start toc_index_extractor
+Document validation: 121 pages, max allowed index: 121
+start verify_toc
+process_toc_no_page_numbers
+start_index: 1
+start toc_transformer
+divide page_list to groups 6
+Document validation: 121 pages, max allowed index: 121
+start verify_toc
+check all items
+accuracy: 100.00%
+large node: Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure start_index: 54 end_index: 119 token_num: 49388
+process_no_toc
+start_index: 54
+divide page_list to groups 3
+start generate_toc_init
+start generate_toc_continue
+start generate_toc_continue
+Document validation: 66 pages, max allowed index: 119
+start verify_toc
+check all items
+accuracy: 96.92%
+start fix_incorrect_toc
+Fixing 2 incorrect results
+start fix_incorrect_toc with 2 incorrect results
+[PageIndex] built in 121s -> /Users/onyx/rag-bake-off/results/pageindex_tree.json
+[PageIndex] tree nodes: 74
+[Baseline] extracting + chunking + embedding...
+[Baseline] built 130 chunks in 4.0s
+[Baseline] embedding cost: $0.0021 (103456 tokens)
+Done.

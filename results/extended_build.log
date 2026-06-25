@@ -1,0 +1,187 @@
+doc: apple    config: tuned
+  build_model   = gpt-5.4-mini
+  retrieve/answer = gpt-5.4-mini / gpt-5.4-mini
+  embed_model   = text-embedding-3-large
+PDF: /Users/onyx/rag-bake-off/data/apple-10k.pdf (941 KB)
+[PageIndex] skipped (tuned config)
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 241 chunks in 4.4s, $0.0127
+Done.
+doc: berkshire    config: tuned
+  build_model   = gpt-5.4-mini
+  retrieve/answer = gpt-5.4-mini / gpt-5.4-mini
+  embed_model   = text-embedding-3-large
+PDF: /Users/onyx/rag-bake-off/data/brk-ar2024.pdf (1809 KB)
+[PageIndex] skipped (tuned config)
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 324 chunks in 6.1s, $0.0170
+Done.
+doc: amd    config: small
+  build_model   = gpt-5.4-mini
+  retrieve/answer = gpt-5.4-mini / gpt-5.4-mini
+  embed_model   = text-embedding-3-small
+PDF: /Users/onyx/rag-bake-off/data/financebench/AMD_2022_10K.pdf (5002 KB)
+[PageIndex] building tree with gpt-5.4-mini ...
+Parsing PDF...
+start find_toc_pages
+toc found
+start detect_page_index
+index found
+process_toc_with_page_numbers
+start_index: 1
+start toc_transformer
+start toc_index_extractor
+Document validation: 121 pages, max allowed index: 121
+start verify_toc
+check all items
+accuracy: 3.70%
+process_toc_no_page_numbers
+start_index: 1
+start toc_transformer
+Traceback (most recent call last):
+  File "/Users/onyx/rag-bake-off/scripts/01_build_indexes.py", line 76, in <module>
+    main()
+    ~~~~^^
+  File "/Users/onyx/rag-bake-off/scripts/01_build_indexes.py", line 52, in main
+    tree = build_tree(pdf_path, name=name, config=config)
+  File "/Users/onyx/rag-bake-off/src/pipe_pageindex.py", line 28, in build_tree
+    result = page_index_main(str(pdf_path), opt)
+  File "/Users/onyx/rag-bake-off/pageindex/page_index.py", line 1110, in page_index_main
+    return asyncio.run(page_index_builder())
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/onyx/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Users/onyx/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/onyx/.local/share/uv/python/cpython-3.13.12-macos-aarch64-none/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/Users/onyx/rag-bake-off/pageindex/page_index.py", line 1083, in page_index_builder
+    structure = await tree_parser(page_list, opt, doc=doc, logger=logger)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/onyx/rag-bake-off/pageindex/page_index.py", line 1034, in tree_parser
+    toc_with_page_number = await meta_processor(
+                           ^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        logger=logger)
+        ^^^^^^^^^^^^^^
+  File "/Users/onyx/rag-bake-off/pageindex/page_index.py", line 993, in meta_processor
+    return await meta_processor(page_list, mode='process_toc_no_page_numbers', toc_content=toc_content, toc_page_list=toc_page_list, start_index=start_index, opt=opt, logger=logger)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/onyx/rag-bake-off/pageindex/page_index.py", line 966, in meta_processor
+    toc_with_page_number = process_toc_no_page_numbers(toc_content, toc_page_list, page_list, model=opt.model, logger=logger)
+  File "/Users/onyx/rag-bake-off/pageindex/page_index.py", line 600, in process_toc_no_page_numbers
+    toc_content = toc_transformer(toc_content, model)
+  File "/Users/onyx/rag-bake-off/pageindex/page_index.py", line 308, in toc_transformer
+    raise Exception('Failed to complete toc transformation after maximum retries')
+Exception: Failed to complete toc transformation after maximum retries
+doc: boeing    config: small
+  build_model   = gpt-5.4-mini
+  retrieve/answer = gpt-5.4-mini / gpt-5.4-mini
+  embed_model   = text-embedding-3-small
+PDF: /Users/onyx/rag-bake-off/data/financebench/BOEING_2022_10K.pdf (1335 KB)
+[PageIndex] building tree with gpt-5.4-mini ...
+Parsing PDF...
+start find_toc_pages
+toc found
+start detect_page_index
+index found
+process_toc_with_page_numbers
+start_index: 1
+start toc_transformer
+start toc_index_extractor
+Document validation: 190 pages, max allowed index: 190
+start verify_toc
+check all items
+accuracy: 47.83%
+process_toc_no_page_numbers
+start_index: 1
+start toc_transformer
+divide page_list to groups 7
+Document validation: 190 pages, max allowed index: 190
+start verify_toc
+check all items
+accuracy: 100.00%
+large node: Management’s Discussion and Analysis of Financial Condition and Results of Operations start_index: 22 end_index: 53 token_num: 21700
+process_no_toc
+start_index: 22
+divide page_list to groups 2
+start generate_toc_init
+start generate_toc_continue
+Document validation: 32 pages, max allowed index: 53
+start verify_toc
+check all items
+large node: Financial Statements and Supplementary Data start_index: 54 end_index: 126 token_num: 41539
+process_no_toc
+start_index: 54
+divide page_list to groups 3
+start generate_toc_init
+start generate_toc_continue
+start generate_toc_continue
+Document validation: 73 pages, max allowed index: 126
+start verify_toc
+check all items
+large node: Signatures start_index: 136 end_index: 190 token_num: 27988
+process_no_toc
+start_index: 136
+divide page_list to groups 2
+start generate_toc_init
+start generate_toc_continue
+Document validation: 55 pages, max allowed index: 190
+start verify_toc
+check all items
+accuracy: 100.00%
+accuracy: 100.00%
+accuracy: 100.00%
+[PageIndex] built in 114s -> pageindex_tree_boeing_small.json
+[PageIndex] tree nodes: 281
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 158 chunks in 5.1s, $0.0025
+Done.
+doc: boeing    config: large
+  build_model   = gpt-5.4
+  retrieve/answer = gpt-5.4 / gpt-5.4
+  embed_model   = text-embedding-3-large
+PDF: /Users/onyx/rag-bake-off/data/financebench/BOEING_2022_10K.pdf (1335 KB)
+[PageIndex] skipped (--baseline-only flag)
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 158 chunks in 7.5s, $0.0164
+Done.
+doc: boeing    config: tuned
+  build_model   = gpt-5.4-mini
+  retrieve/answer = gpt-5.4-mini / gpt-5.4-mini
+  embed_model   = text-embedding-3-large
+PDF: /Users/onyx/rag-bake-off/data/financebench/BOEING_2022_10K.pdf (1335 KB)
+[PageIndex] skipped (tuned config)
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 328 chunks in 9.0s, $0.0158
+Done.
+doc: amd    config: small
+  build_model   = gpt-5.4-mini
+  retrieve/answer = gpt-5.4-mini / gpt-5.4-mini
+  embed_model   = text-embedding-3-small
+PDF: /Users/onyx/rag-bake-off/data/financebench/AMD_2022_10K.pdf (5002 KB)
+[PageIndex] skipped (--baseline-only flag)
+[Baseline] embedding with text-embedding-3-small ...
+[Baseline] built 120 chunks in 5.1s, $0.0019
+Done.
+doc: amd    config: large
+  build_model   = gpt-5.4
+  retrieve/answer = gpt-5.4 / gpt-5.4
+  embed_model   = text-embedding-3-large
+PDF: /Users/onyx/rag-bake-off/data/financebench/AMD_2022_10K.pdf (5002 KB)
+[PageIndex] skipped (--baseline-only flag)
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 120 chunks in 4.9s, $0.0125
+Done.
+doc: amd    config: tuned
+  build_model   = gpt-5.4-mini
+  retrieve/answer = gpt-5.4-mini / gpt-5.4-mini
+  embed_model   = text-embedding-3-large
+PDF: /Users/onyx/rag-bake-off/data/financebench/AMD_2022_10K.pdf (5002 KB)
+[PageIndex] skipped (tuned config)
+[Baseline] embedding with text-embedding-3-large ...
+[Baseline] built 245 chunks in 7.8s, $0.0122
+Done.

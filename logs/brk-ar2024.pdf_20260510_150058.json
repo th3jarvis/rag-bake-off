@@ -1,0 +1,683 @@
+[
+  {
+    "total_page_number": 150
+  },
+  {
+    "total_token": 137428
+  },
+  {
+    "toc_content": "BERKSHIRE HATHAWAY INC. \n2024 ANNUAL REPORT TABLE OF CONTENTS \nChairman\u2019s Letter* :  1-13 \nBerkshire\u2019s Performance vs. the S&P 500 :  14-15 \nShareholder Event and Meeting Information :  1 6  \nForm 10-K \u2013  \nBusiness Description :  K-1 \nRisk Factors :  K-24 \nCybersecurity :  K-27 \nDescription of Properties :  K-28 \nLegal Proceedings :  K-31 \nManagement\u2019s Discussion :  K-33 \nManagement\u2019s Report on Internal Control :  K-63 \nIndependent Auditor\u2019s Report :  K-64 \nConsolidated Financial Statements :  K-66 \nNotes to Consolidated Financial Statements :  K-71 \nAppendices \u2013  \nOperating Companies  :  A-1 \nStock Transfer Agent  :  A-2 \nDirectors and Officers of the Company :  Inside Back Cover \n*Copyright\n\u00a9 2025 By Warren E. Buffett \nAll Rights Reserved ",
+    "toc_page_list": [
+      2
+    ],
+    "page_index_given_in_toc": "yes"
+  },
+  {
+    "message": "toc_with_page_number: [{'structure': None, 'title': 'Chairman\u2019s Letter*', 'page': '1-13'}, {'structure': None, 'title': 'Berkshire\u2019s Performance vs. the S&P 500', 'page': '14-15'}, {'structure': None, 'title': 'Shareholder Event and Meeting Information', 'page': 16}, {'structure': None, 'title': 'Form 10-K \u2013 Business Description', 'page': 'K-1'}, {'structure': None, 'title': 'Form 10-K \u2013 Risk Factors', 'page': 'K-24'}, {'structure': None, 'title': 'Form 10-K \u2013 Cybersecurity', 'page': 'K-27'}, {'structure': None, 'title': 'Form 10-K \u2013 Description of Properties', 'page': 'K-28'}, {'structure': None, 'title': 'Form 10-K \u2013 Legal Proceedings', 'page': 'K-31'}, {'structure': None, 'title': 'Form 10-K \u2013 Management\u2019s Discussion', 'page': 'K-33'}, {'structure': None, 'title': 'Form 10-K \u2013 Management\u2019s Report on Internal Control', 'page': 'K-63'}, {'structure': None, 'title': 'Form 10-K \u2013 Independent Auditor\u2019s Report', 'page': 'K-64'}, {'structure': None, 'title': 'Form 10-K \u2013 Consolidated Financial Statements', 'page': 'K-66'}, {'structure': None, 'title': 'Form 10-K \u2013 Notes to Consolidated Financial Statements', 'page': 'K-71'}, {'structure': None, 'title': 'Appendices \u2013 Operating Companies', 'page': 'A-1'}, {'structure': None, 'title': 'Appendices \u2013 Stock Transfer Agent', 'page': 'A-2'}, {'structure': None, 'title': 'Appendices \u2013 Directors and Officers of the Company', 'page': 'Inside Back Cover'}]"
+  },
+  {
+    "message": "toc_with_physical_index: [{'structure': None, 'title': 'Chairman\u2019s Letter*', 'physical_index': '<physical_index_5>'}, {'structure': None, 'title': 'Berkshire\u2019s Performance vs. the S&P 500', 'physical_index': '<physical_index_18>'}, {'structure': None, 'title': 'Shareholder Event and Meeting Information', 'physical_index': '<physical_index_20>'}, {'structure': None, 'title': 'Form 10-K \u2013 Business Description', 'physical_index': '<physical_index_23>'}, {'structure': None, 'title': 'Form 10-K \u2013 Risk Factors'}, {'structure': None, 'title': 'Form 10-K \u2013 Cybersecurity'}, {'structure': None, 'title': 'Form 10-K \u2013 Description of Properties'}, {'structure': None, 'title': 'Form 10-K \u2013 Legal Proceedings'}, {'structure': None, 'title': 'Form 10-K \u2013 Management\u2019s Discussion'}, {'structure': None, 'title': 'Form 10-K \u2013 Management\u2019s Report on Internal Control'}, {'structure': None, 'title': 'Form 10-K \u2013 Independent Auditor\u2019s Report'}, {'structure': None, 'title': 'Form 10-K \u2013 Consolidated Financial Statements'}, {'structure': None, 'title': 'Form 10-K \u2013 Notes to Consolidated Financial Statements'}, {'structure': None, 'title': 'Appendices \u2013 Operating Companies'}, {'structure': None, 'title': 'Appendices \u2013 Stock Transfer Agent'}, {'structure': None, 'title': 'Appendices \u2013 Directors and Officers of the Company'}]"
+  },
+  {
+    "message": "toc_with_physical_index: [{'structure': None, 'title': 'Chairman\u2019s Letter*', 'physical_index': 5}, {'structure': None, 'title': 'Berkshire\u2019s Performance vs. the S&P 500', 'physical_index': 18}, {'structure': None, 'title': 'Shareholder Event and Meeting Information', 'physical_index': 20}, {'structure': None, 'title': 'Form 10-K \u2013 Business Description', 'physical_index': 23}, {'structure': None, 'title': 'Form 10-K \u2013 Risk Factors'}, {'structure': None, 'title': 'Form 10-K \u2013 Cybersecurity'}, {'structure': None, 'title': 'Form 10-K \u2013 Description of Properties'}, {'structure': None, 'title': 'Form 10-K \u2013 Legal Proceedings'}, {'structure': None, 'title': 'Form 10-K \u2013 Management\u2019s Discussion'}, {'structure': None, 'title': 'Form 10-K \u2013 Management\u2019s Report on Internal Control'}, {'structure': None, 'title': 'Form 10-K \u2013 Independent Auditor\u2019s Report'}, {'structure': None, 'title': 'Form 10-K \u2013 Consolidated Financial Statements'}, {'structure': None, 'title': 'Form 10-K \u2013 Notes to Consolidated Financial Statements'}, {'structure': None, 'title': 'Appendices \u2013 Operating Companies'}, {'structure': None, 'title': 'Appendices \u2013 Stock Transfer Agent'}, {'structure': None, 'title': 'Appendices \u2013 Directors and Officers of the Company'}]"
+  },
+  {
+    "message": "matching_pairs: [{'title': 'Chairman\u2019s Letter*', 'page': '1-13', 'physical_index': 5}, {'title': 'Berkshire\u2019s Performance vs. the S&P 500', 'page': '14-15', 'physical_index': 18}, {'title': 'Shareholder Event and Meeting Information', 'page': 16, 'physical_index': 20}, {'title': 'Form 10-K \u2013 Business Description', 'page': 'K-1', 'physical_index': 23}]"
+  },
+  {
+    "message": "offset: 4"
+  },
+  {
+    "message": "toc_with_page_number: [{'structure': None, 'title': 'Chairman\u2019s Letter*', 'page': '1-13'}, {'structure': None, 'title': 'Berkshire\u2019s Performance vs. the S&P 500', 'page': '14-15'}, {'structure': None, 'title': 'Shareholder Event and Meeting Information', 'physical_index': 20}, {'structure': None, 'title': 'Form 10-K \u2013 Business Description', 'page': 'K-1'}, {'structure': None, 'title': 'Form 10-K \u2013 Risk Factors', 'page': 'K-24'}, {'structure': None, 'title': 'Form 10-K \u2013 Cybersecurity', 'page': 'K-27'}, {'structure': None, 'title': 'Form 10-K \u2013 Description of Properties', 'page': 'K-28'}, {'structure': None, 'title': 'Form 10-K \u2013 Legal Proceedings', 'page': 'K-31'}, {'structure': None, 'title': 'Form 10-K \u2013 Management\u2019s Discussion', 'page': 'K-33'}, {'structure': None, 'title': 'Form 10-K \u2013 Management\u2019s Report on Internal Control', 'page': 'K-63'}, {'structure': None, 'title': 'Form 10-K \u2013 Independent Auditor\u2019s Report', 'page': 'K-64'}, {'structure': None, 'title': 'Form 10-K \u2013 Consolidated Financial Statements', 'page': 'K-66'}, {'structure': None, 'title': 'Form 10-K \u2013 Notes to Consolidated Financial Statements', 'page': 'K-71'}, {'structure': None, 'title': 'Appendices \u2013 Operating Companies', 'page': 'A-1'}, {'structure': None, 'title': 'Appendices \u2013 Stock Transfer Agent', 'page': 'A-2'}, {'structure': None, 'title': 'Appendices \u2013 Directors and Officers of the Company', 'page': 'Inside Back Cover'}]"
+  },
+  {
+    "message": "toc_with_page_number: [{'structure': None, 'title': 'Chairman\u2019s Letter*', 'physical_index': 5}, {'structure': None, 'title': 'Berkshire\u2019s Performance vs. the S&P 500', 'physical_index': 18}, {'structure': None, 'title': 'Shareholder Event and Meeting Information', 'physical_index': 20}, {'structure': None, 'title': 'Form 10-K \u2013 Business Description', 'page': 'K-1'}, {'structure': None, 'title': 'Form 10-K \u2013 Risk Factors', 'page': 'K-24'}, {'structure': None, 'title': 'Form 10-K \u2013 Cybersecurity', 'page': 'K-27'}, {'structure': None, 'title': 'Form 10-K \u2013 Description of Properties', 'page': 'K-28'}, {'structure': None, 'title': 'Form 10-K \u2013 Legal Proceedings', 'page': 'K-31'}, {'structure': None, 'title': 'Form 10-K \u2013 Management\u2019s Discussion', 'page': 'K-33'}, {'structure': None, 'title': 'Form 10-K \u2013 Management\u2019s Report on Internal Control', 'page': 'K-63'}, {'structure': None, 'title': 'Form 10-K \u2013 Independent Auditor\u2019s Report', 'page': 'K-64'}, {'structure': None, 'title': 'Form 10-K \u2013 Consolidated Financial Statements', 'page': 'K-66'}, {'structure': None, 'title': 'Form 10-K \u2013 Notes to Consolidated Financial Statements', 'page': 'K-71'}, {'structure': None, 'title': 'Appendices \u2013 Operating Companies', 'page': 'A-1'}, {'structure': None, 'title': 'Appendices \u2013 Stock Transfer Agent', 'page': 'A-2'}, {'structure': None, 'title': 'Appendices \u2013 Directors and Officers of the Company', 'page': 'Inside Back Cover'}]"
+  },
+  {
+    "mode": "process_toc_with_page_numbers",
+    "accuracy": 0,
+    "incorrect_results": []
+  },
+  {
+    "message": "toc_transformer: [{'structure': None, 'title': 'Chairman\u2019s Letter*', 'page': '1-13'}, {'structure': None, 'title': 'Berkshire\u2019s Performance vs. the S&P 500', 'page': '14-15'}, {'structure': None, 'title': 'Shareholder Event and Meeting Information', 'page': 16}, {'structure': None, 'title': 'Form 10-K', 'page': None}, {'structure': '1', 'title': 'Business Description', 'page': 'K-1'}, {'structure': '2', 'title': 'Risk Factors', 'page': 'K-24'}, {'structure': '3', 'title': 'Cybersecurity', 'page': 'K-27'}, {'structure': '4', 'title': 'Description of Properties', 'page': 'K-28'}, {'structure': '5', 'title': 'Legal Proceedings', 'page': 'K-31'}, {'structure': '6', 'title': 'Management\u2019s Discussion', 'page': 'K-33'}, {'structure': '7', 'title': 'Management\u2019s Report on Internal Control', 'page': 'K-63'}, {'structure': '8', 'title': 'Independent Auditor\u2019s Report', 'page': 'K-64'}, {'structure': '9', 'title': 'Consolidated Financial Statements', 'page': 'K-66'}, {'structure': '10', 'title': 'Notes to Consolidated Financial Statements', 'page': 'K-71'}, {'structure': None, 'title': 'Appendices', 'page': None}, {'structure': '1', 'title': 'Operating Companies', 'page': 'A-1'}, {'structure': '2', 'title': 'Stock Transfer Agent', 'page': 'A-2'}, {'structure': '3', 'title': 'Directors and Officers of the Company', 'page': 'Inside Back Cover'}]"
+  },
+  {
+    "message": "len(group_texts): 8"
+  },
+  {
+    "message": "add_page_number_to_toc: [{'structure': None, 'title': 'Chairman\u2019s Letter*', 'physical_index': '<physical_index_5>'}, {'structure': None, 'title': 'Berkshire\u2019s Performance vs. the S&P 500', 'physical_index': '<physical_index_18>'}, {'structure': None, 'title': 'Shareholder Event and Meeting Information', 'physical_index': '<physical_index_20>'}, {'structure': None, 'title': 'Form 10-K', 'physical_index': '<physical_index_21>'}, {'structure': '1', 'title': 'Business Description', 'physical_index': '<physical_index_23>'}, {'structure': '2', 'title': 'Risk Factors', 'physical_index': '<physical_index_46>'}, {'structure': '3', 'title': 'Cybersecurity', 'physical_index': '<physical_index_49>'}, {'structure': '4', 'title': 'Description of Properties', 'physical_index': '<physical_index_50>'}, {'structure': '5', 'title': 'Legal Proceedings', 'physical_index': '<physical_index_53>'}, {'structure': '6', 'title': 'Management\u2019s Discussion', 'physical_index': '<physical_index_55>'}, {'structure': '7', 'title': 'Management\u2019s Report on Internal Control', 'physical_index': '<physical_index_85>'}, {'structure': '8', 'title': 'Independent Auditor\u2019s Report', 'physical_index': '<physical_index_86>'}, {'structure': '9', 'title': 'Consolidated Financial Statements', 'physical_index': '<physical_index_88>'}, {'structure': '10', 'title': 'Notes to Consolidated Financial Statements', 'physical_index': '<physical_index_93>'}, {'structure': None, 'title': 'Appendices', 'physical_index': '<physical_index_146>'}, {'structure': '1', 'title': 'Operating Companies', 'physical_index': '<physical_index_146>'}, {'structure': '2', 'title': 'Stock Transfer Agent', 'physical_index': '<physical_index_147>'}, {'structure': '3', 'title': 'Directors and Officers of the Company', 'physical_index': '<physical_index_149>'}]"
+  },
+  {
+    "message": "convert_physical_index_to_int: [{'structure': None, 'title': 'Chairman\u2019s Letter*', 'physical_index': 5}, {'structure': None, 'title': 'Berkshire\u2019s Performance vs. the S&P 500', 'physical_index': 18}, {'structure': None, 'title': 'Shareholder Event and Meeting Information', 'physical_index': 20}, {'structure': None, 'title': 'Form 10-K', 'physical_index': 21}, {'structure': '1', 'title': 'Business Description', 'physical_index': 23}, {'structure': '2', 'title': 'Risk Factors', 'physical_index': 46}, {'structure': '3', 'title': 'Cybersecurity', 'physical_index': 49}, {'structure': '4', 'title': 'Description of Properties', 'physical_index': 50}, {'structure': '5', 'title': 'Legal Proceedings', 'physical_index': 53}, {'structure': '6', 'title': 'Management\u2019s Discussion', 'physical_index': 55}, {'structure': '7', 'title': 'Management\u2019s Report on Internal Control', 'physical_index': 85}, {'structure': '8', 'title': 'Independent Auditor\u2019s Report', 'physical_index': 86}, {'structure': '9', 'title': 'Consolidated Financial Statements', 'physical_index': 88}, {'structure': '10', 'title': 'Notes to Consolidated Financial Statements', 'physical_index': 93}, {'structure': None, 'title': 'Appendices', 'physical_index': 146}, {'structure': '1', 'title': 'Operating Companies', 'physical_index': 146}, {'structure': '2', 'title': 'Stock Transfer Agent', 'physical_index': 147}, {'structure': '3', 'title': 'Directors and Officers of the Company', 'physical_index': 149}]"
+  },
+  {
+    "mode": "process_toc_with_page_numbers",
+    "accuracy": 0.9444444444444444,
+    "incorrect_results": [
+      {
+        "list_index": 14,
+        "answer": "no",
+        "title": "Appendices",
+        "page_number": 146
+      }
+    ]
+  },
+  {
+    "message": "incorrect_results_and_range_logs: [{'list_index': 14, 'title': 'Appendices', 'prev_correct': 93, 'next_correct': 146}]"
+  },
+  {
+    "message": "invalid_results: [{'list_index': 14, 'title': 'Appendices', 'physical_index': 146}]"
+  },
+  {
+    "message": "incorrect_results_and_range_logs: [{'list_index': 14, 'title': 'Appendices', 'prev_correct': 93, 'next_correct': 146}]"
+  },
+  {
+    "message": "invalid_results: [{'list_index': 14, 'title': 'Appendices', 'physical_index': 146}]"
+  },
+  {
+    "message": "incorrect_results_and_range_logs: [{'list_index': 14, 'title': 'Appendices', 'prev_correct': 93, 'next_correct': 146}]"
+  },
+  {
+    "message": "invalid_results: [{'list_index': 14, 'title': 'Appendices', 'physical_index': 146}]"
+  },
+  {
+    "message": "Maximum fix attempts reached"
+  },
+  {
+    "message": "Checking title appearance in start concurrently"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'BERKSHIRE HATHAWAY INC.' before the section title 'OPERATING COMPANIES'. Even with fuzzy matching and ignoring spacing inconsistencies, the section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-31Item3.LegalProceedings', which contains the section title 'Legal Proceedings' right at the start aside from page/header text and spacing differences. There is no other substantive content before this section title.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'BERKSHIRE HATHAWAY INC.' and only after that shows 'STOCK TRANSFER AGENT'. Using fuzzy matching and ignoring spacing/case differences, the section title matches 'STOCK TRANSFER AGENT', but it is not the first content on the page because the company name appears before it.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-71 BERKSHIRE HATHAWAY INC. and Subsidiaries\" before the fuzzy-matched section title \"NOTES TO CONSOLIDATED FINANCIAL STATEMENTS.\" Since the section title is not the first content on the page, the section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content about cybersecurity oversight and risk management, and only later contains the fuzzy-matched section heading 'Item2.DescriptionofProperties'. Since there is substantial content before the section title, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"BERKSHIRE HATHAWAY INC.\" and then \"SHAREHOLDER EVENT INFORMATION,\" which is a fuzzy match to the section title \"Shareholder Event and Meeting Information,\" but it is not the very first content on the page. Since there is other content before the section heading, the section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins immediately with the section title 'Berkshire\u2019s Performance vs. the S&P 500' followed by the section content. Ignoring spacing inconsistencies, there is no other content before the title, so the section starts at the beginning of the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"BERKSHIRE HATHAWAY INC.\" followed by \"DIRECTORS OFFICERS,\" which is a fuzzy match to the section title \"Directors and Officers of the Company.\" Since this matching heading appears as the first substantive content at the top of the page, the section starts at the beginning of the page_text.', 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'BERKSHIRE HATHAWAY INC. 2024 ANNUAL REPORT.' and does not contain 'Preface' at the beginning. Therefore, there is other content before the given section title, so the section does not start at the beginning of this page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549' before the fuzzy-matched section title 'FORM 10-K' appears. Since there is other content before 'Form 10-K', the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content about railroad and energy business regulations, then shows 'Item 1B. Unresolved Staff Comments' and only later 'Item 1C. Cybersecurity'. Since 'Cybersecurity' is not the first content at the beginning of the page_text, the section does not start at the beginning.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-33Item7.Management\u2019sDiscussionandAnalysisofFinancialConditionandResultsofOperations'. This contains the section title 'Management\u2019s Discussion' right at the start, aside from the page/section numbering prefix 'K-33Item7.'. There is no other substantive content before the section title, and fuzzy matching with ignored spaces confirms the section starts at the beginning of the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-1PartI' before 'Item1.BusinessDescription'. Using fuzzy matching and ignoring spacing, the section title 'Business Description' does appear near the beginning as part of 'Item 1. Business Description', but it is not the first content on the page_text because 'K-1 Part I' comes before it.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-64\", \"Item 8. Financial Statements and Supplementary Data\", and then the heading \"REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM\". This is a fuzzy match to an auditor report heading, but it is not the first content on the page. Therefore, the current section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-24Item1A.RiskFactors\". Ignoring spacing inconsistencies and fuzzy matching, the section title \"Risk Factors\" appears immediately at the start as part of this opening line, with only the item label \"Item 1A.\" preceding it and no unrelated content before the section heading. Therefore, the current section starts at the beginning of the page_text.', 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"BERKSHIRE HATHAWAY INC.\" followed by \"To the Shareholders of Berkshire Hathaway Inc.:\". This matches the expected Chairman\u2019s Letter content rather than showing the literal section title first. Since there is other content before any appearance of the section title \"Chairman\u2019s Letter\", the section title is not the first content on the page. Therefore, the current section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-66 BERKSHIRE HATHAWAY INC. and Subsidiaries\" followed by \"CONSOLIDATED BALANCE SHEETS.\" The given section title is \"Consolidated Financial Statements,\" which does not appear as the first content at the beginning of the page. Although there is a fuzzy-related phrase at the end, \"See accompanying Notes to Consolidated Financial Statements,\" it is not the section start and it is not at the beginning.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-63 Management\u2019s Discussion and Analysis\", followed by sections like \"Foreign Currency Risk\", \"Commodity Price Risk\", and \"Item 7A. Quantitative and Qualitative Disclosures About Market Risk\" before the title \"Management\u2019s Report on Internal Control Over Financial Reporting\" appears. Using fuzzy matching and ignoring spaces, the given section title matches later in the page, not at the beginning.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'BERKSHIRE HATHAWAY INC. OPERATING COMPANIES ...' and contains a list of operating companies and employee counts. The section title 'Appendices' does not appear at the beginning of the page_text, and there is clearly other content before any possible appendix-related material. Therefore, the current section does not start at the beginning of this page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "len(group_texts): 2"
+  },
+  {
+    "message": "generate_toc: [{'structure': '1', 'title': 'Part I', 'physical_index': '<physical_index_23>'}, {'structure': '1.1', 'title': 'Item 1. Business Description', 'physical_index': '<physical_index_23>'}, {'structure': '1.1.1', 'title': 'Insurance Businesses', 'physical_index': '<physical_index_23>'}, {'structure': '1.1.1.1', 'title': 'GEICO', 'physical_index': '<physical_index_25>'}, {'structure': '1.1.1.2', 'title': 'Berkshire Hathaway Primary Group', 'physical_index': '<physical_index_25>'}, {'structure': '1.1.1.3', 'title': 'Berkshire Hathaway Reinsurance Group', 'physical_index': '<physical_index_26>'}, {'structure': '1.1.1.3.1', 'title': 'Property/casualty', 'physical_index': '<physical_index_27>'}, {'structure': '1.1.1.3.2', 'title': 'Life/health', 'physical_index': '<physical_index_27>'}, {'structure': '1.1.1.3.3', 'title': 'Retroactive reinsurance', 'physical_index': '<physical_index_27>'}, {'structure': '1.1.1.3.4', 'title': 'Periodic payment annuity', 'physical_index': '<physical_index_28>'}, {'structure': '1.1.1.4', 'title': 'Investments of insurance businesses', 'physical_index': '<physical_index_28>'}, {'structure': '1.1.2', 'title': 'Burlington Northern Santa Fe', 'physical_index': '<physical_index_28>'}, {'structure': '1.1.2.1', 'title': 'Regulatory Matters', 'physical_index': '<physical_index_28>'}, {'structure': '1.1.2.2', 'title': 'Environmental Matters', 'physical_index': '<physical_index_29>'}, {'structure': '1.1.2.3', 'title': 'Competition', 'physical_index': '<physical_index_29>'}, {'structure': '1.1.3', 'title': 'Berkshire Hathaway Energy', 'physical_index': '<physical_index_29>'}, {'structure': '1.1.3.1', 'title': 'Energy businesses', 'physical_index': '<physical_index_29>'}, {'structure': '1.1.3.2', 'title': 'Regulatory Matters', 'physical_index': '<physical_index_31>'}, {'structure': '1.1.3.3', 'title': 'Environmental Matters', 'physical_index': '<physical_index_31>'}, {'structure': '1.1.3.4', 'title': 'Non-Energy Businesses', 'physical_index': '<physical_index_33>'}, {'structure': '1.1.4', 'title': 'Manufacturing Businesses', 'physical_index': '<physical_index_33>'}, {'structure': '1.1.4.1', 'title': 'Industrial products', 'physical_index': '<physical_index_33>'}, {'structure': '1.1.4.1.1', 'title': 'Precision Castparts', 'physical_index': '<physical_index_33>'}, {'structure': '1.1.4.1.2', 'title': 'Lubrizol', 'physical_index': '<physical_index_34>'}, {'structure': '1.1.4.1.3', 'title': 'IMC International Metalworking Companies', 'physical_index': '<physical_index_35>'}, {'structure': '1.1.4.1.4', 'title': 'Marmon', 'physical_index': '<physical_index_35>'}, {'structure': '1.1.4.1.5', 'title': 'Other industrial products', 'physical_index': '<physical_index_36>'}, {'structure': '1.1.4.2', 'title': 'Building Products', 'physical_index': '<physical_index_37>'}, {'structure': '1.1.4.2.1', 'title': 'Clayton', 'physical_index': '<physical_index_37>'}, {'structure': '1.1.4.2.2', 'title': 'Shaw', 'physical_index': '<physical_index_38>'}, {'structure': '1.1.4.2.3', 'title': 'Johns Manville', 'physical_index': '<physical_index_38>'}, {'structure': '1.1.4.2.4', 'title': 'MiTek', 'physical_index': '<physical_index_39>'}, {'structure': '1.1.4.2.5', 'title': 'Benjamin Moore', 'physical_index': '<physical_index_39>'}, {'structure': '1.1.4.2.6', 'title': 'Acme', 'physical_index': '<physical_index_39>'}, {'structure': '1.1.4.3', 'title': 'Consumer Products', 'physical_index': '<physical_index_40>'}, {'structure': '1.1.4.3.1', 'title': 'Recreational vehicles', 'physical_index': '<physical_index_40>'}, {'structure': '1.1.4.3.2', 'title': 'Apparel and footwear', 'physical_index': '<physical_index_40>'}, {'structure': '1.1.4.3.3', 'title': 'Other consumer products', 'physical_index': '<physical_index_41>'}, {'structure': '1.1.4.3.4', 'title': 'Pilot Travel Centers', 'physical_index': '<physical_index_41>'}, {'structure': '1.1.4.3.5', 'title': 'McLane', 'physical_index': '<physical_index_42>'}, {'structure': '1.1.5', 'title': 'Service and Retailing Businesses', 'physical_index': '<physical_index_42>'}, {'structure': '1.1.5.1', 'title': 'Service Businesses', 'physical_index': '<physical_index_42>'}, {'structure': '1.1.5.1.1', 'title': 'FlightSafety', 'physical_index': '<physical_index_42>'}, {'structure': '1.1.5.1.2', 'title': 'NetJets', 'physical_index': '<physical_index_42>'}, {'structure': '1.1.5.1.3', 'title': 'TTI', 'physical_index': '<physical_index_43>'}, {'structure': '1.1.5.1.4', 'title': 'Other', 'physical_index': '<physical_index_43>'}, {'structure': '1.1.5.2', 'title': 'Retailing Businesses', 'physical_index': '<physical_index_43>'}, {'structure': '1.1.5.2.1', 'title': 'Berkshire Hathaway Automotive', 'physical_index': '<physical_index_44>'}, {'structure': '1.1.5.2.2', 'title': 'Home furnishings retailing', 'physical_index': '<physical_index_44>'}, {'structure': '1.1.5.2.3', 'title': 'Other', 'physical_index': '<physical_index_45>'}, {'structure': '1.1.6', 'title': 'Additional information with respect to Berkshire\u2019s businesses', 'physical_index': '<physical_index_45>'}]"
+  },
+  {
+    "message": "convert_physical_index_to_int: [{'structure': '1', 'title': 'Part I', 'physical_index': 23}, {'structure': '1.1', 'title': 'Item 1. Business Description', 'physical_index': 23}, {'structure': '1.1.1', 'title': 'Insurance Businesses', 'physical_index': 23}, {'structure': '1.1.1.1', 'title': 'GEICO', 'physical_index': 25}, {'structure': '1.1.1.2', 'title': 'Berkshire Hathaway Primary Group', 'physical_index': 25}, {'structure': '1.1.1.3', 'title': 'Berkshire Hathaway Reinsurance Group', 'physical_index': 26}, {'structure': '1.1.1.3.1', 'title': 'Property/casualty', 'physical_index': 27}, {'structure': '1.1.1.3.2', 'title': 'Life/health', 'physical_index': 27}, {'structure': '1.1.1.3.3', 'title': 'Retroactive reinsurance', 'physical_index': 27}, {'structure': '1.1.1.3.4', 'title': 'Periodic payment annuity', 'physical_index': 28}, {'structure': '1.1.1.4', 'title': 'Investments of insurance businesses', 'physical_index': 28}, {'structure': '1.1.2', 'title': 'Burlington Northern Santa Fe', 'physical_index': 28}, {'structure': '1.1.2.1', 'title': 'Regulatory Matters', 'physical_index': 28}, {'structure': '1.1.2.2', 'title': 'Environmental Matters', 'physical_index': 29}, {'structure': '1.1.2.3', 'title': 'Competition', 'physical_index': 29}, {'structure': '1.1.3', 'title': 'Berkshire Hathaway Energy', 'physical_index': 29}, {'structure': '1.1.3.1', 'title': 'Energy businesses', 'physical_index': 29}, {'structure': '1.1.3.2', 'title': 'Regulatory Matters', 'physical_index': 31}, {'structure': '1.1.3.3', 'title': 'Environmental Matters', 'physical_index': 31}, {'structure': '1.1.3.4', 'title': 'Non-Energy Businesses', 'physical_index': 33}, {'structure': '1.1.4', 'title': 'Manufacturing Businesses', 'physical_index': 33}, {'structure': '1.1.4.1', 'title': 'Industrial products', 'physical_index': 33}, {'structure': '1.1.4.1.1', 'title': 'Precision Castparts', 'physical_index': 33}, {'structure': '1.1.4.1.2', 'title': 'Lubrizol', 'physical_index': 34}, {'structure': '1.1.4.1.3', 'title': 'IMC International Metalworking Companies', 'physical_index': 35}, {'structure': '1.1.4.1.4', 'title': 'Marmon', 'physical_index': 35}, {'structure': '1.1.4.1.5', 'title': 'Other industrial products', 'physical_index': 36}, {'structure': '1.1.4.2', 'title': 'Building Products', 'physical_index': 37}, {'structure': '1.1.4.2.1', 'title': 'Clayton', 'physical_index': 37}, {'structure': '1.1.4.2.2', 'title': 'Shaw', 'physical_index': 38}, {'structure': '1.1.4.2.3', 'title': 'Johns Manville', 'physical_index': 38}, {'structure': '1.1.4.2.4', 'title': 'MiTek', 'physical_index': 39}, {'structure': '1.1.4.2.5', 'title': 'Benjamin Moore', 'physical_index': 39}, {'structure': '1.1.4.2.6', 'title': 'Acme', 'physical_index': 39}, {'structure': '1.1.4.3', 'title': 'Consumer Products', 'physical_index': 40}, {'structure': '1.1.4.3.1', 'title': 'Recreational vehicles', 'physical_index': 40}, {'structure': '1.1.4.3.2', 'title': 'Apparel and footwear', 'physical_index': 40}, {'structure': '1.1.4.3.3', 'title': 'Other consumer products', 'physical_index': 41}, {'structure': '1.1.4.3.4', 'title': 'Pilot Travel Centers', 'physical_index': 41}, {'structure': '1.1.4.3.5', 'title': 'McLane', 'physical_index': 42}, {'structure': '1.1.5', 'title': 'Service and Retailing Businesses', 'physical_index': 42}, {'structure': '1.1.5.1', 'title': 'Service Businesses', 'physical_index': 42}, {'structure': '1.1.5.1.1', 'title': 'FlightSafety', 'physical_index': 42}, {'structure': '1.1.5.1.2', 'title': 'NetJets', 'physical_index': 42}, {'structure': '1.1.5.1.3', 'title': 'TTI', 'physical_index': 43}, {'structure': '1.1.5.1.4', 'title': 'Other', 'physical_index': 43}, {'structure': '1.1.5.2', 'title': 'Retailing Businesses', 'physical_index': 43}, {'structure': '1.1.5.2.1', 'title': 'Berkshire Hathaway Automotive', 'physical_index': 44}, {'structure': '1.1.5.2.2', 'title': 'Home furnishings retailing', 'physical_index': 44}, {'structure': '1.1.5.2.3', 'title': 'Other', 'physical_index': 45}, {'structure': '1.1.6', 'title': 'Additional information with respect to Berkshire\u2019s businesses', 'physical_index': 45}]"
+  },
+  {
+    "message": "len(group_texts): 2"
+  },
+  {
+    "message": "generate_toc: [{'structure': '7', 'title': 'Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations', 'physical_index': '<physical_index_55>'}, {'structure': '7.1', 'title': 'Results of Operations', 'physical_index': '<physical_index_55>'}, {'structure': '7.1.1', 'title': 'Insurance\u2014Underwriting', 'physical_index': '<physical_index_56>'}, {'structure': '7.1.1.1', 'title': 'GEICO', 'physical_index': '<physical_index_57>'}, {'structure': '7.1.1.2', 'title': 'Berkshire Hathaway Primary Group', 'physical_index': '<physical_index_58>'}, {'structure': '7.1.1.3', 'title': 'Berkshire Hathaway Reinsurance Group', 'physical_index': '<physical_index_59>'}, {'structure': '7.1.1.3.1', 'title': 'Property/casualty', 'physical_index': '<physical_index_59>'}, {'structure': '7.1.1.3.2', 'title': 'Life/health', 'physical_index': '<physical_index_60>'}, {'structure': '7.1.1.3.3', 'title': 'Retroactive reinsurance', 'physical_index': '<physical_index_60>'}, {'structure': '7.1.1.3.4', 'title': 'Periodic payment annuity', 'physical_index': '<physical_index_61>'}, {'structure': '7.1.1.3.5', 'title': 'Variable annuity', 'physical_index': '<physical_index_61>'}, {'structure': '7.1.2', 'title': 'Insurance\u2014Investment Income', 'physical_index': '<physical_index_61>'}, {'structure': '7.1.3', 'title': 'Burlington Northern Santa Fe', 'physical_index': '<physical_index_63>'}, {'structure': '7.1.4', 'title': 'Berkshire Hathaway Energy', 'physical_index': '<physical_index_65>'}, {'structure': '7.1.5', 'title': 'Manufacturing, Service and Retailing', 'physical_index': '<physical_index_67>'}, {'structure': '7.1.5.1', 'title': 'Manufacturing', 'physical_index': '<physical_index_68>'}, {'structure': '7.1.5.1.1', 'title': 'Industrial products', 'physical_index': '<physical_index_68>'}, {'structure': '7.1.5.1.2', 'title': 'Building products', 'physical_index': '<physical_index_70>'}, {'structure': '7.1.5.1.3', 'title': 'Consumer products', 'physical_index': '<physical_index_71>'}, {'structure': '7.1.5.2', 'title': 'Service and retailing', 'physical_index': '<physical_index_72>'}, {'structure': '7.1.5.2.1', 'title': 'Service', 'physical_index': '<physical_index_72>'}, {'structure': '7.1.5.2.2', 'title': 'Retailing', 'physical_index': '<physical_index_73>'}, {'structure': '7.1.5.2.3', 'title': 'Pilot Travel Centers', 'physical_index': '<physical_index_74>'}, {'structure': '7.1.5.2.4', 'title': 'McLane', 'physical_index': '<physical_index_75>'}, {'structure': '7.1.6', 'title': 'Non-Controlled Businesses', 'physical_index': '<physical_index_75>'}, {'structure': '7.1.7', 'title': 'Investment Gains (Losses)', 'physical_index': '<physical_index_76>'}, {'structure': '7.1.8', 'title': 'Other', 'physical_index': '<physical_index_76>'}, {'structure': '7.2', 'title': 'Financial Condition', 'physical_index': '<physical_index_77>'}, {'structure': '7.2.1', 'title': 'Contractual Obligations', 'physical_index': '<physical_index_78>'}, {'structure': '7.2.2', 'title': 'Critical Accounting Estimates', 'physical_index': '<physical_index_78>'}, {'structure': '7.2.2.1', 'title': 'Property and casualty insurance unpaid losses', 'physical_index': '<physical_index_78>'}, {'structure': '7.2.2.1.1', 'title': 'GEICO', 'physical_index': '<physical_index_79>'}, {'structure': '7.2.2.1.2', 'title': 'Berkshire Hathaway Reinsurance Group', 'physical_index': '<physical_index_79>'}, {'structure': '7.2.2.1.3', 'title': 'Retroactive reinsurance', 'physical_index': '<physical_index_81>'}, {'structure': '7.2.2.2', 'title': 'Other Critical Accounting Estimates', 'physical_index': '<physical_index_82>'}, {'structure': '7.2.3', 'title': 'Market Risk Disclosures', 'physical_index': '<physical_index_83>'}, {'structure': '7.2.3.1', 'title': 'Equity Price Risk', 'physical_index': '<physical_index_83>'}, {'structure': '7.2.3.2', 'title': 'Interest Rate Risk', 'physical_index': '<physical_index_84>'}, {'structure': '7.2.3.3', 'title': 'Foreign Currency Risk', 'physical_index': '<physical_index_84>'}, {'structure': '7.2.3.4', 'title': 'Commodity Price Risk', 'physical_index': '<physical_index_85>'}, {'structure': '7A', 'title': 'Quantitative and Qualitative Disclosures About Market Risk', 'physical_index': '<physical_index_85>'}, {'structure': '8', 'title': 'Management\u2019s Report on Internal Control Over Financial Reporting', 'physical_index': '<physical_index_85>'}]"
+  },
+  {
+    "message": "convert_physical_index_to_int: [{'structure': '7', 'title': 'Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations', 'physical_index': 55}, {'structure': '7.1', 'title': 'Results of Operations', 'physical_index': 55}, {'structure': '7.1.1', 'title': 'Insurance\u2014Underwriting', 'physical_index': 56}, {'structure': '7.1.1.1', 'title': 'GEICO', 'physical_index': 57}, {'structure': '7.1.1.2', 'title': 'Berkshire Hathaway Primary Group', 'physical_index': 58}, {'structure': '7.1.1.3', 'title': 'Berkshire Hathaway Reinsurance Group', 'physical_index': 59}, {'structure': '7.1.1.3.1', 'title': 'Property/casualty', 'physical_index': 59}, {'structure': '7.1.1.3.2', 'title': 'Life/health', 'physical_index': 60}, {'structure': '7.1.1.3.3', 'title': 'Retroactive reinsurance', 'physical_index': 60}, {'structure': '7.1.1.3.4', 'title': 'Periodic payment annuity', 'physical_index': 61}, {'structure': '7.1.1.3.5', 'title': 'Variable annuity', 'physical_index': 61}, {'structure': '7.1.2', 'title': 'Insurance\u2014Investment Income', 'physical_index': 61}, {'structure': '7.1.3', 'title': 'Burlington Northern Santa Fe', 'physical_index': 63}, {'structure': '7.1.4', 'title': 'Berkshire Hathaway Energy', 'physical_index': 65}, {'structure': '7.1.5', 'title': 'Manufacturing, Service and Retailing', 'physical_index': 67}, {'structure': '7.1.5.1', 'title': 'Manufacturing', 'physical_index': 68}, {'structure': '7.1.5.1.1', 'title': 'Industrial products', 'physical_index': 68}, {'structure': '7.1.5.1.2', 'title': 'Building products', 'physical_index': 70}, {'structure': '7.1.5.1.3', 'title': 'Consumer products', 'physical_index': 71}, {'structure': '7.1.5.2', 'title': 'Service and retailing', 'physical_index': 72}, {'structure': '7.1.5.2.1', 'title': 'Service', 'physical_index': 72}, {'structure': '7.1.5.2.2', 'title': 'Retailing', 'physical_index': 73}, {'structure': '7.1.5.2.3', 'title': 'Pilot Travel Centers', 'physical_index': 74}, {'structure': '7.1.5.2.4', 'title': 'McLane', 'physical_index': 75}, {'structure': '7.1.6', 'title': 'Non-Controlled Businesses', 'physical_index': 75}, {'structure': '7.1.7', 'title': 'Investment Gains (Losses)', 'physical_index': 76}, {'structure': '7.1.8', 'title': 'Other', 'physical_index': 76}, {'structure': '7.2', 'title': 'Financial Condition', 'physical_index': 77}, {'structure': '7.2.1', 'title': 'Contractual Obligations', 'physical_index': 78}, {'structure': '7.2.2', 'title': 'Critical Accounting Estimates', 'physical_index': 78}, {'structure': '7.2.2.1', 'title': 'Property and casualty insurance unpaid losses', 'physical_index': 78}, {'structure': '7.2.2.1.1', 'title': 'GEICO', 'physical_index': 79}, {'structure': '7.2.2.1.2', 'title': 'Berkshire Hathaway Reinsurance Group', 'physical_index': 79}, {'structure': '7.2.2.1.3', 'title': 'Retroactive reinsurance', 'physical_index': 81}, {'structure': '7.2.2.2', 'title': 'Other Critical Accounting Estimates', 'physical_index': 82}, {'structure': '7.2.3', 'title': 'Market Risk Disclosures', 'physical_index': 83}, {'structure': '7.2.3.1', 'title': 'Equity Price Risk', 'physical_index': 83}, {'structure': '7.2.3.2', 'title': 'Interest Rate Risk', 'physical_index': 84}, {'structure': '7.2.3.3', 'title': 'Foreign Currency Risk', 'physical_index': 84}, {'structure': '7.2.3.4', 'title': 'Commodity Price Risk', 'physical_index': 85}, {'structure': '7A', 'title': 'Quantitative and Qualitative Disclosures About Market Risk', 'physical_index': 85}, {'structure': '8', 'title': 'Management\u2019s Report on Internal Control Over Financial Reporting', 'physical_index': 85}]"
+  },
+  {
+    "message": "len(group_texts): 3"
+  },
+  {
+    "message": "generate_toc: [{'structure': '1', 'title': 'Significant accounting policies and practices', 'physical_index': '<physical_index_93>'}, {'structure': '1.a', 'title': 'Nature of operations and basis of consolidation', 'physical_index': '<physical_index_93>'}, {'structure': '1.b', 'title': 'Use of estimates in preparation of financial statements', 'physical_index': '<physical_index_93>'}, {'structure': '1.c', 'title': 'Cash and cash equivalents and short-term investments in U.S. Treasury Bills', 'physical_index': '<physical_index_93>'}, {'structure': '1.d', 'title': 'Investments in fixed maturity securities', 'physical_index': '<physical_index_94>'}, {'structure': '1.e', 'title': 'Investments in equity securities', 'physical_index': '<physical_index_94>'}, {'structure': '1.f', 'title': 'Investments under the equity method', 'physical_index': '<physical_index_94>'}, {'structure': '1.g', 'title': 'Loans and finance receivables', 'physical_index': '<physical_index_94>'}, {'structure': '1.h', 'title': 'Other receivables', 'physical_index': '<physical_index_95>'}, {'structure': '1.i', 'title': 'Derivatives', 'physical_index': '<physical_index_95>'}, {'structure': '1.j', 'title': 'Fair value measurements', 'physical_index': '<physical_index_95>'}, {'structure': '1.k', 'title': 'Inventories', 'physical_index': '<physical_index_95>'}, {'structure': '1.l', 'title': 'Property, plant and equipment and equipment held for lease', 'physical_index': '<physical_index_96>'}, {'structure': '1.m', 'title': 'Leases', 'physical_index': '<physical_index_96>'}, {'structure': '1.n', 'title': 'Goodwill and other intangible assets', 'physical_index': '<physical_index_97>'}, {'structure': '1.o', 'title': 'Revenue recognition', 'physical_index': '<physical_index_97>'}, {'structure': '1.p', 'title': 'Losses and loss adjustment expenses', 'physical_index': '<physical_index_98>'}, {'structure': '1.q', 'title': 'Retroactive reinsurance contracts', 'physical_index': '<physical_index_98>'}, {'structure': '1.r', 'title': 'Insurance policy acquisition costs', 'physical_index': '<physical_index_99>'}, {'structure': '1.s', 'title': 'Life, annuity and health insurance benefits', 'physical_index': '<physical_index_99>'}, {'structure': '1.t', 'title': 'Regulated utilities and energy businesses', 'physical_index': '<physical_index_99>'}, {'structure': '1.u', 'title': 'Foreign currency', 'physical_index': '<physical_index_99>'}, {'structure': '1.v', 'title': 'Income taxes', 'physical_index': '<physical_index_100>'}, {'structure': '1.w', 'title': 'Accounting pronouncements adopted in 2024', 'physical_index': '<physical_index_100>'}, {'structure': '1.x', 'title': 'Accounting pronouncements to be adopted subsequent to December 31, 2024', 'physical_index': '<physical_index_100>'}, {'structure': '1.y', 'title': 'Reclassifications of certain balances in 2023', 'physical_index': '<physical_index_101>'}, {'structure': '2', 'title': 'Significant business acquisitions and other transactions', 'physical_index': '<physical_index_102>'}, {'structure': '3', 'title': 'Investments in fixed maturity securities', 'physical_index': '<physical_index_103>'}, {'structure': '4', 'title': 'Investments in equity securities', 'physical_index': '<physical_index_103>'}, {'structure': '5', 'title': 'Equity method investments', 'physical_index': '<physical_index_104>'}, {'structure': '6', 'title': 'Investment gains (losses)', 'physical_index': '<physical_index_106>'}, {'structure': '7', 'title': 'Loans and finance receivables', 'physical_index': '<physical_index_106>'}, {'structure': '8', 'title': 'Other receivables', 'physical_index': '<physical_index_107>'}, {'structure': '9', 'title': 'Inventories', 'physical_index': '<physical_index_107>'}, {'structure': '10', 'title': 'Property, plant and equipment', 'physical_index': '<physical_index_108>'}, {'structure': '11', 'title': 'Equipment held for lease', 'physical_index': '<physical_index_109>'}, {'structure': '12', 'title': 'Leases', 'physical_index': '<physical_index_109>'}, {'structure': '13', 'title': 'Goodwill and other intangible assets', 'physical_index': '<physical_index_110>'}, {'structure': '14', 'title': 'Supplemental cash flow information', 'physical_index': '<physical_index_110>'}, {'structure': '15', 'title': 'Dividend restrictions \u2013 Insurance subsidiaries', 'physical_index': '<physical_index_111>'}, {'structure': '16', 'title': 'Unpaid losses and loss adjustment expenses', 'physical_index': '<physical_index_111>'}, {'structure': '17', 'title': 'Retroactive reinsurance contracts', 'physical_index': '<physical_index_118>'}, {'structure': '18', 'title': 'Long-duration insurance contracts', 'physical_index': '<physical_index_119>'}, {'structure': '19', 'title': 'Notes payable and other borrowings', 'physical_index': '<physical_index_120>'}, {'structure': '20', 'title': 'Income taxes', 'physical_index': '<physical_index_122>'}, {'structure': '21', 'title': 'Fair value measurements', 'physical_index': '<physical_index_124>'}, {'structure': '22', 'title': 'Common stock', 'physical_index': '<physical_index_126>'}, {'structure': '23', 'title': 'Revenues from contracts with customers', 'physical_index': '<physical_index_127>'}, {'structure': '24', 'title': 'Pension plans', 'physical_index': '<physical_index_128>'}, {'structure': '25', 'title': 'Accumulated other comprehensive income', 'physical_index': '<physical_index_130>'}, {'structure': '26', 'title': 'Business segment data', 'physical_index': '<physical_index_130>'}, {'structure': '27', 'title': 'Contingencies and commitments', 'physical_index': '<physical_index_135>'}, {'structure': '28', 'title': 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', 'physical_index': '<physical_index_139>'}, {'structure': '29', 'title': 'Item 9A. Controls and Procedures', 'physical_index': '<physical_index_139>'}, {'structure': '30', 'title': 'Item 9B. Other Information', 'physical_index': '<physical_index_139>'}, {'structure': '31', 'title': 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspection', 'physical_index': '<physical_index_139>'}, {'structure': '32', 'title': 'Part III', 'physical_index': '<physical_index_139>'}, {'structure': '33', 'title': 'Part IV', 'physical_index': '<physical_index_139>'}, {'structure': '33.a', 'title': 'Item 15. Exhibits and Financial Statement Schedules', 'physical_index': '<physical_index_139>'}, {'structure': '34', 'title': 'REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM', 'physical_index': '<physical_index_140>'}, {'structure': '35', 'title': 'BERKSHIRE HATHAWAY INC. (Parent Company) Condensed Financial Information', 'physical_index': '<physical_index_141>'}, {'structure': '35.a', 'title': 'Schedule I', 'physical_index': '<physical_index_141>'}, {'structure': '35.b', 'title': 'Balance Sheets', 'physical_index': '<physical_index_141>'}, {'structure': '35.c', 'title': 'Statements of Earnings and Comprehensive Income', 'physical_index': '<physical_index_141>'}, {'structure': '35.d', 'title': 'Statements of Cash Flows', 'physical_index': '<physical_index_142>'}, {'structure': '35.e', 'title': 'Note to Condensed Financial Information', 'physical_index': '<physical_index_142>'}, {'structure': '36', 'title': 'EXHIBIT INDEX', 'physical_index': '<physical_index_143>'}, {'structure': '37', 'title': 'SIGNATURES', 'physical_index': '<physical_index_145>'}, {'structure': '38', 'title': 'BERKSHIRE HATHAWAY INC. OPERATING COMPANIES', 'physical_index': '<physical_index_146>'}]"
+  },
+  {
+    "message": "convert_physical_index_to_int: [{'structure': '1', 'title': 'Significant accounting policies and practices', 'physical_index': 93}, {'structure': '1.a', 'title': 'Nature of operations and basis of consolidation', 'physical_index': 93}, {'structure': '1.b', 'title': 'Use of estimates in preparation of financial statements', 'physical_index': 93}, {'structure': '1.c', 'title': 'Cash and cash equivalents and short-term investments in U.S. Treasury Bills', 'physical_index': 93}, {'structure': '1.d', 'title': 'Investments in fixed maturity securities', 'physical_index': 94}, {'structure': '1.e', 'title': 'Investments in equity securities', 'physical_index': 94}, {'structure': '1.f', 'title': 'Investments under the equity method', 'physical_index': 94}, {'structure': '1.g', 'title': 'Loans and finance receivables', 'physical_index': 94}, {'structure': '1.h', 'title': 'Other receivables', 'physical_index': 95}, {'structure': '1.i', 'title': 'Derivatives', 'physical_index': 95}, {'structure': '1.j', 'title': 'Fair value measurements', 'physical_index': 95}, {'structure': '1.k', 'title': 'Inventories', 'physical_index': 95}, {'structure': '1.l', 'title': 'Property, plant and equipment and equipment held for lease', 'physical_index': 96}, {'structure': '1.m', 'title': 'Leases', 'physical_index': 96}, {'structure': '1.n', 'title': 'Goodwill and other intangible assets', 'physical_index': 97}, {'structure': '1.o', 'title': 'Revenue recognition', 'physical_index': 97}, {'structure': '1.p', 'title': 'Losses and loss adjustment expenses', 'physical_index': 98}, {'structure': '1.q', 'title': 'Retroactive reinsurance contracts', 'physical_index': 98}, {'structure': '1.r', 'title': 'Insurance policy acquisition costs', 'physical_index': 99}, {'structure': '1.s', 'title': 'Life, annuity and health insurance benefits', 'physical_index': 99}, {'structure': '1.t', 'title': 'Regulated utilities and energy businesses', 'physical_index': 99}, {'structure': '1.u', 'title': 'Foreign currency', 'physical_index': 99}, {'structure': '1.v', 'title': 'Income taxes', 'physical_index': 100}, {'structure': '1.w', 'title': 'Accounting pronouncements adopted in 2024', 'physical_index': 100}, {'structure': '1.x', 'title': 'Accounting pronouncements to be adopted subsequent to December 31, 2024', 'physical_index': 100}, {'structure': '1.y', 'title': 'Reclassifications of certain balances in 2023', 'physical_index': 101}, {'structure': '2', 'title': 'Significant business acquisitions and other transactions', 'physical_index': 102}, {'structure': '3', 'title': 'Investments in fixed maturity securities', 'physical_index': 103}, {'structure': '4', 'title': 'Investments in equity securities', 'physical_index': 103}, {'structure': '5', 'title': 'Equity method investments', 'physical_index': 104}, {'structure': '6', 'title': 'Investment gains (losses)', 'physical_index': 106}, {'structure': '7', 'title': 'Loans and finance receivables', 'physical_index': 106}, {'structure': '8', 'title': 'Other receivables', 'physical_index': 107}, {'structure': '9', 'title': 'Inventories', 'physical_index': 107}, {'structure': '10', 'title': 'Property, plant and equipment', 'physical_index': 108}, {'structure': '11', 'title': 'Equipment held for lease', 'physical_index': 109}, {'structure': '12', 'title': 'Leases', 'physical_index': 109}, {'structure': '13', 'title': 'Goodwill and other intangible assets', 'physical_index': 110}, {'structure': '14', 'title': 'Supplemental cash flow information', 'physical_index': 110}, {'structure': '15', 'title': 'Dividend restrictions \u2013 Insurance subsidiaries', 'physical_index': 111}, {'structure': '16', 'title': 'Unpaid losses and loss adjustment expenses', 'physical_index': 111}, {'structure': '17', 'title': 'Retroactive reinsurance contracts', 'physical_index': 118}, {'structure': '18', 'title': 'Long-duration insurance contracts', 'physical_index': 119}, {'structure': '19', 'title': 'Notes payable and other borrowings', 'physical_index': 120}, {'structure': '20', 'title': 'Income taxes', 'physical_index': 122}, {'structure': '21', 'title': 'Fair value measurements', 'physical_index': 124}, {'structure': '22', 'title': 'Common stock', 'physical_index': 126}, {'structure': '23', 'title': 'Revenues from contracts with customers', 'physical_index': 127}, {'structure': '24', 'title': 'Pension plans', 'physical_index': 128}, {'structure': '25', 'title': 'Accumulated other comprehensive income', 'physical_index': 130}, {'structure': '26', 'title': 'Business segment data', 'physical_index': 130}, {'structure': '27', 'title': 'Contingencies and commitments', 'physical_index': 135}, {'structure': '28', 'title': 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', 'physical_index': 139}, {'structure': '29', 'title': 'Item 9A. Controls and Procedures', 'physical_index': 139}, {'structure': '30', 'title': 'Item 9B. Other Information', 'physical_index': 139}, {'structure': '31', 'title': 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspection', 'physical_index': 139}, {'structure': '32', 'title': 'Part III', 'physical_index': 139}, {'structure': '33', 'title': 'Part IV', 'physical_index': 139}, {'structure': '33.a', 'title': 'Item 15. Exhibits and Financial Statement Schedules', 'physical_index': 139}, {'structure': '34', 'title': 'REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM', 'physical_index': 140}, {'structure': '35', 'title': 'BERKSHIRE HATHAWAY INC. (Parent Company) Condensed Financial Information', 'physical_index': 141}, {'structure': '35.a', 'title': 'Schedule I', 'physical_index': 141}, {'structure': '35.b', 'title': 'Balance Sheets', 'physical_index': 141}, {'structure': '35.c', 'title': 'Statements of Earnings and Comprehensive Income', 'physical_index': 141}, {'structure': '35.d', 'title': 'Statements of Cash Flows', 'physical_index': 142}, {'structure': '35.e', 'title': 'Note to Condensed Financial Information', 'physical_index': 142}, {'structure': '36', 'title': 'EXHIBIT INDEX', 'physical_index': 143}, {'structure': '37', 'title': 'SIGNATURES', 'physical_index': 145}, {'structure': '38', 'title': 'BERKSHIRE HATHAWAY INC. OPERATING COMPANIES', 'physical_index': 146}]"
+  },
+  {
+    "mode": "process_toc_with_page_numbers",
+    "accuracy": 1.0,
+    "incorrect_results": []
+  },
+  {
+    "message": "Checking title appearance in start concurrently"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content about Lubrizol before the title 'IMC International Metalworking Companies' appears. Although the section title does appear in the page_text with spacing removed ('IMCInternationalMetalworkingCompanies'), it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content, including 'K-5', discussion text, and the section 'Property/casualty' before the title 'Life/health' appears. Therefore, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-11 Non-Energy Businesses', followed by HomeServices and Manufacturing Businesses sections. The section title 'Industrial products' appears later in the page_text as 'Industrialproduc ts' (fuzzy match with spacing inconsistency), so it does not start at the beginning.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with unrelated content about PCC and only later contains the section title 'Lubrizol'. Since there is substantial content before 'Lubrizol', the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content about JM, then MiTek, then Benjamin Moore before the title 'Acme' appears. Since 'Acme' is not the first content at the beginning of the page_text, the current section does not start at the beginning.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with content about NetJets, and the section title \"TTI\" appears only later in the text after that earlier content. Therefore, the current section does not start at the beginning of the given page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content about Pilot, then McLane, Service and Retailing Businesses, Service Businesses, and FlightSafety before the title 'NetJets' appears. Since 'NetJets' is not the first content at the beginning of the page_text, the current section does not start at the beginning.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-1PartI\" before the fuzzy-matched section title \"Item1.BusinessDescription\". Since there is other content preceding the section title, the section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content about environmental laws and asset retirement obligations before the title 'McLane' appears. Since 'McLane' is not the first content on the page_text, the current section does not start at the beginning.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-16Shaw'. Using fuzzy matching and ignoring spacing, the first actual section title content is 'Shaw', which appears at the start of the page text aside from the page marker 'K-16'. There is no other section content before 'Shaw'; 'Johns Manville' appears later.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-1PartI\". Using fuzzy matching and ignoring spacing, the section title \"Part I\" matches the beginning portion \"PartI\", but it is preceded by other content: \"K-1\". Therefore, the current section title is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content about shoe businesses ('The BH Shoe Holdings Group' and 'Brooks Sports, Inc.'). The section title 'Other consumer products' appears later in the text, not at the beginning. Ignoring spacing inconsistencies, there is clearly other content before the section title.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content about Lubrizol and then IMC International Metalworking Companies. The section title 'Marmon' appears later in the page_text, after substantial preceding content. Therefore, the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content about NetJets, then a 'TTI' section, and only later shows the title 'Other'. Since there is substantial content before the section title 'Other', the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content about JM before the heading 'MiTek' appears. Since there is clearly other section content preceding the title 'MiTek', the MiTek section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content ('K-5...' and preceding paragraphs) before the section title 'Property/casualty' appears. Although the title is present, it is not the first content on the page_text, so the section does not start at the beginning.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content about CTB, LSPI, W&W|AFCO, and the heading 'Building Products' before the section title 'Clayton' appears. Therefore, even though 'Clayton' is present, it does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content about the brick industry and EPA MACT standards before the section title appears. The section title 'Consumer Products' does appear later in the text (fuzzy match with spacing inconsistency as 'ConsumerProduc ts'), but it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content, specifically 'K-9 Regulatory Matters' and several paragraphs under that section, before the title 'Environmental Matters' appears later. Therefore, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content about environmental laws and then the 'McLane' section before the title 'ServiceandRetailingBusinesses' appears. Even with fuzzy matching and ignoring spaces, the given section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-18...' about brick industry/MACT, followed by 'Consumer Products', and only then the section title 'Recreationalvehicles' appears. Using fuzzy matching and ignoring spaces, 'Recreational vehicles' is present, but it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'K-7 Environmental Matters', followed by sections on environmental regulations, competition, and 'Berkshire Hathaway Energy' before the title 'Energy businesses' appears. Therefore, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content about 'Periodic payment annuity' and insurance investments. The section title 'Burlington Northern Santa Fe' appears later in the page_text, not at the beginning. Even with fuzzy matching and ignoring spacing inconsistencies, the current section does not start at the beginning of the given page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text contains substantial content before the section title, including discussion of CTB, LSPI, and W&W|AFCO. The section title appears later as a fuzzy match: 'BuildingProduc ts', which matches 'Building Products' ignoring spacing inconsistencies. Since this title is not the first content on the page, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-6Periodicpaymentannui ty', which fuzzily matches the section title 'Periodic payment annuity' after ignoring spacing inconsistencies. Although 'K-6' appears before it, that looks like a page/header marker rather than other section content. So the current section title is effectively the first content at the start of the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with unrelated content about environmental laws, then a 'McLane' section, then 'Service and Retailing Businesses', and only after that appears the target section title 'Service Businesses'. Since there is substantial content before 'Service Businesses', the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content such as \u201cK-11\u201d, \u201cNon-Energy Businesses\u201d, \u201cHomeServices...\u201d, and \u201cManufacturing Businesses\u201d before the section title \u201cPrecision Castparts\u201d appears later in the text (under \u201cIndustrial products\u201d). Therefore, the current section title is not the first content in the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content about non-U.S. insurance regulation and then discusses Berkshire\u2019s underwriting operations before reaching the subsection title 'GEICO\u2014GEICO is headquartered...'. Since 'GEICO' is not the first content at the beginning of the page_text, the GEICO section does not start at the beginning.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-7EnvironmentalMatters'. Ignoring spacing inconsistencies, the section title 'Environmental Matters' matches 'EnvironmentalMatters' and appears as the first substantive content at the start of the page_text. The 'K-7' looks like a page marker, not preceding section content.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content, including 'K-7 Environmental Matters' and several paragraphs under that section, before the title 'Competition' appears. Therefore, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-1 Part I Item 1. Business Description\" and several paragraphs about Berkshire Hathaway before the heading \"Insurance Businesses\" appears. Therefore, the current section title is not the first content on the page_text, even with fuzzy matching and ignoring spacing inconsistencies.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content about National Indemnity Company, BHHC, BHSI, Alleghany, MedPro, USLI, GUARD, and BH Direct. The section title 'Berkshire Hathaway Reinsurance Group' appears much later in the page_text as 'BerkshireHathawayReinsuranceGroup\u2014...'. Even with fuzzy matching and ignoring spaces, it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content for a different section, 'Shaw', and only later contains the title 'JohnsManville' (fuzzy match for 'Johns Manville'). Since there is substantial content before the current section title, the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content about shoe businesses and other consumer products. The section title \"Pilot Travel Centers\" appears later in the text, not at the beginning. Even with fuzzy matching and ignoring spacing inconsistencies, the first content is not the section title.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-23Other\". The section title \"Other\" does appear at the start area, but it is preceded by other content: \"K-23\". Since there is content before the section title, the section does not start at the very beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content ('K-23 Other ...') about retailing businesses, See\u2019s, Pampered Chef, OTC, and Louis before the title 'Additional information with respect to Berkshire\u2019s businesses' appears. So the given section title is not the first content on the page, even allowing for fuzzy matching and ignoring spacing inconsistencies.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'K-5', discussion of business written, 'Property/casualty', and 'Life/health' before the title 'Retroactivereinsurance' appears. Although fuzzy matching and ignoring spaces identifies the section title in the text, it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content about NetJets, then TTI, Other, and several other businesses before the title 'Retailing Businesses' appears near the end. Since there is substantial content before the section title, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'K-6', 'Periodic payment annuity', insurance investments, and 'Burlington Northern Santa Fe' before the section title 'Regulatory Matters' appears later in the text. Using fuzzy matching and ignoring spacing inconsistencies, 'RegulatoryMatters' is clearly not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-22 Berkshire Hathaway Automotive\" (ignoring spacing), so there is other content (the page marker \"K-22\") before the section title. Therefore, the section title is not the very first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content about the brick industry, then 'Consumer Products', then 'Recreational vehicles'. The section title 'Apparel and footwear' appears later in the page_text as 'Apparelandfootwear' after those earlier contents. So the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-9RegulatoryMatters'. Ignoring spacing inconsistencies and doing fuzzy matching, this clearly matches the section title 'Regulatory Matters' at the very start of the page text, with only a page marker ('K-9') preceding it rather than substantive content. So the section starts at the beginning of the given page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'K-7', 'Environmental Matters', and 'Competition' before the section title 'Berkshire Hathaway Energy' appears. Although the section title is present in the page_text (as 'BerkshireHathawayEnergy' without spaces), it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content, specifically the section 'Automotive' and several paragraphs about Berkshire Hathaway Automotive, before the title 'Homefurnishingsretailing' appears. Although the section title does appear in the page_text with spaces removed, it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-11Non-EnergyBusinesses'. Ignoring spacing inconsistencies, this matches the section title 'Non-Energy Businesses' at the very start of the page text, aside from the page marker 'K-11' immediately before it. Since there is other content before the section title, the section does not start at the absolute beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-11 Non-Energy Businesses\" and several paragraphs about HomeServices of America. The section title \"Manufacturing Businesses\" appears later in the page_text, not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the current section does not start at the beginning of the given page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content about JM and then the section title 'MiTek' appears, followed by the section title 'BenjaminMoore'. Since there is substantial content before 'Benjamin Moore', the current section does not start at the beginning of the page_text. Using fuzzy matching and ignoring spaces, 'Benjamin Moore' matches 'BenjaminMoore' in the text, but it is not the first content.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'K-14' and multiple sections including Retail Solutions, Metal Services, Electrical, Plumbing & Refrigeration, Industrial Products, Rail & Leasing, Crane Services, and Medical. The section title 'Other industrial products' appears much later in the page_text, not at the beginning. Fuzzy matching and ignoring spaces still show that the title is not the first content.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with unrelated content about environmental laws, then sections for McLane and Service and Retailing Businesses before the title 'FlightSafety' appears later. Since 'FlightSafety' is not the first content at the beginning of the page_text, the current section does not start at the beginning.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content about non-U.S. insurance regulation and then discusses Berkshire\u2019s insurance underwriting operations, GEICO, and only later contains the title-like text 'BerkshireHathawayPrimaryGroup\u2014'. So the section title does appear in the page_text by fuzzy matching, but it is not the first content at the beginning.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-6 Periodic payment annuity ...' and several paragraphs about that topic. The section title 'Investments of insurance businesses' appears later in the page_text, not at the beginning. Ignoring spacing inconsistencies, it fuzzy-matches the later text 'Investmentsofinsurancebusinesses'. Therefore, the current section does not start at the beginning of the given page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "mode": "process_toc_with_page_numbers",
+    "accuracy": 1.0,
+    "incorrect_results": []
+  },
+  {
+    "message": "Checking title appearance in start concurrently"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-123\" before the section title \"SIGNATURES\". Even with fuzzy matching and ignoring spacing inconsistencies, there is other content preceding the section title, so the section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-82 Notes to Consolidated Financial Statements' and section '(4) Investments in equity securities'. The target section title 'Equity method investments' appears later as '(5) Equity method investments', so it does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-78 Notes to Consolidated Financial Statements\" and \"(1) Significant accounting policies and practices\" before the fuzzy-matched section title \"(v) Income taxes\" appears. Therefore, the section title is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-72 Notes to Consolidated Financial Statements\" and then \"(1) Significant accounting policies and practices\" before the target section title \"(d) Investments in fixed maturity securities\" appears. Even with fuzzy matching and ignoring spaces, the section title is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure\" and \"null\" before \"Item 9A. Controls and Procedures\" appears. So the current section title is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-121' before the fuzzy-matched section title 'EXHIBIT INDEX' (shown as 'EXHIBITINDEX'). Since there is other content before the section title, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-77 Notes to Consolidated Financial Statements\" and then section \"(1) Significant accounting policies and practices\" before the target section appears as \"(r) Insurance policy acquisition costs\". Using fuzzy matching and ignoring spacing inconsistencies, the target section is present, but it does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-74 Notes to Consolidated Financial Statements' and '(1) Significant accounting policies and practices' before the target section title. The target section title does appear fuzzily as '(l) Property, plant and equipment and equipment held for lease', but it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-75 Notes to Consolidated Financial Statements', then '(1) Significant accounting policies and practices', then '(n) Goodwill and other intangible assets'. The target section title 'Revenue recognition' appears later as '(o) Revenue recognition', so it does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-96 Notes to Consolidated Financial Statements\" before the section title. The section title does appear near the beginning as \"(17) Retroactive reinsurance contracts\" with spacing removed, which fuzzily matches the given title, but it is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-81 Notes to Consolidated Financial Statements' and section '(2) Significant business acquisitions and other transactions'. The target section title 'Investments in fixed maturity securities' appears later as '(3) Investments in fixed maturity securities', so it does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-117 Item 9...', followed by Item 9A, Item 9B, and Item 9C. The section title 'Part III' appears later in the page_text, not at the beginning. Even with fuzzy matching and ignoring spaces, 'Part III' is clearly not the first content.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-88 Notes to Consolidated Financial Statements' and section '(13) Goodwill and other intangible assets'. The target section title 'Supplemental cash flow information' appears later as '(14) Supplemental cash flow information'. Even with fuzzy matching and ignoring spaces, it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-80 Notes to Consolidated Financial Statements\" before the section heading. The section title does appear near the top as a fuzzy match to \"(2) Significant business acquisitions and other transactions\", ignoring spacing inconsistencies, but it is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-113 Notes to Consolidated Financial Statements' and section '(26) Business segment data'. The target section title 'Contingencies and commitments' appears later as '(27) Contingencies and commitments'. Since there is preceding content before this section title, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-108 Notes to Consolidated Financial Statements' and section '(24) Pension plans'. The target section title 'Accumulated other comprehensive income' appears later as '(25) Accumulated other comprehensive income'. Even with fuzzy matching and ignoring spaces, it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-118\" before the fuzzy-matched section title \"REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM\" (shown as \"REPORTOFINDEPENDE NTREGISTEREDPUBLICACCOUNT INGFIRM\"). Since there is other content before the section title, the section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-119\" before the fuzzy-matched section title \"BERKSHIRE HATHAWAY INC. (Parent Company) Condensed Financial Information\" appears. Even ignoring spacing inconsistencies, there is preceding content (the page number), so the section title is not the first content on the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'Notes to Consolidated Financial Statements' and section '(15) Dividend restrictions \u2013 Insurance subsidiaries'. The target section title 'Unpaid losses and loss adjustment expenses' appears later as '(16) Unpaid losses and loss adjustment expenses'. So the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-106 Notes to Consolidated Financial Statements' and section '(23) Revenues from contracts with customers'. The target section title 'Pension plans' appears later as '(24) Pension plans'. Therefore, the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-79 Notes to Consolidated Financial Statements\" and then \"(1) Significant accounting policies and practices\" before the target section title appears as \"(y) Reclassifications of certain balances in 2023\". Even with fuzzy matching and ignoring spacing inconsistencies, the given section title is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-77 Notes to Consolidated Financial Statements' and section '(1) Significant accounting policies and practices', followed by subsection '(r) Insurance policy acquisition costs'. The target section title 'Life, annuity and health insurance benefits' appears later as subsection '(s) Life, annuity and health insurance benefits'. Even with fuzzy matching and ignoring spacing inconsistencies, the target section is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-88 Notes to Consolidated Financial Statements' before the section title. The section title '(13) Goodwill and other intangible assets' appears shortly after, not as the first content on the page. Ignoring spacing inconsistencies and using fuzzy matching, the section is present but does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-87 Notes to Consolidated Financial Statements' and section '(11) Equipment held for lease'. The section title 'Leases' appears later as '(12) Leases', so it does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-85 Notes to Consolidated Financial Statements', then section (7) Loans and finance receivables, then section (8) Other receivables. The target section title 'Inventories' appears later as '(9) Inventories'. So even with fuzzy matching and ignoring spacing inconsistencies, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-84 Notes to Consolidated Financial Statements' and then the section marker '(6)' before the title. Although 'Investment gains (losses)' appears very near the top and matches fuzzily as 'I nvestmentgains(losses)', it is not the first content on the page_text. Therefore, the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other section content: '(r) Insurance policy acquisition costs', '(s) Life, annuity and health insurance benefits', and '(t) Regulated utilities and energy businesses' before '(u) Foreign currency'. Although 'Foreign currency' does appear in the page_text via fuzzy match as '(u) F oreigncurrency', it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-104 Notes to Consolidated Financial Statements\" before the section title. The section title appears shortly after as \"(22) Commo nstock\", which fuzzily matches \"Common stock\" despite spacing issues. Since there is preceding content before the section title, the section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-108 Notes to Consolidated Financial Statements', then section (24) Pension plans and section (25) Accumulated other comprehensive income. The target section title 'Business segment data' appears later as '(26) Business segment data'. Even with fuzzy matching and ignoring spaces, it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-119 BERKSHIRE HATHAWAY INC. (Parent Company) Condensed Financial Information (Dollars in millions) Schedule I' before the section title appears as 'Balance Sheets'. Even with fuzzy matching and ignoring spacing inconsistencies, 'Balance Sheets' is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-85 Notes to Consolidated Financial Statements' and section '(7) Loans and finance receivables' before '(8) Other receivables'. Although 'Other receivables' does appear in the page_text as '(8) Other receivables' with spacing inconsistencies, it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"BERKSHIRE HATHAWAY INC. OPERATING COMPANIES\", split across two lines as \"BERKSHIRE HATHAWAY INC.\" and \"OPERATING COMPANIES\". Ignoring spacing and line breaks, this matches the given section title exactly, and there is no content before it.', 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-120 BERKSHIRE HATHAWAY INC. (Parent Company) Condensed Financial Information (Dollars in millions) Schedule I (continued)\" before the fuzzy-matched section title \"Statements of Cash Flows\" appears as \"StatementsofCashFlows\". Therefore, the current section title is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-89 Notes to Consolidated Financial Statements\" before the section title. The section title does appear near the beginning as \"(15) Dividend restrictions \u2013 Insurance subsidiaries\" with spacing differences ignored, but it is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-71 BERKSHIRE HATHAWAY INC. and Subsidiaries NOTES TO CONSOLIDATED FINANCIAL STATEMENTS December 31, 2024' before the fuzzy-matched section title '(1) Significant accounting policies and practices' appears. Therefore, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-117 Item 9. Changes in and Disagreements...' followed by Item 9A, Item 9B, Item 9C, and Part III. The section title 'Part IV' appears later in the page_text, not at the beginning. Even with fuzzy matching and ignoring spaces, 'Part IV' is clearly not the first content.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-73 Notes to Consolidated Financial Statements', then sections '(1) Significant accounting policies and practices', '(g) Loans and finance receivables', and '(h) Other receivables' before reaching '(i) Derivatives'. So the section title 'Derivatives' does appear in the page_text via fuzzy match as '(i) D erivatives', but it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'Item 9. Changes in and Disagreements...' followed by 'Item 9A' and 'Item 9B'. The target section title 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspection' does appear later in the page_text, but it is not the first content. Therefore, the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-87 Notes to Consolidated Financial Statements\" before the section title. The section title appears shortly after as \"(11) Equipment held for lease\" (fuzzy match to \"Equipment held for lease\" ignoring spacing). Since there is preceding content before the section title, the section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-102 Notes to Consolidated Financial Statements' before the section title '(21) Fair value measurements'. Even with fuzzy matching and ignoring spaces, the section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-81 Notes to Consolidated Financial Statements', then section (2) 'Significant business acquisitions and other transactions', then section (3) 'Investments in fixed maturity securities'. The target section title 'Investments in equity securities' appears later as section (4), not at the beginning. Even with fuzzy matching and ignoring spacing inconsistencies, the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-72 Notes to Consolidated Financial Statements' and earlier subsections such as '(1) Significant accounting policies and practices', '(d) Investments in fixed maturity securities', '(e) Investments in equity securities', and '(f) Investments under the equity method'. The target section title 'Loans and finance receivables' appears later as '(g) Loans and finance receivables', so it does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-73 Notes to Consolidated Financial Statements' and several earlier subsections such as '(1) Significant accounting policies and practices', '(g) Loans and finance receivables', '(h) Other receivables', '(i) Derivatives', and '(j) Fair value measurements' before '(k) Inventories' appears. So the section title 'Inventories' does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with earlier content: 'Item 9. Changes in and Disagreements...' and then 'Item 9A. Controls and Procedures' before 'Item 9B. Other Information' appears. So even with fuzzy matching and ignoring spaces, Item 9B is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-74 Notes to Consolidated Financial Statements' and section '(1) Significant accounting policies and practices', followed by subsection '(l) Property, plant and equipment and equipment held for lease'. The target section title 'Leases' appears later as '(m) Leases', not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the section is present but does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: page marker/text 'K-84 Notes to Consolidated Financial Statements' and section '(6) Investment gains (losses)'. The target section title 'Loans and finance receivables' appears later as '(7) Loans and finance receivables'. So the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: page/header text ('K-71 BERKSHIRE HATHAWAY INC. and Subsidiaries', 'NOTES TO CONSOLIDATED FINANCIAL STATEMENTS', 'December 31, 2024') and then '(1) Significant accounting policies and practices' before the fuzzy-matched section title '(a) Nature of operations and basis of consolidation' appears. Therefore, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-75 Notes to Consolidated Financial Statements' and '(1) Significant accounting policies and practices' before the fuzzy-matched section heading '(n) Goodwill and other intangible assets'. Therefore, the current section title does appear in the page_text, but it does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-120 BERKSHIRE HATHAWAY INC. (Parent Company) Condensed Financial Information ... Statements of Cash Flows ...' before the section title 'Note to Condensed Financial Information' appears. Although the section title is present and matches fuzzily as 'NotetoCondensedFinancialInformation', it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-76 Notes to Consolidated Financial Statements', then section '(1) Significant accounting policies and practices', followed by '(o) Revenue recognition'. The target section title 'Losses and loss adjustment expenses' appears later as '(p) Losses and loss adjustment expenses'. Even with fuzzy matching and ignoring spaces, it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-117' before the fuzzy-matched section title 'Item9.ChangesinandDisagreementswithAccountantsonAccountingandFinancialDisclosure'. Since there is other content before the section title, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-72 Notes to Consolidated Financial Statements', then '(1) Significant accounting policies and practices', then '(d) Investments in fixed maturity securities'. The target section title 'Investments in equity securities' appears later as '(e) Investments in equity securities', not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the section is present but does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-119 BERKSHIRE HATHAWAY INC. (Parent Company) Condensed Financial Information (Dollars in millions)\" before the section title \"Schedule I\" appears. Even with fuzzy matching and ignoring spacing inconsistencies, \"Schedule I\" is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-100 Notes to Consolidated Financial Statements' before the section heading '(20) Income taxes'. Even with fuzzy matching and ignoring spaces, 'Income taxes' is not the first content on the page, so the section does not start at the beginning of the given page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-97 Notes to Consolidated Financial Statements\" before the section title. The section title appears shortly after as \"(18) Long-duration insurance contracts\" (fuzzy match ignoring spaces/punctuation), so it does not start at the very beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-78 Notes to Consolidated Financial Statements', then section '(1) Significant accounting policies and practices', then subsection '(v) Income taxes'. The target section title 'Accounting pronouncements adopted in 2024' appears later as subsection '(w) Accounting pronouncements adopted in 2024'. So even with fuzzy matching and ignoring spacing inconsistencies, the target section is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-119 BERKSHIRE HATHAWAY INC. (Parent Company) Condensed Financial Information ... Balance Sheets ...' before the title 'Statements of Earnings and Comprehensive Income' appears. Although the section title does appear in the page_text with spacing removed ('StatementsofEarningsandComprehensiveIncome'), it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-73 Notes to Consolidated Financial Statements', then '(1) Significant accounting policies and practices', then '(g) Loans and finance receivables'. The target section title 'Other receivables' appears later as '(h) Other receivables'. Even with fuzzy matching and ignoring spaces, it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-78 Notes to Consolidated Financial Statements', then section '(1) Significant accounting policies and practices', followed by subsections including '(v) Income taxes' and '(w) Accounting pronouncements adopted in 2024'. The target section title 'Accounting pronouncements to be adopted subsequent to December 31, 2024' appears later as subsection '(x)'. So the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content from section (18) 'Long-duration insurance contracts'. The target section title 'Notes payable and other borrowings' appears later as '(19)Notespayableandotherborrowings'. Since there is other content before the target section title, the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-72 Notes to Consolidated Financial Statements', then section '(1) Significant accounting policies and practices', followed by subsections '(d) Investments in fixed maturity securities' and '(e) Investments in equity securities'. The target section title 'Investments under the equity method' appears later as subsection '(f) Investments under the equity method' (with spacing inconsistencies like 'unde r'). Since there is clearly preceding content before this section title, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: page/header text, 'NOTES TO CONSOLIDATED FINANCIAL STATEMENTS', then section '(1) Significant accounting policies and practices', followed by subsections '(a) Nature of operations and basis of consolidation' and '(b) Use of estimates in preparation of financial statements'. The target section title appears later as '(c) Cash and cash equivalents and short-term investments in U.S. Treasury Bills'. So the current section title is not the first content in the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-73 Notes to Consolidated Financial Statements', then section '(1) Significant accounting policies and practices', followed by subsections '(g) Loans and finance receivables', '(h) Other receivables', and '(i) Derivatives'. The target section title 'Fair value measurements' appears later as subsection '(j) Fair value measurements', not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the section is present but does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-77 Notes to Consolidated Financial Statements', then section '(1) Significant accounting policies and practices', followed by subsections '(r) Insurance policy acquisition costs' and '(s) Life, annuity and health insurance benefits'. The target section title 'Regulated utilities and energy businesses' appears later as subsection '(t) Regulated utilities and energy businesses', not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the section is present but does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-105 Notes to Consolidated Financial Statements' before the section title. The section title 'Revenues from contracts with customers' does appear near the beginning as '(23) Revenues from contracts with customers', allowing for fuzzy matching and ignored spaces, but it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-76 Notes to Consolidated Financial Statements', then section '(1) Significant accounting policies and practices', followed by subsections '(o) Revenue recognition' and '(p) Losses and loss adjustment expenses'. The target section '(q) Retroactive reinsurance contracts' appears later in the page_text, not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the section title is present but does not start the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as the page number/header ('K-71 BERKSHIRE HATHAWAY INC. and Subsidiaries'), 'NOTES TO CONSOLIDATED FINANCIAL STATEMENTS', and section '(1) Significant accounting policies and practices' followed by subsection '(a) Nature of operations and basis of consolidation'. The target section title 'Use of estimates in preparation of financial statements' appears later as subsection '(b) Use of estimates in preparation of financial statements', not at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-117 Item 9. Changes in and Disagreements...' followed by Item 9A, 9B, 9C, Part III, and Part IV. The target section title 'Item 15. Exhibits and Financial Statement Schedules.' appears later in the text, not at the beginning. Even with fuzzy matching and ignoring spacing inconsistencies, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-86 Notes to Consolidated Financial Statements\" before the section title. The section title \"Property, plant and equipment\" does appear near the beginning as \"(10)Property,plantandequipment\" with spacing ignored, but it is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "mode": "process_toc_with_page_numbers",
+    "accuracy": 1.0,
+    "incorrect_results": []
+  },
+  {
+    "message": "Checking title appearance in start concurrently"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-62Management\u2019sDiscussionandAnalysis' before the section title 'InterestRateRisk'. Even allowing for fuzzy matching and ignoring spaces, the section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-56 Management\u2019s Discussion and Analysis\" before the section title \"Contractual Obligations\" appears. Even with fuzzy matching and ignoring spaces, the section title is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"Management\u2019s Discussion and Analysis\" and the section \"Manufacturing, Service and Retailing\" before the title \"Building products\" appears. Even with fuzzy matching and ignoring spacing inconsistencies, \"Building products\" is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-54Management\u2019sDiscussionandAnalysis\" before the section title \"InvestmentGains(Losses)\". Even with fuzzy matching and ignoring spaces, the section title is not the first content on the page, so the current section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-55\" and \"Management\u2019sDiscussionandAnalysis\" before the section title \"FinancialCondition\". Although the section title does appear near the top and matches fuzzily ignoring spaces, it is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-43Management\u2019sDiscussionandAnalysis' before the section title 'BerkshireHathawayEnergy' appears. Even with fuzzy matching and ignoring spaces, the section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content, including 'K-56 Management\u2019s Discussion and Analysis' and the section 'Contractual Obligations', before the title 'Critical Accounting Estimates' appears later. So the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-51 Management\u2019s Discussion and Analysis' and then the section 'Manufacturing, Service and Retailing' with several paragraphs before the standalone title 'Retailing' appears later. Therefore, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'K-52 Management\u2019s Discussion and Analysis' and 'Manufacturing, Service and Retailing' before the section title 'Pilot Travel Centers' appears later. Therefore, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-57 Management\u2019s Discussion and Analysis', 'Critical Accounting Estimates', 'Property and casualty insurance unpaid losses', and 'GEICO'. The section title 'Berkshire Hathaway Reinsurance Group' appears later in the page_text, not at the beginning. Ignoring spacing inconsistencies, it is clearly not the first content.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'Management\u2019s Discussion and Analysis', 'Insurance\u2014Underwriting', 'Berkshire Hathaway Reinsurance Group', and 'Periodic payment annuity' before the fuzzy-matched section title 'Variable annuity' appears later as 'Variableannui ty'. Therefore, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-37 Management\u2019s Discussion and Analysis', then 'Insurance\u2014Underwriting', then 'Berkshire Hathaway Primary Group'. The target section title 'Berkshire Hathaway Reinsurance Group' appears later in the page_text, not at the beginning. Ignoring spacing inconsistencies, there is clearly preceding content before the section title.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-33Item7.Management\u2019sDiscussionandAnalysisofFinancialConditionandResultsofOperations\" before the exact/fuzzy-matched section title \"ResultsofOperations\" appears. Since the section title is not the first content on the page, the section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-36 Management\u2019s Discussion and Analysis\", then \"Insurance\u2014Underwriting\", then \"GEICO\" and several GEICO paragraphs. The section title \"Berkshire Hathaway Primary Group\" appears later in the page_text, not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the section is present but does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-39 Management\u2019s Discussion and Analysis', then 'Insurance\u2014Underwriting', then 'Berkshire Hathaway Reinsurance Group', followed by paragraphs before the heading 'Periodic payment annuity' appears. Even with fuzzy matching and ignoring spacing issues ('Periodicpaymentannui ty'), the section title is not the first content on the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with \"K-41 Management\u2019s Discussion and Analysis\" before the section title. Although \"Burlington Northern Santa Fe\" appears immediately after that, it is not the first content on the page. Therefore, the current section does not start at the beginning of the given page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'K-54 Management\u2019s Discussion and Analysis' and then the section 'Investment Gains (Losses)'. The section title 'Other' appears later in the page_text, after substantial preceding content. Therefore, the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'K-50 Management\u2019s Discussion and Analysis', 'Manufacturing, Service and Retailing', and a subsection 'Service and retailing' before the standalone section title 'Service' appears. Although 'Service' occurs earlier inside phrases and tables, the current section titled 'Service' does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-57 Management\u2019s Discussion and Analysis\", then \"Critical Accounting Estimates\", then \"Property and casualty insurance unpaid losses\" before the section title \"GEICO\" appears. Even with fuzzy matching and ignoring spaces, \"GEICO\" is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-53 Management\u2019s Discussion and Analysis\" and discussion about \"Manufacturing, Service and Retailing\" and \"Pilot\" before the title \"McLane\" appears. Therefore, the section title \"McLane\" is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-62 Management\u2019s Discussion and Analysis' followed by the section 'Interest Rate Risk' and its body. The section title 'Foreign Currency Risk' appears later near the end of the page_text, not at the beginning. Even with fuzzy matching and ignoring spacing inconsistencies, there is clearly preceding content before 'Foreign Currency Risk'.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'Management\u2019s Discussion and Analysis', then 'Critical Accounting Estimates', followed by several paragraphs under 'Property and casualty insurance unpaid losses'. The section title 'Other Critical Accounting Estimates' appears later in the page_text, not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the section does not start at the beginning of the given page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-35 Management\u2019s Discussion and Analysis Insurance\u2014Underwriting' before the section title 'GEICO' appears. Even with fuzzy matching and ignoring spaces, 'GEICO' is not the first content on the page, so the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-56 Management\u2019s Discussion and Analysis', then 'Contractual Obligations', followed by several paragraphs, and then 'Critical Accounting Estimates' before the section title 'Property and casualty insurance unpaid losses' appears. So the given section title is not the first content at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content such as \u201cManagement\u2019s Discussion and Analysis,\u201d \u201cInsurance\u2014Underwriting,\u201d and several subsections before the title \u201cProperty/casualty\u201d appears. Although \u201cProperty/casualty\u201d does appear in the page_text, it is not the first content at the beginning.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-34 Management\u2019s Discussion and Analysis', then 'Results of Operations', and several paragraphs before the title 'Insurance\u2014Underwriting' appears. So the current section title is not the first content on the page, even allowing for fuzzy matching and ignoring spaces.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-46 Management\u2019s Discussion and Analysis', then 'Manufacturing, Service and Retailing', then 'Manufacturing', tables, and multiple lines before the section heading 'Industrial products' appears later as 'Industrialproduc ts'. Using fuzzy matching and ignoring spacing inconsistencies, the section title is present but it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-50 Management\u2019s Discussion and Analysis' and then 'Manufacturing, Service and Retailing' plus related paragraphs before the standalone section title 'Service and retailing' appears later as 'Serviceandretailing'. With fuzzy matching and ignoring spaces, the section title is present, but it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-38 Management\u2019s Discussion and Analysis', followed by 'Insurance\u2014Underwriting' and 'Berkshire Hathaway Reinsurance Group' and related paragraphs. The section title 'Life/health' appears later in the page_text, not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the section is present but does not start at the beginning of the given page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-45 Management\u2019s Discussion and Analysis', followed by 'Berkshire Hathaway Energy' and several paragraphs about energy and real estate brokerage. The section title 'Manufacturing, Service and Retailing' appears later in the page_text as 'Manufacturing,ServiceandRetailing'. Even with fuzzy matching and ignoring spaces, it is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'Management\u2019s Discussion and Analysis', then 'Insurance\u2014Underwriting' and several underwriting subsections. The section title 'Insurance\u2014Investment Income' appears later in the page_text, not at the beginning. Ignoring spacing inconsistencies, it is clearly not the first content.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-46 Management\u2019s Discussion and Analysis\" followed by \"Manufacturing, Service and Retailing\" before the standalone section title \"Manufacturing\" appears. Therefore, the current section title is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'Management\u2019s Discussion and Analysis', 'Critical Accounting Estimates', and extensive text about property and casualty insurance unpaid losses. The section title 'Retroactive reinsurance' appears later in the page_text as 'Retroactivereinsurance' after those preceding sections. Using fuzzy matching and ignoring spacing inconsistencies, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-63 Management\u2019s Discussion and Analysis', followed by 'Foreign Currency Risk' and 'Commodity Price Risk'. The target section title 'Quantitative and Qualitative Disclosures About Market Risk' appears later in the text as part of 'Item 7A. Quantitative and Qualitative Disclosures About Market Risk'. Since there is clearly preceding content before this title, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content such as \u201cManagement\u2019s Discussion and Analysis,\u201d \u201cManufacturing, Service and Retailing,\u201d and sections about Pilot and McLane before the title \u201cNon-Controlled Businesses\u201d appears. Therefore, the current section title is not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-61 Management\u2019s Discussion and Analysis', followed by 'Critical Accounting Estimates' and related paragraphs. The section title 'Market Risk Disclosures' appears later in the text, not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the current section does not start at the beginning of the given page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'K-63 Management\u2019s Discussion and Analysis', followed by 'Foreign Currency Risk', 'Commodity Price Risk', and 'Item 7A...'. The target section title 'Management\u2019s Report on Internal Control Over Financial Reporting' appears later in the page_text, not at the beginning. Ignoring spacing inconsistencies and using fuzzy matching, the section is present but does not start at the beginning of the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content before the section title: specifically 'K-33Item7.' appears before 'Management\u2019sDiscussionandAnalysisofFinancialConditionandResultsofOperations'. Even with fuzzy matching and ignoring spaces, the section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'Management\u2019s Discussion and Analysis', 'Insurance\u2014Underwriting', 'Berkshire Hathaway Reinsurance Group', and several paragraphs on underwriting and life/health before the title 'Retroactive reinsurance' appears. So the current section title is not the first content on the page, even with fuzzy matching and ignoring spaces.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content: 'Management\u2019s Discussion and Analysis' and 'Manufacturing, Service and Retailing', followed by several paragraphs before the fuzzy-matched section title 'Consumer products' appears later as 'Consumerproduc ts'. Therefore, the current section title is not the first content on the page.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The page_text begins with other content: \"K-63 Management\u2019s Discussion and Analysis\" followed by the section \"Foreign Currency Risk.\" The target section title \"Commodity Price Risk\" appears later in the page_text (shown fuzzily as \"Commo dityPriceRisk\"), not at the beginning. Ignoring spacing inconsistencies, it is still not the first content on the page.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with other content such as 'K-61 Management\u2019s Discussion and Analysis', 'Critical Accounting Estimates', and 'Market Risk Disclosures' before the section title 'Equity Price Risk' appears. Although 'Equity Price Risk' is present in the page_text, it is not the first content on the page, so the section does not start at the beginning.\", 'start_begin': 'no'}"
+  }
+]

@@ -1,0 +1,16 @@
+# envs / caches
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.env
+
+# regenerable / large binary artifacts
+*.faiss
+post/*.mp4
+experiment/work/mlx_adapter/
+experiment/work/*.log
+
+# local secret paths are never committed

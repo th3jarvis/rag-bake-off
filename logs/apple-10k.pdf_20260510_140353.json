@@ -1,0 +1,322 @@
+[
+  {
+    "total_page_number": 121
+  },
+  {
+    "total_token": 90534
+  },
+  {
+    "toc_content": "Apple Inc.\nForm 10-K\nFor the Fiscal Year Ended September\u00a028, 2024\nTABLE OF CONTENTS\nPage\nPart I\nItem 1. Business 1\nItem 1A. Risk Factors 5\nItem 1B. Unresolved Staff Comments 17\nItem 1C. Cybersecurity 17\nItem 2. Properties 18\nItem 3. Legal Proceedings 18\nItem 4. Mine Safety Disclosures 18\nPart II\nItem 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity \nSecurities19\nItem 6. [Reserved] 20\nItem 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations 21\nItem 7A. Quantitative and Qualitative Disclosures About Market Risk 27\nItem 8. Financial Statements and Supplementary Data 28\nItem 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure 51\nItem 9A. Controls and Procedures 51\nItem 9B. Other Information 52\nItem 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections 52\nPart III\nItem 10. Directors, Executive Officers and Corporate Governance 52\nItem 11. Executive Compensation 52\nItem 12 . Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters 52\nItem 13 . Certain Relationships and Related Transactions, and Director Independence 52\nItem 14. Principal Accountant Fees and Services 52\nPart IV\nItem 15. Exhibit and Financial Statement Schedules 53\nItem 16. Form 10-K Summary 56",
+    "toc_page_list": [
+      2
+    ],
+    "page_index_given_in_toc": "yes"
+  },
+  {
+    "message": "toc_with_page_number: [{'structure': '1', 'title': 'Part I', 'page': None}, {'structure': '1.1', 'title': 'Item 1. Business', 'page': 1}, {'structure': '1.2', 'title': 'Item 1A. Risk Factors', 'page': 5}, {'structure': '1.3', 'title': 'Item 1B. Unresolved Staff Comments', 'page': 17}, {'structure': '1.4', 'title': 'Item 1C. Cybersecurity', 'page': 17}, {'structure': '1.5', 'title': 'Item 2. Properties', 'page': 18}, {'structure': '1.6', 'title': 'Item 3. Legal Proceedings', 'page': 18}, {'structure': '1.7', 'title': 'Item 4. Mine Safety Disclosures', 'page': 18}, {'structure': '2', 'title': 'Part II', 'page': None}, {'structure': '2.1', 'title': 'Item 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities', 'page': 19}, {'structure': '2.2', 'title': 'Item 6. [Reserved]', 'page': 20}, {'structure': '2.3', 'title': 'Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations', 'page': 21}, {'structure': '2.4', 'title': 'Item 7A. Quantitative and Qualitative Disclosures About Market Risk', 'page': 27}, {'structure': '2.5', 'title': 'Item 8. Financial Statements and Supplementary Data', 'page': 28}, {'structure': '2.6', 'title': 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', 'page': 51}, {'structure': '2.7', 'title': 'Item 9A. Controls and Procedures', 'page': 51}, {'structure': '2.8', 'title': 'Item 9B. Other Information', 'page': 52}, {'structure': '2.9', 'title': 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections', 'page': 52}, {'structure': '3', 'title': 'Part III', 'page': None}, {'structure': '3.1', 'title': 'Item 10. Directors, Executive Officers and Corporate Governance', 'page': 52}, {'structure': '3.2', 'title': 'Item 11. Executive Compensation', 'page': 52}, {'structure': '3.3', 'title': 'Item 12. Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters', 'page': 52}, {'structure': '3.4', 'title': 'Item 13. Certain Relationships and Related Transactions, and Director Independence', 'page': 52}, {'structure': '3.5', 'title': 'Item 14. Principal Accountant Fees and Services', 'page': 52}, {'structure': '4', 'title': 'Part IV', 'page': None}, {'structure': '4.1', 'title': 'Item 15. Exhibit and Financial Statement Schedules', 'page': 53}, {'structure': '4.2', 'title': 'Item 16. Form 10-K Summary', 'page': 56}]"
+  },
+  {
+    "message": "toc_with_physical_index: [{'structure': '1', 'title': 'Part I', 'physical_index': '<physical_index_4>'}, {'structure': '1.1', 'title': 'Item 1. Business', 'physical_index': '<physical_index_4>'}, {'structure': '1.2', 'title': 'Item 1A. Risk Factors', 'physical_index': '<physical_index_8>'}, {'structure': '1.3', 'title': 'Item 1B. Unresolved Staff Comments', 'physical_index': '<physical_index_20>'}, {'structure': '1.4', 'title': 'Item 1C. Cybersecurity', 'physical_index': '<physical_index_20>'}, {'structure': '1.5', 'title': 'Item 2. Properties', 'physical_index': '<physical_index_21>'}, {'structure': '1.6', 'title': 'Item 3. Legal Proceedings', 'physical_index': '<physical_index_21>'}, {'structure': '1.7', 'title': 'Item 4. Mine Safety Disclosures', 'physical_index': '<physical_index_21>'}, {'structure': '2', 'title': 'Part II', 'physical_index': '<physical_index_22>'}, {'structure': '2.1', 'title': 'Item 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities', 'physical_index': '<physical_index_22>'}, {'structure': '2.2', 'title': 'Item 6. [Reserved]', 'physical_index': '<physical_index_23>'}]"
+  },
+  {
+    "message": "toc_with_physical_index: [{'structure': '1', 'title': 'Part I', 'physical_index': 4}, {'structure': '1.1', 'title': 'Item 1. Business', 'physical_index': 4}, {'structure': '1.2', 'title': 'Item 1A. Risk Factors', 'physical_index': 8}, {'structure': '1.3', 'title': 'Item 1B. Unresolved Staff Comments', 'physical_index': 20}, {'structure': '1.4', 'title': 'Item 1C. Cybersecurity', 'physical_index': 20}, {'structure': '1.5', 'title': 'Item 2. Properties', 'physical_index': 21}, {'structure': '1.6', 'title': 'Item 3. Legal Proceedings', 'physical_index': 21}, {'structure': '1.7', 'title': 'Item 4. Mine Safety Disclosures', 'physical_index': 21}, {'structure': '2', 'title': 'Part II', 'physical_index': 22}, {'structure': '2.1', 'title': 'Item 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities', 'physical_index': 22}, {'structure': '2.2', 'title': 'Item 6. [Reserved]', 'physical_index': 23}]"
+  },
+  {
+    "message": "matching_pairs: [{'title': 'Part I', 'page': None, 'physical_index': 4}, {'title': 'Item 1. Business', 'page': 1, 'physical_index': 4}, {'title': 'Item 1A. Risk Factors', 'page': 5, 'physical_index': 8}, {'title': 'Item 1B. Unresolved Staff Comments', 'page': 17, 'physical_index': 20}, {'title': 'Item 1C. Cybersecurity', 'page': 17, 'physical_index': 20}, {'title': 'Item 2. Properties', 'page': 18, 'physical_index': 21}, {'title': 'Item 3. Legal Proceedings', 'page': 18, 'physical_index': 21}, {'title': 'Item 4. Mine Safety Disclosures', 'page': 18, 'physical_index': 21}, {'title': 'Part II', 'page': None, 'physical_index': 22}, {'title': 'Item 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities', 'page': 19, 'physical_index': 22}, {'title': 'Item 6. [Reserved]', 'page': 20, 'physical_index': 23}]"
+  },
+  {
+    "message": "offset: 3"
+  },
+  {
+    "message": "toc_with_page_number: [{'structure': '1', 'title': 'Part I', 'page': None}, {'structure': '1.1', 'title': 'Item 1. Business', 'physical_index': 4}, {'structure': '1.2', 'title': 'Item 1A. Risk Factors', 'physical_index': 8}, {'structure': '1.3', 'title': 'Item 1B. Unresolved Staff Comments', 'physical_index': 20}, {'structure': '1.4', 'title': 'Item 1C. Cybersecurity', 'physical_index': 20}, {'structure': '1.5', 'title': 'Item 2. Properties', 'physical_index': 21}, {'structure': '1.6', 'title': 'Item 3. Legal Proceedings', 'physical_index': 21}, {'structure': '1.7', 'title': 'Item 4. Mine Safety Disclosures', 'physical_index': 21}, {'structure': '2', 'title': 'Part II', 'page': None}, {'structure': '2.1', 'title': 'Item 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities', 'physical_index': 22}, {'structure': '2.2', 'title': 'Item 6. [Reserved]', 'physical_index': 23}, {'structure': '2.3', 'title': 'Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations', 'physical_index': 24}, {'structure': '2.4', 'title': 'Item 7A. Quantitative and Qualitative Disclosures About Market Risk', 'physical_index': 30}, {'structure': '2.5', 'title': 'Item 8. Financial Statements and Supplementary Data', 'physical_index': 31}, {'structure': '2.6', 'title': 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', 'physical_index': 54}, {'structure': '2.7', 'title': 'Item 9A. Controls and Procedures', 'physical_index': 54}, {'structure': '2.8', 'title': 'Item 9B. Other Information', 'physical_index': 55}, {'structure': '2.9', 'title': 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections', 'physical_index': 55}, {'structure': '3', 'title': 'Part III', 'page': None}, {'structure': '3.1', 'title': 'Item 10. Directors, Executive Officers and Corporate Governance', 'physical_index': 55}, {'structure': '3.2', 'title': 'Item 11. Executive Compensation', 'physical_index': 55}, {'structure': '3.3', 'title': 'Item 12. Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters', 'physical_index': 55}, {'structure': '3.4', 'title': 'Item 13. Certain Relationships and Related Transactions, and Director Independence', 'physical_index': 55}, {'structure': '3.5', 'title': 'Item 14. Principal Accountant Fees and Services', 'physical_index': 55}, {'structure': '4', 'title': 'Part IV', 'page': None}, {'structure': '4.1', 'title': 'Item 15. Exhibit and Financial Statement Schedules', 'physical_index': 56}, {'structure': '4.2', 'title': 'Item 16. Form 10-K Summary', 'physical_index': 59}]"
+  },
+  {
+    "message": "toc_with_page_number: [{'structure': '1', 'title': 'Part I', 'physical_index': 4}, {'structure': '1.1', 'title': 'Item 1. Business', 'physical_index': 4}, {'structure': '1.2', 'title': 'Item 1A. Risk Factors', 'physical_index': 8}, {'structure': '1.3', 'title': 'Item 1B. Unresolved Staff Comments', 'physical_index': 20}, {'structure': '1.4', 'title': 'Item 1C. Cybersecurity', 'physical_index': 20}, {'structure': '1.5', 'title': 'Item 2. Properties', 'physical_index': 21}, {'structure': '1.6', 'title': 'Item 3. Legal Proceedings', 'physical_index': 21}, {'structure': '1.7', 'title': 'Item 4. Mine Safety Disclosures', 'physical_index': 21}, {'structure': '2', 'title': 'Part II', 'physical_index': 22}, {'structure': '2.1', 'title': 'Item 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities', 'physical_index': 22}, {'structure': '2.2', 'title': 'Item 6. [Reserved]', 'physical_index': 23}, {'structure': '2.3', 'title': 'Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations', 'physical_index': 24}, {'structure': '2.4', 'title': 'Item 7A. Quantitative and Qualitative Disclosures About Market Risk', 'physical_index': 30}, {'structure': '2.5', 'title': 'Item 8. Financial Statements and Supplementary Data', 'physical_index': 31}, {'structure': '2.6', 'title': 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', 'physical_index': 54}, {'structure': '2.7', 'title': 'Item 9A. Controls and Procedures', 'physical_index': 54}, {'structure': '2.8', 'title': 'Item 9B. Other Information', 'physical_index': 55}, {'structure': '2.9', 'title': 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections', 'physical_index': 55}, {'structure': '3', 'title': 'Part III', 'physical_index': 55}, {'structure': '3.1', 'title': 'Item 10. Directors, Executive Officers and Corporate Governance', 'physical_index': 55}, {'structure': '3.2', 'title': 'Item 11. Executive Compensation', 'physical_index': 55}, {'structure': '3.3', 'title': 'Item 12. Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters', 'physical_index': 55}, {'structure': '3.4', 'title': 'Item 13. Certain Relationships and Related Transactions, and Director Independence', 'physical_index': 55}, {'structure': '3.5', 'title': 'Item 14. Principal Accountant Fees and Services', 'physical_index': 55}, {'structure': '4', 'title': 'Part IV', 'physical_index': 56}, {'structure': '4.1', 'title': 'Item 15. Exhibit and Financial Statement Schedules', 'physical_index': 56}, {'structure': '4.2', 'title': 'Item 16. Form 10-K Summary', 'physical_index': 59}]"
+  },
+  {
+    "mode": "process_toc_with_page_numbers",
+    "accuracy": 0,
+    "incorrect_results": []
+  },
+  {
+    "message": "toc_transformer: [{'structure': '1', 'title': 'Part I', 'page': None}, {'structure': '1.1', 'title': 'Item 1. Business', 'page': 1}, {'structure': '1.2', 'title': 'Item 1A. Risk Factors', 'page': 5}, {'structure': '1.3', 'title': 'Item 1B. Unresolved Staff Comments', 'page': 17}, {'structure': '1.4', 'title': 'Item 1C. Cybersecurity', 'page': 17}, {'structure': '1.5', 'title': 'Item 2. Properties', 'page': 18}, {'structure': '1.6', 'title': 'Item 3. Legal Proceedings', 'page': 18}, {'structure': '1.7', 'title': 'Item 4. Mine Safety Disclosures', 'page': 18}, {'structure': '2', 'title': 'Part II', 'page': None}, {'structure': '2.1', 'title': 'Item 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities', 'page': 19}, {'structure': '2.2', 'title': 'Item 6. [Reserved]', 'page': 20}, {'structure': '2.3', 'title': 'Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations', 'page': 21}, {'structure': '2.4', 'title': 'Item 7A. Quantitative and Qualitative Disclosures About Market Risk', 'page': 27}, {'structure': '2.5', 'title': 'Item 8. Financial Statements and Supplementary Data', 'page': 28}, {'structure': '2.6', 'title': 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', 'page': 51}, {'structure': '2.7', 'title': 'Item 9A. Controls and Procedures', 'page': 51}, {'structure': '2.8', 'title': 'Item 9B. Other Information', 'page': 52}, {'structure': '2.9', 'title': 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections', 'page': 52}, {'structure': '3', 'title': 'Part III', 'page': None}, {'structure': '3.1', 'title': 'Item 10. Directors, Executive Officers and Corporate Governance', 'page': 52}, {'structure': '3.2', 'title': 'Item 11. Executive Compensation', 'page': 52}, {'structure': '3.3', 'title': 'Item 12. Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters', 'page': 52}, {'structure': '3.4', 'title': 'Item 13. Certain Relationships and Related Transactions, and Director Independence', 'page': 52}, {'structure': '3.5', 'title': 'Item 14. Principal Accountant Fees and Services', 'page': 52}, {'structure': '4', 'title': 'Part IV', 'page': None}, {'structure': '4.1', 'title': 'Item 15. Exhibit and Financial Statement Schedules', 'page': 53}, {'structure': '4.2', 'title': 'Item 16. Form 10-K Summary', 'page': 56}]"
+  },
+  {
+    "message": "len(group_texts): 6"
+  },
+  {
+    "message": "add_page_number_to_toc: [{'structure': '1', 'title': 'Part I', 'physical_index': None}, {'structure': '1.1', 'title': 'Item 1. Business', 'physical_index': None}, {'structure': '1.2', 'title': 'Item 1A. Risk Factors', 'physical_index': None}, {'structure': '1.3', 'title': 'Item 1B. Unresolved Staff Comments', 'physical_index': None}, {'structure': '1.4', 'title': 'Item 1C. Cybersecurity', 'physical_index': None}, {'structure': '1.5', 'title': 'Item 2. Properties', 'physical_index': '<physical_index_21>'}, {'structure': '1.6', 'title': 'Item 3. Legal Proceedings', 'physical_index': None}, {'structure': '1.7', 'title': 'Item 4. Mine Safety Disclosures', 'physical_index': None}, {'structure': '2', 'title': 'Part II', 'physical_index': '<physical_index_22>'}, {'structure': '2.1', 'title': 'Item 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities', 'physical_index': '<physical_index_22>'}, {'structure': '2.2', 'title': 'Item 6. [Reserved]', 'physical_index': None}, {'structure': '2.3', 'title': 'Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations', 'physical_index': '<physical_index_24>'}, {'structure': '2.4', 'title': 'Item 7A. Quantitative and Qualitative Disclosures About Market Risk', 'physical_index': None}, {'structure': '2.5', 'title': 'Item 8. Financial Statements and Supplementary Data', 'physical_index': '<physical_index_31>'}, {'structure': '2.6', 'title': 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', 'physical_index': '<physical_index_54>'}, {'structure': '2.7', 'title': 'Item 9A. Controls and Procedures', 'physical_index': None}, {'structure': '2.8', 'title': 'Item 9B. Other Information', 'physical_index': None}, {'structure': '2.9', 'title': 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections', 'physical_index': None}, {'structure': '3', 'title': 'Part III', 'physical_index': None}, {'structure': '3.1', 'title': 'Item 10. Directors, Executive Officers and Corporate Governance', 'physical_index': None}, {'structure': '3.2', 'title': 'Item 11. Executive Compensation', 'physical_index': None}, {'structure': '3.3', 'title': 'Item 12. Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters', 'physical_index': None}, {'structure': '3.4', 'title': 'Item 13. Certain Relationships and Related Transactions, and Director Independence', 'physical_index': None}, {'structure': '3.5', 'title': 'Item 14. Principal Accountant Fees and Services', 'physical_index': None}, {'structure': '4', 'title': 'Part IV', 'physical_index': None}, {'structure': '4.1', 'title': 'Item 15. Exhibit and Financial Statement Schedules', 'physical_index': None}, {'structure': '4.2', 'title': 'Item 16. Form 10-K Summary', 'physical_index': None}, {'structure': None, 'title': 'C.Administration', 'physical_index': '<physical_index_120>'}, {'structure': None, 'title': 'D.Section 10D-1 Recovery', 'physical_index': '<physical_index_120>'}, {'structure': None, 'title': 'E.Rights and Remedies; Waiver; Amendment; Extension', 'physical_index': '<physical_index_121>'}]"
+  },
+  {
+    "message": "convert_physical_index_to_int: [{'structure': '1', 'title': 'Part I', 'physical_index': None}, {'structure': '1.1', 'title': 'Item 1. Business', 'physical_index': None}, {'structure': '1.2', 'title': 'Item 1A. Risk Factors', 'physical_index': None}, {'structure': '1.3', 'title': 'Item 1B. Unresolved Staff Comments', 'physical_index': None}, {'structure': '1.4', 'title': 'Item 1C. Cybersecurity', 'physical_index': None}, {'structure': '1.5', 'title': 'Item 2. Properties', 'physical_index': 21}, {'structure': '1.6', 'title': 'Item 3. Legal Proceedings', 'physical_index': None}, {'structure': '1.7', 'title': 'Item 4. Mine Safety Disclosures', 'physical_index': None}, {'structure': '2', 'title': 'Part II', 'physical_index': 22}, {'structure': '2.1', 'title': 'Item 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities', 'physical_index': 22}, {'structure': '2.2', 'title': 'Item 6. [Reserved]', 'physical_index': None}, {'structure': '2.3', 'title': 'Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations', 'physical_index': 24}, {'structure': '2.4', 'title': 'Item 7A. Quantitative and Qualitative Disclosures About Market Risk', 'physical_index': None}, {'structure': '2.5', 'title': 'Item 8. Financial Statements and Supplementary Data', 'physical_index': 31}, {'structure': '2.6', 'title': 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', 'physical_index': 54}, {'structure': '2.7', 'title': 'Item 9A. Controls and Procedures', 'physical_index': None}, {'structure': '2.8', 'title': 'Item 9B. Other Information', 'physical_index': None}, {'structure': '2.9', 'title': 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections', 'physical_index': None}, {'structure': '3', 'title': 'Part III', 'physical_index': None}, {'structure': '3.1', 'title': 'Item 10. Directors, Executive Officers and Corporate Governance', 'physical_index': None}, {'structure': '3.2', 'title': 'Item 11. Executive Compensation', 'physical_index': None}, {'structure': '3.3', 'title': 'Item 12. Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters', 'physical_index': None}, {'structure': '3.4', 'title': 'Item 13. Certain Relationships and Related Transactions, and Director Independence', 'physical_index': None}, {'structure': '3.5', 'title': 'Item 14. Principal Accountant Fees and Services', 'physical_index': None}, {'structure': '4', 'title': 'Part IV', 'physical_index': None}, {'structure': '4.1', 'title': 'Item 15. Exhibit and Financial Statement Schedules', 'physical_index': None}, {'structure': '4.2', 'title': 'Item 16. Form 10-K Summary', 'physical_index': None}, {'structure': None, 'title': 'C.Administration', 'physical_index': 120}, {'structure': None, 'title': 'D.Section 10D-1 Recovery', 'physical_index': 120}, {'structure': None, 'title': 'E.Rights and Remedies; Waiver; Amendment; Extension', 'physical_index': 121}]"
+  },
+  {
+    "mode": "process_toc_with_page_numbers",
+    "accuracy": 1.0,
+    "incorrect_results": []
+  },
+  {
+    "message": "Checking title appearance in start concurrently"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'C.Administration' matches exactly with the first content in the given page_text, ignoring any space inconsistencies.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Part II' matches exactly with the first content in the page_text, ignoring case and space inconsistencies.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Item 2. Properties' matches exactly with the first content in the given page_text, ignoring any space inconsistencies. There is no other content before the section title in the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Item 8. Financial Statements and Supplementary Data' matches exactly with the first content in the given page_text, ignoring any space inconsistencies.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure' matches exactly with the first content in the page_text, ignoring any space inconsistencies. There is no other content before this section title in the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'E.Rights and Remedies; Waiver; Amendment; Extension' appears in the page_text, but it is preceded by other content related to the recovery of erroneously awarded Incentive-Based Compensation. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations' matches exactly with the first content in the given page_text, ignoring any space inconsistencies.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with the section title 'C.Administration' and contains content related to that section before the section title 'D.Section 10D-1 Recovery' appears. Therefore, the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text contains content such as the title 'UNITED STATES SECURITIES AND EXCHANGE COMMISSION', form details, company information, and other disclosures before the section title 'Preface'. This indicates that the section 'Preface' does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'PART II' before the section title 'Item 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities'. This indicates that there is content before the section title.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "len(group_texts): 3"
+  },
+  {
+    "message": "generate_toc: [{'structure': '9', 'title': 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', 'physical_index': '<physical_index_54>'}, {'structure': '9A', 'title': 'Item 9A. Controls and Procedures', 'physical_index': '<physical_index_54>'}, {'structure': '9A.1', 'title': 'Evaluation of Disclosure Controls and Procedures', 'physical_index': '<physical_index_54>'}, {'structure': '9A.2', 'title': 'Inherent Limitations over Internal Controls', 'physical_index': '<physical_index_54>'}, {'structure': '9A.3', 'title': 'Management\u2019s Annual Report on Internal Control over Financial Reporting', 'physical_index': '<physical_index_54>'}, {'structure': '9A.4', 'title': 'Changes in Internal Control over Financial Reporting', 'physical_index': '<physical_index_54>'}, {'structure': '9B', 'title': 'Item 9B. Other Information', 'physical_index': '<physical_index_55>'}, {'structure': '9B.1', 'title': 'Insider Trading Arrangements', 'physical_index': '<physical_index_55>'}, {'structure': '9C', 'title': 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections', 'physical_index': '<physical_index_55>'}, {'structure': '10', 'title': 'Item 10. Directors, Executive Officers and Corporate Governance', 'physical_index': '<physical_index_55>'}, {'structure': '11', 'title': 'Item 11. Executive Compensation', 'physical_index': '<physical_index_55>'}, {'structure': '12', 'title': 'Item 12. Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters', 'physical_index': '<physical_index_55>'}, {'structure': '13', 'title': 'Item 13. Certain Relationships and Related Transactions, and Director Independence', 'physical_index': '<physical_index_55>'}, {'structure': '14', 'title': 'Item 14. Principal Accountant Fees and Services', 'physical_index': '<physical_index_55>'}, {'structure': '15', 'title': 'Item 15. Exhibit and Financial Statement Schedules', 'physical_index': '<physical_index_56>'}, {'structure': '15.1', 'title': '(a) Documents filed as part of this report', 'physical_index': '<physical_index_56>'}, {'structure': '15.1.1', 'title': '(1) All financial statements', 'physical_index': '<physical_index_56>'}, {'structure': '15.1.2', 'title': '(2) Financial Statement Schedules', 'physical_index': '<physical_index_56>'}, {'structure': '15.1.3', 'title': '(3) Exhibits required by Item 601 of Regulation S-K', 'physical_index': '<physical_index_56>'}, {'structure': '16', 'title': 'Item 16. Form 10-K Summary', 'physical_index': '<physical_index_59>'}, {'structure': '17', 'title': 'Discharge, Defeasance and Covenant Defeasance', 'physical_index': '<physical_index_73>'}, {'structure': '18', 'title': 'Book-Entry and Settlement', 'physical_index': '<physical_index_74>'}, {'structure': '18.1', 'title': 'Certificated Notes', 'physical_index': '<physical_index_74>'}, {'structure': '18.2', 'title': 'The Trustee for the Notes', 'physical_index': '<physical_index_74>'}, {'structure': '19', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT NOTICE OF GRANT', 'physical_index': '<physical_index_75>'}, {'structure': '20', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT TERMS AND CONDITIONS OF RESTRICTED STOCK UNIT AWARD', 'physical_index': '<physical_index_76>'}, {'structure': '21', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT PERFORMANCE AWARD NOTICE OF GRANT', 'physical_index': '<physical_index_82>'}, {'structure': '22', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT TERMS AND CONDITIONS OF RESTRICTED STOCK UNIT AWARD PERFORMANCE AWARD', 'physical_index': '<physical_index_83>'}, {'structure': '22.1', 'title': 'PERFORMANCE AWARD EXHIBIT A PERFORMANCE VESTING REQUIREMENTS', 'physical_index': '<physical_index_89>'}, {'structure': '23', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT NOTICE OF GRANT', 'physical_index': '<physical_index_91>'}, {'structure': '24', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT TERMS AND CONDITIONS OF RESTRICTED STOCK UNIT AWARD', 'physical_index': '<physical_index_92>'}, {'structure': '24.1', 'title': '(c) In the event of the Participant\u2019s Termination of Service due to the Participant\u2019s Disability', 'physical_index': '<physical_index_94>'}, {'structure': '24.2', 'title': '(d) In the event of the Participant\u2019s Termination of Service due to the Participant\u2019s death', 'physical_index': '<physical_index_94>'}, {'structure': '24.3', 'title': '(e) If any unvested RSUs are terminated hereunder', 'physical_index': '<physical_index_94>'}, {'structure': '25', 'title': 'Recoupment', 'physical_index': '<physical_index_94>'}, {'structure': '25.1', 'title': '(a) During the period of the Participant\u2019s employment or service with the Company', 'physical_index': '<physical_index_94>'}, {'structure': '25.2', 'title': '(b) During the Employment Period or at any time thereafter, the Participant has committed or engaged in a breach of confidentiality', 'physical_index': '<physical_index_95>'}, {'structure': '25.3', 'title': '(c) During the Employment Period or at any time thereafter, the Participant has committed or engaged in an act of theft, embezzlement or fraud', 'physical_index': '<physical_index_95>'}, {'structure': '26', 'title': 'Adjustments Upon Specified Events', 'physical_index': '<physical_index_95>'}, {'structure': '27', 'title': 'Responsibility for Taxes', 'physical_index': '<physical_index_95>'}, {'structure': '28', 'title': 'Electronic Delivery and Acceptance', 'physical_index': '<physical_index_96>'}, {'structure': '29', 'title': 'Data Privacy', 'physical_index': '<physical_index_96>'}, {'structure': '30', 'title': 'Notices', 'physical_index': '<physical_index_97>'}, {'structure': '31', 'title': 'Plan', 'physical_index': '<physical_index_97>'}, {'structure': '32', 'title': 'Entire Agreement', 'physical_index': '<physical_index_97>'}, {'structure': '33', 'title': 'Limitation on the Participant\u2019s Rights', 'physical_index': '<physical_index_97>'}, {'structure': '34', 'title': 'Section Headings', 'physical_index': '<physical_index_97>'}, {'structure': '35', 'title': 'Governing Law', 'physical_index': '<physical_index_97>'}, {'structure': '36', 'title': 'Choice of Venue', 'physical_index': '<physical_index_97>'}, {'structure': '37', 'title': 'Construction', 'physical_index': '<physical_index_97>'}, {'structure': '38', 'title': 'Severability', 'physical_index': '<physical_index_97>'}, {'structure': '39', 'title': 'Imposition of Other Requirements', 'physical_index': '<physical_index_98>'}, {'structure': '40', 'title': 'Insider Trading Policy', 'physical_index': '<physical_index_108>'}, {'structure': '40.1', 'title': 'Who is Covered by this Policy?', 'physical_index': '<physical_index_109>'}, {'structure': '40.2', 'title': 'Insider Trading Prohibitions', 'physical_index': '<physical_index_109>'}, {'structure': '40.3', 'title': 'Restricted Trading Periods and Trading Windows', 'physical_index': '<physical_index_111>'}, {'structure': '40.4', 'title': 'Permitted Transactions', 'physical_index': '<physical_index_111>'}, {'structure': '40.5', 'title': 'Additional Information Regarding Section 16 and Designated Individuals', 'physical_index': '<physical_index_112>'}, {'structure': '40.6', 'title': 'Rule 10b5-1 Trading Plans', 'physical_index': '<physical_index_113>'}, {'structure': '41', 'title': 'Subsidiaries of Apple Inc.', 'physical_index': '<physical_index_114>'}, {'structure': '42', 'title': 'Consent of Independent Registered Public Accounting Firm', 'physical_index': '<physical_index_115>'}, {'structure': '43', 'title': 'Certification of Chief Executive Officer', 'physical_index': '<physical_index_116>'}, {'structure': '44', 'title': 'Certification of Chief Financial Officer', 'physical_index': '<physical_index_117>'}, {'structure': '45', 'title': 'Certifications of Chief Executive Officer and Chief Financial Officer Pursuant to 18 U.S.C. Section 1350', 'physical_index': '<physical_index_118>'}, {'structure': '46', 'title': 'Rule 10D-1 Recovery Policy', 'physical_index': '<physical_index_119>'}]"
+  },
+  {
+    "message": "convert_physical_index_to_int: [{'structure': '9', 'title': 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', 'physical_index': 54}, {'structure': '9A', 'title': 'Item 9A. Controls and Procedures', 'physical_index': 54}, {'structure': '9A.1', 'title': 'Evaluation of Disclosure Controls and Procedures', 'physical_index': 54}, {'structure': '9A.2', 'title': 'Inherent Limitations over Internal Controls', 'physical_index': 54}, {'structure': '9A.3', 'title': 'Management\u2019s Annual Report on Internal Control over Financial Reporting', 'physical_index': 54}, {'structure': '9A.4', 'title': 'Changes in Internal Control over Financial Reporting', 'physical_index': 54}, {'structure': '9B', 'title': 'Item 9B. Other Information', 'physical_index': 55}, {'structure': '9B.1', 'title': 'Insider Trading Arrangements', 'physical_index': 55}, {'structure': '9C', 'title': 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections', 'physical_index': 55}, {'structure': '10', 'title': 'Item 10. Directors, Executive Officers and Corporate Governance', 'physical_index': 55}, {'structure': '11', 'title': 'Item 11. Executive Compensation', 'physical_index': 55}, {'structure': '12', 'title': 'Item 12. Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters', 'physical_index': 55}, {'structure': '13', 'title': 'Item 13. Certain Relationships and Related Transactions, and Director Independence', 'physical_index': 55}, {'structure': '14', 'title': 'Item 14. Principal Accountant Fees and Services', 'physical_index': 55}, {'structure': '15', 'title': 'Item 15. Exhibit and Financial Statement Schedules', 'physical_index': 56}, {'structure': '15.1', 'title': '(a) Documents filed as part of this report', 'physical_index': 56}, {'structure': '15.1.1', 'title': '(1) All financial statements', 'physical_index': 56}, {'structure': '15.1.2', 'title': '(2) Financial Statement Schedules', 'physical_index': 56}, {'structure': '15.1.3', 'title': '(3) Exhibits required by Item 601 of Regulation S-K', 'physical_index': 56}, {'structure': '16', 'title': 'Item 16. Form 10-K Summary', 'physical_index': 59}, {'structure': '17', 'title': 'Discharge, Defeasance and Covenant Defeasance', 'physical_index': 73}, {'structure': '18', 'title': 'Book-Entry and Settlement', 'physical_index': 74}, {'structure': '18.1', 'title': 'Certificated Notes', 'physical_index': 74}, {'structure': '18.2', 'title': 'The Trustee for the Notes', 'physical_index': 74}, {'structure': '19', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT NOTICE OF GRANT', 'physical_index': 75}, {'structure': '20', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT TERMS AND CONDITIONS OF RESTRICTED STOCK UNIT AWARD', 'physical_index': 76}, {'structure': '21', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT PERFORMANCE AWARD NOTICE OF GRANT', 'physical_index': 82}, {'structure': '22', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT TERMS AND CONDITIONS OF RESTRICTED STOCK UNIT AWARD PERFORMANCE AWARD', 'physical_index': 83}, {'structure': '22.1', 'title': 'PERFORMANCE AWARD EXHIBIT A PERFORMANCE VESTING REQUIREMENTS', 'physical_index': 89}, {'structure': '23', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT NOTICE OF GRANT', 'physical_index': 91}, {'structure': '24', 'title': 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT TERMS AND CONDITIONS OF RESTRICTED STOCK UNIT AWARD', 'physical_index': 92}, {'structure': '24.1', 'title': '(c) In the event of the Participant\u2019s Termination of Service due to the Participant\u2019s Disability', 'physical_index': 94}, {'structure': '24.2', 'title': '(d) In the event of the Participant\u2019s Termination of Service due to the Participant\u2019s death', 'physical_index': 94}, {'structure': '24.3', 'title': '(e) If any unvested RSUs are terminated hereunder', 'physical_index': 94}, {'structure': '25', 'title': 'Recoupment', 'physical_index': 94}, {'structure': '25.1', 'title': '(a) During the period of the Participant\u2019s employment or service with the Company', 'physical_index': 94}, {'structure': '25.2', 'title': '(b) During the Employment Period or at any time thereafter, the Participant has committed or engaged in a breach of confidentiality', 'physical_index': 95}, {'structure': '25.3', 'title': '(c) During the Employment Period or at any time thereafter, the Participant has committed or engaged in an act of theft, embezzlement or fraud', 'physical_index': 95}, {'structure': '26', 'title': 'Adjustments Upon Specified Events', 'physical_index': 95}, {'structure': '27', 'title': 'Responsibility for Taxes', 'physical_index': 95}, {'structure': '28', 'title': 'Electronic Delivery and Acceptance', 'physical_index': 96}, {'structure': '29', 'title': 'Data Privacy', 'physical_index': 96}, {'structure': '30', 'title': 'Notices', 'physical_index': 97}, {'structure': '31', 'title': 'Plan', 'physical_index': 97}, {'structure': '32', 'title': 'Entire Agreement', 'physical_index': 97}, {'structure': '33', 'title': 'Limitation on the Participant\u2019s Rights', 'physical_index': 97}, {'structure': '34', 'title': 'Section Headings', 'physical_index': 97}, {'structure': '35', 'title': 'Governing Law', 'physical_index': 97}, {'structure': '36', 'title': 'Choice of Venue', 'physical_index': 97}, {'structure': '37', 'title': 'Construction', 'physical_index': 97}, {'structure': '38', 'title': 'Severability', 'physical_index': 97}, {'structure': '39', 'title': 'Imposition of Other Requirements', 'physical_index': 98}, {'structure': '40', 'title': 'Insider Trading Policy', 'physical_index': 108}, {'structure': '40.1', 'title': 'Who is Covered by this Policy?', 'physical_index': 109}, {'structure': '40.2', 'title': 'Insider Trading Prohibitions', 'physical_index': 109}, {'structure': '40.3', 'title': 'Restricted Trading Periods and Trading Windows', 'physical_index': 111}, {'structure': '40.4', 'title': 'Permitted Transactions', 'physical_index': 111}, {'structure': '40.5', 'title': 'Additional Information Regarding Section 16 and Designated Individuals', 'physical_index': 112}, {'structure': '40.6', 'title': 'Rule 10b5-1 Trading Plans', 'physical_index': 113}, {'structure': '41', 'title': 'Subsidiaries of Apple Inc.', 'physical_index': 114}, {'structure': '42', 'title': 'Consent of Independent Registered Public Accounting Firm', 'physical_index': 115}, {'structure': '43', 'title': 'Certification of Chief Executive Officer', 'physical_index': 116}, {'structure': '44', 'title': 'Certification of Chief Financial Officer', 'physical_index': 117}, {'structure': '45', 'title': 'Certifications of Chief Executive Officer and Chief Financial Officer Pursuant to 18 U.S.C. Section 1350', 'physical_index': 118}, {'structure': '46', 'title': 'Rule 10D-1 Recovery Policy', 'physical_index': 119}]"
+  },
+  {
+    "mode": "process_toc_with_page_numbers",
+    "accuracy": 0.9692307692307692,
+    "incorrect_results": [
+      {
+        "list_index": 36,
+        "answer": "no",
+        "title": "(b) During the Employment Period or at any time thereafter, the Participant has committed or engaged in a breach of confidentiality",
+        "page_number": 95
+      },
+      {
+        "list_index": 42,
+        "answer": "no",
+        "title": "Notices",
+        "page_number": 97
+      }
+    ]
+  },
+  {
+    "message": "incorrect_results_and_range_logs: [{'list_index': 36, 'title': '(b) During the Employment Period or at any time thereafter, the Participant has committed or engaged in a breach of confidentiality', 'prev_correct': 94, 'next_correct': 95}, {'list_index': 42, 'title': 'Notices', 'prev_correct': 96, 'next_correct': 97}]"
+  },
+  {
+    "message": "invalid_results: []"
+  },
+  {
+    "message": "Checking title appearance in start concurrently"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title matches the first content in the page_text when ignoring space inconsistencies. The title 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT TERMS AND CONDITIONS OF RESTRICTED STOCK UNIT AWARD PERFORMANCE AWARD' appears at the very beginning of the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Restricted Trading Periods and Trading Windows' matches exactly with the first content in the given page_text, ignoring any space inconsistencies.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The section title matches the first content in the page_text after ignoring space inconsistencies. There are no other contents before the section title in the page_text.', 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Insider Trading Prohibitions' appears in the page_text, but it is preceded by other content, including a description of penalties for insider trading and a section titled 'Who is Covered by this Policy?'. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'Exhibit 32.1' before the section title 'Certifications of Chief Executive Officer and Chief Financial Officer Pursuant to 18 U.S.C. Section 1350'. This indicates that there is content preceding the section title, even though the section title appears shortly after.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Discharge, Defeasance and Covenant Defeasance' matches exactly with the first content in the page_text, ignoring any space inconsistencies.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text contains other content such as details about exhibits and references before the section title 'Item 16. Form 10-K Summary' appears. This indicates that the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Item 9B. Other Information.' matches exactly with the first content in the given page_text, ignoring any space inconsistencies. There is no other content before the section title in the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Adjustments Upon Specified Events' appears in the page_text, but it is preceded by other content, specifically Section 9 and its details. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Rule 10D-1 Recovery Policy' matches exactly with the first content in the given page_text, ignoring any space inconsistencies.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title matches the first content in the page_text when ignoring space inconsistencies. The title 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT PERFORMANCE AWARD NOTICE OF GRANT' appears at the very beginning of the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with 'Item 9B. Other Information' and contains other sections and content before 'Item 12. Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters'. Therefore, the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Data Privacy' appears in the page_text, but it is preceded by other content, including text related to Tax-Related Items and Electronic Delivery and Acceptance. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with 'Item 9B. Other Information' and contains content related to that section before 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections' appears. This indicates that the current section title is not the first content in the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with 'Exhibit 31.1 CERTIFICATION' and does not directly begin with the section title 'Certification of Chief Executive Officer'. There is other content before the section title.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text starts with 'Exhibit 23.1' before the section title 'Consent of Independent Registered Public Accounting Firm'. This indicates that there is content before the section title in the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'PERFORMANCE AWARD EXHIBIT A PERFORMANCE VESTING REQUIREMENTS' matches the first content in the page_text when ignoring space inconsistencies. The title appears at the very beginning of the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title matches the first content in the page_text when ignoring space inconsistencies. The page_text begins with '(c) during the Employment Period or at any time thereafter, the Participant has committed or engaged in an act of theft, embezzlement or fraud,' which aligns with the given section title.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with content related to 'Item 9' and 'Item 9A', followed by other sections and descriptions before the section titled 'Management\u2019s Annual Report on Internal Control over Financial Reporting' appears. This indicates that the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Certificated Notes' appears in the page_text, but it is preceded by content under the heading 'Book-Entry and Settlement'. Therefore, the section 'Certificated Notes' does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Electronic Delivery and Acceptance' appears in the page_text, but it is preceded by other content related to tax withholding and other sections. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'Exhibit 31.2 CERTIFICATION' and does not directly start with the section title 'Certification of Chief Financial Officer'. There is other content before the section title, such as 'Exhibit 31.2' and 'CERTIFICATION'.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Limitation on the Participant\u2019s Rights' appears as section 17 in the page_text, but there are other sections (e.g., sections 15 and 16) and content before it. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with 'PART IV Item 15. Exhibit and Financial Statement Schedules', which includes content before the section title '(2) Financial Statement Schedules'. This indicates that the section does not start at the very beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'Item 9B. Other Information' before the section title 'Insider Trading Arrangements' appears. This indicates that there is other content preceding the section title in the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT NOTICE OF GRANT' matches the first content in the page_text when ignoring space inconsistencies. There is no other content before the section title in the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Plan' appears in the page_text, but it is preceded by other content, including text and a section labeled '15. Plan'. This indicates that the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure', which is content unrelated to the section title 'Item 9A. Controls and Procedures'. This indicates that there is other content before the current section title in the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Book-Entry and Settlement' matches exactly with the first content in the given page_text, ignoring any space inconsistencies. There is no other content before the section title in the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text contains content before the section title 'Additional Information Regarding Section 16 and Designated Individuals,' such as details about restrictions under the policy. This indicates that the section title does not appear at the very beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure' matches exactly with the first content in the page_text, ignoring any space inconsistencies. There is no other content before this section title in the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT NOTICE OF GRANT' matches the first content in the page_text when ignoring space inconsistencies. There is no other content before the section title in the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The given section title does not appear at the beginning of the page_text. There is other content, including discussions of RSUs, retirement, and termination of service, before the section title appears in the text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Insider Trading Policy' matches the beginning of the page_text 'Insider Trading PolicyExhibit 19.1' when ignoring space inconsistencies. There is no other content before the section title in the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Choice of Venue' appears as section 20 in the page_text, but there are multiple sections (15 through 19) and other content that precede it. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title matches the first content in the page_text after accounting for space inconsistencies. The title 'APPLE INC. 2022 EMPLOYEE STOCK PLAN RESTRICTED STOCK UNIT AWARD AGREEMENT TERMS AND CONDITIONS OF RESTRICTED STOCK UNIT AWARD' appears at the very beginning of the page_text.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given section title '(d) In the event of the Participant\u2019s Termination of Service due to the Participant\u2019s death' appears in the page_text, but it is preceded by other content, including sections (b) and (c). Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text contains content before the section title 'Construction', such as details about other sections like 'Plan', 'Entire Agreement', 'Limitation on the Participant\u2019s Rights', and others. Therefore, the section 'Construction' does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Who is Covered by this Policy?' appears in the page_text, but it is preceded by other content related to insider trading and its penalties. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Subsidiaries of Apple Inc.' appears in the page_text after 'Exhibit 21.1', which is content preceding the section title. Therefore, the section does not start at the very beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'PART IV' before the section title 'Item 15. Exhibit and Financial Statement Schedules'. This indicates that there is content preceding the section title, even though the section title appears shortly after.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with content related to 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure' and 'Item 9A. Controls and Procedures', followed by 'Evaluation of Disclosure Controls and Procedures'. The section title 'Inherent Limitations over Internal Controls' appears later in the page_text, not at the beginning.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text contains other content such as 'PART IV', 'Item 15. Exhibit and Financial Statement Schedules', and other subsections before the given section title '(3) Exhibits required by Item 601 of Regulation S-K'. This indicates that the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Entire Agreement' appears in the page_text, but it is preceded by other content, including text related to Section 15 and Section 16. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given section title '(c) In the event of the Participant\u2019s Termination of Service due to the Participant\u2019s Disability' appears in the page_text, but it is preceded by other content, including text related to Section 8(b) and other details. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with content related to 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure' and 'Item 9A. Controls and Procedures' before the section title 'Evaluation of Disclosure Controls and Procedures' appears. This indicates that there is other content before the current section title.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text contains content before the section title 'Governing Law', such as details about other sections like 'Plan', 'Entire Agreement', 'Limitation on the Participant\u2019s Rights', and others. Therefore, the section 'Governing Law' does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with content that does not match the section title 'Rule 10b5-1 Trading Plans'. Instead, it begins with a list of conditions and details related to trading plans, which suggests that the section title does not appear at the very beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with content related to 'Restricted Trading Periods and Trading Windows' and provides detailed information about trading restrictions and windows before the section titled 'Permitted Transactions' appears. This indicates that the section 'Permitted Transactions' does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text contains content from previous sections such as 'Item 9B. Other Information', 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections', and others before reaching 'Item 14. Principal Accountant Fees and Services'. This indicates that the current section title does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text contains content before the section title 'Section Headings', such as details about the Participant's rights, the Plan, and other sections like 'Entire Agreement', 'Limitation on the Participant\u2019s Rights', etc. Therefore, the section title 'Section Headings' does not appear at the very beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Notices' appears in the page_text, but it is preceded by other content, including text from previous sections and section titles such as 'Electronic Delivery and Acceptance' and 'Data Privacy'. Therefore, the section 'Notices' does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Responsibility for Taxes' appears in the page_text, but it is preceded by other content, including text from previous sections and section titles such as 'Adjustments Upon Specified Events.' Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'PART IV Item 15. Exhibit and Financial Statement Schedules (a)Documents filed as part of this report', which appears before the section title '(1) All financial statements'. Therefore, the section title is not the first content in the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Recoupment' appears in the page_text, but it is preceded by other content, including details about RSUs, Termination of Service, and other sections. Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The section title 'Imposition of Other Requirements' appears at the beginning of the page_text, ignoring the numbering '23.' and any space inconsistencies. There is no other content before the section title.\", 'start_begin': 'yes'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text begins with 'PART IV Item 15. Exhibit and Financial Statement Schedules', which appears before the section title '(a) Documents filed as part of this report'. This indicates that there is other content preceding the section title in the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The page_text contains content from previous sections, such as Item 9B and Item 9C, before the current section title 'Item 10. Directors, Executive Officers and Corporate Governance' appears. This indicates that the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The given page_text contains content from previous sections such as Item 9B, Item 9C, Item 10, Item 11, and Item 12 before reaching the current section title, Item 13. This indicates that the current section does not start at the beginning of the page_text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': 'The given section title does not appear at the beginning of the page_text. There are other contents, including details about RSUs, Termination of Service, and other clauses, before the section title appears in the text.', 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with 'Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure' and contains other sections such as 'Item 9A. Controls and Procedures' before the section titled 'Changes in Internal Control over Financial Reporting' appears. This indicates that the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text starts with content related to 'Book-Entry and Settlement' and includes other sections such as 'Certificated Notes' before reaching the section titled 'The Trustee for the Notes'. This indicates that the section 'The Trustee for the Notes' does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text contains content from previous sections such as 'Item 9B. Other Information', 'Item 9C. Disclosure Regarding Foreign Jurisdictions that Prevent Inspections', and 'Item 10. Directors, Executive Officers and Corporate Governance' before reaching 'Item 11. Executive Compensation'. This indicates that the current section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given section title '(e) If any unvested RSUs are terminated hereunder' appears in the page_text, but it is preceded by other content, including sections (b), (c), and (d). Therefore, the section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  },
+  {
+    "message": "Response: {'thinking': \"The given page_text contains content from previous sections before the 'Severability' section, such as 'Plan', 'Entire Agreement', 'Limitation on the Participant\u2019s Rights', 'Section Headings', 'Governing Law', 'Choice of Venue', and 'Construction'. This indicates that the 'Severability' section does not start at the beginning of the page_text.\", 'start_begin': 'no'}"
+  }
+]
