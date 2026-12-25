@@ -14,7 +14,7 @@ It answered, with confidence: *"Not in document."*
 
 I'd already upgraded to GPT-5.4 and `text-embedding-3-large` - the better, pricier embeddings. The exact phrase, "Apple Intelligence™, a personal intelligence system that uses generative models", sits on page 24. The baseline never put that page in its top-5 cosine matches, because the question's words don't textually rhyme with a bullet point in a list of quarterly announcements.
 
-The same naive baseline made up a $1.2 billion catastrophe figure for Berkshire that doesn't exist anywhere in the document, and confidently invented "$318 billion" worth of US Treasury Bills (the actual number is $286 billion). It also got nearly every multi-section question on AMD wrong - every one in a row.
+The same naive baseline took a real $1.2 billion hurricane loss at Berkshire and reported it as the wrong event. It also gave "$318 billion" for US Treasury Bills, when that figure is cash and Treasury Bills combined (the actual number is $286 billion). It also got nearly every multi-section question on AMD wrong - every one in a row.
 
 That's the story I want to tell here. Vector search works astonishingly well, except for the bits where it doesn't, and "the bits where it doesn't" tend to be the bits where you most need the answer to be right.
 
@@ -104,7 +104,7 @@ Combined across all 54 questions:
 
 I have to admit my prior was wrong here. Going in, I expected PageIndex to dominate every benchmark by a wide margin and the baselines to look fragile. The story is more interesting than that.
 
-**The vectorless system wins by exactly one question** - 51/54 vs 50/54 - at **70× the cost** of the cheapest baseline that ties it. PageIndex 5.4 is not a runaway leader; it's a Pareto-frontier extremum. Whether you ever pay that premium depends on how much that one question is worth to you.
+**The best vectorless system and the best baseline are effectively tied** - 51/54 vs 50/54 - and PageIndex costs **about 70× more**. A one-question gap on 54 questions is too small to call a winner. PageIndex 5.4 also scored lower on faithfulness: 83% against 98%.
 
 **The tuned baseline (5.4-mini + emb-large) is the dark horse.** Recursive splitting + larger embeddings on a *cheap* answer model gets you 93% accuracy and **98% faithfulness** at $0.16 across 54 questions. It's about $0.003 per question - same per-query cost as the worst baseline, fifteen percentage points more accurate.
 
@@ -119,9 +119,9 @@ The naive baseline (5.4-mini + emb-small) was wrong on **twelve of fifty-four qu
 This is the chart I think you should remember. Cost on a log scale (because it spans nearly three orders of magnitude); accuracy on the y-axis. Anything that isn't on the upper-left frontier is strictly dominated.
 
 The frontier has three points:
-• **Naive · 5.4-mini + emb-small** - the cheap floor at 78% / $0.18.
+• **Tuned · 5.4-mini + emb-small** - the cheapest at 85% / $0.159.
 
-• **Tuned · 5.4-mini + emb-large** - the sweet spot at 93% / $0.16. Cheaper *and* much more accurate than the naive floor.
+• **Tuned · 5.4-mini + emb-large** - the sweet spot at 93% / $0.163. Cheaper *and* much more accurate than the naive baseline at 78% / $0.18.
 
 • **PageIndex · 5.4** - the ceiling at 94% / $11.05.
 
@@ -162,22 +162,24 @@ The interesting cases - taken verbatim from the runs.
 
 • **Naive · 5.4 + emb-large**: *"Not in document."* ← Bigger embeddings + bigger answer model didn't help.
 
-• **Tuned · 5.4-mini + emb-large**: got it. Smaller chunks meant the announcements bullet ended up in its own chunk and survived top-8.
+• **Tuned · 5.4-mini + emb-large**: *"Not in document."* My overall favourite missed it too.
+
+• **Tuned + emb-small** (both answer models): got it. With the same chunks, the smaller embedding model found the passage and the larger one didn't.
 
 • **PageIndex** (both): got it. The tree-navigator picked the *Product, Service and Software Announcements* node directly.
 
-The cleanest demonstration that bigger embeddings on naive chunks don't always help.
+The cleanest demonstration that bigger embeddings don't always help.
 
 ### Berkshire Treasury Bills (numeric table)
 
 > **Q.** What were Berkshire's short-term investments in US Treasury Bills at 31 Dec 2024 vs 2023?
 > **Ground truth.** $286,472M vs $129,619M.
 
-• **Naive · 5.4-mini + emb-small**: invented **"$318.0 billion"** for 2024 and *"Not in document"* for 2023. Both wrong.
+• **Naive · 5.4-mini + emb-small**: answered **"$318.0 billion"** for 2024 and *"Not in document"* for 2023. Both wrong. The $318.0 billion is in the filing, but it is cash and Treasury Bills combined.
 
-• Every other pipeline (including the cheap tuned baseline): got it.
+• Every pipeline using `text-embedding-3-large`, and both PageIndex variants: got it. Tuned chunking with emb-small still missed it.
 
-A textbook case of vector search hallucinating specifics when it doesn't retrieve the right page, and even modest retrieval improvements fixing it.
+A textbook case of a real number used for the wrong thing. That is harder to spot than an invented one, because the figure really is in the document.
 
 ### AMD multi-section (where naive collapsed)
 
@@ -189,9 +191,11 @@ Boeing's FinanceBench questions stretched all the pipelines. "Does Boeing have a
 
 ### Where PageIndex loses on Berkshire
 
-PageIndex isn't infallible. Even at full size it got Berkshire questions wrong on faithfulness - 12/15 faithful for PageIndex 5.4 vs 15/15 for the tuned baselines. The navigator sometimes picked nodes near the relevant chairman's-letter section but not the section itself, then politely answered *"Not in document."* The baselines, which have less semantic understanding, got the right chunk by accident more often.
+PageIndex 5.4 got all 15 Berkshire questions right, but the judge marked only 12 of the 15 answers as faithful. The other three were correct and added details the judge could not support.
 
-**PageIndex's failure mode is honest abstention. The naive baseline's failure mode is fabrication.** That asymmetry matters more in some domains than others.
+**PageIndex 5.4 never said "Not in document".** It answered all 54 questions, including the three it got wrong. The tuned baseline (5.4-mini + emb-large) abstained on three of its four misses. If you need a system that admits when it doesn't know, that matters.
+
+One caution: the judge compared answers with my reference answers, not with the filing itself. Some details marked unfaithful may be in the document, so longer answers are at a disadvantage.
 
 ---
 
@@ -231,13 +235,13 @@ After living with these numbers for a couple of days, my heuristics are differen
 
 **Reach for PageIndex · 5.4 when:**
 
-• The answer absolutely cannot be wrong (regulatory, medical, legal contexts).
+• You need every question attempted, and a person checks the answers.
 
 • You can afford 5+ seconds of latency and ~$0.20 per query.
 
 • The document has a clean TOC the full-fat model can parse. Test it on a sample first.
 
-• The asymmetric failure mode (abstain over fabricate) is worth paying for.
+• You have tested it on your own documents and it clearly beats a tuned baseline.
 
 **Reach for PageIndex · 5.4-mini when:**
 
@@ -251,7 +255,7 @@ After living with these numbers for a couple of days, my heuristics are differen
 
 • Paying for `gpt-5.4` on the answer model without changing chunking. That money is mostly wasted; the gap lives in retrieval.
 
-The **and** option I'd recommend if you can afford it: send the same question to two pipelines (e.g. tuned 5.4-mini + emb-large and PageIndex 5.4) and only return the answer if they agree. On this eval that policy would have caught essentially every wrong answer. Pricey, but defensible for high-stakes use.
+The **and** option I'd recommend if you can afford it: send the same question to two pipelines (e.g. tuned 5.4-mini + emb-large and PageIndex 5.4) and only return the answer if they agree. On this eval at least one wrong answer would still have got through: both gave nearly the same answer on Boeing's tax rate, and both were marked wrong. Pricey, and it lowers the risk without removing it.
 
 ---
 
@@ -422,24 +426,23 @@ Context: {context}
 Answer:"""
 ```
 
-The "say *Not in document*" instruction matters more than I'd realised. Without it both pipelines hallucinate noticeably more. The tuned baseline respects the instruction reliably (98% faithfulness); the naive one ignored it twelve times anyway.
+The "say *Not in document*" instruction matters more than I'd realised. Without it both pipelines hallucinate noticeably more. The tuned baseline respects the instruction reliably (98% faithfulness); the naive one still gave eight answers the judge marked unfaithful.
 
 ---
 
 ## The takeaway
 
-If you only remember one thing: **a well-tuned baseline RAG is one question away from vectorless retrieval at 1/70th the cost.** Recursive separator splitting, smaller chunks, larger top-K, and the bigger embedding model close almost all of the accuracy gap, at the *same* per-query cost as the naive baseline.
+If you only remember one thing: **a well-tuned baseline RAG matches vectorless retrieval on this test at 1/70th the cost.** Recursive separator splitting, smaller chunks, larger top-K, and the bigger embedding model close almost all of the accuracy gap, at the *same* per-query cost as the naive baseline.
 
 Where vectorless retrieval still wins, narrowly:
 
-1. **The hardest single question.** Of 54 questions, PageIndex 5.4 got exactly one more right than the best baseline. If that one question is a regulatory disclosure, you pay 70× for it.
-2. **Faithfulness *failure mode***. PageIndex tends to *abstain* ("Not in document") when its summaries didn't surface the right node. Naive vector RAG tends to *invent specifics* - a $1.2B catastrophe loss, a $318B in T-Bills, a $5.80 EPS. The asymmetry matters more in some domains than others.
-3. **Documents with strong, parseable structure** - long 10-Ks, contracts, policy docs.
+1. **Finding passages that embeddings miss.** Both PageIndex variants found the Apple Intelligence passage. Six of the eight baselines did not.
+2. **Documents with strong, parseable structure** - long 10-Ks, contracts, policy docs.
 
 Where vectorless retrieval struggles:
 
-1. **Cheap models can't always parse the TOC.** PageIndex with 5.4-mini failed entirely on AMD; with 5.4 it scored 100%. Whether that's a feature or a bug depends on your budget.
-2. **Cost-sensitive deployments.** $0.20 per query is fine for a regulatory copilot. It's a non-starter for a high-volume support chatbot.
+1. **Cheap models can't always parse the TOC.** On AMD, 5.4-mini could not build the tree until I added a fallback, and then scored 6/7. With 5.4 it worked first time and scored 7/7.
+2. **Cost-sensitive deployments.** $0.20 per query may be fine for a low-volume internal tool. It's a non-starter for a high-volume support chatbot.
 3. **Tree fragmentation.** Boeing showed PageIndex losing to baselines because its 281-node tree was over-segmented.
 
 So the right question really isn't *"vector or no vector?"* - it's *"how much is one question of accuracy worth, given how this pipeline tends to fail?"*
@@ -447,5 +450,7 @@ So the right question really isn't *"vector or no vector?"* - it's *"how much is
 ---
 
 *Code, data and the per-question breakdown live in the repo. More of my work at **[thejarvis.dev](https://thejarvis.dev)**.*
+
+*Updated December 2026: corrected the Apple Intelligence and Treasury Bills examples, the cost frontier, and the conclusions about how PageIndex fails. The scores have not changed.*
 
 *Built and benchmarked on 10 May 2026. `gpt-5.4` and `gpt-5.4-mini` for tree construction, retrieval, generation and judging. `text-embedding-3-small` and `text-embedding-3-large` for the baseline variants. Pricing per OpenAI's published list as of May 2026.*
