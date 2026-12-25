@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.15" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>RAG bake-off</title>
   <style>
@@ -11,7 +11,10 @@
     */
     html {
       color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
       background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
     }
     body {
       margin: 0 auto;
@@ -34,31 +37,11 @@
         font-size: 1.8em;
       }
     }
-    @media print {
-      html {
-        background-color: white;
-      }
-      body {
-        background-color: transparent;
-        color: black;
-        font-size: 12pt;
-      }
-      p, h2, h3 {
-        orphans: 3;
-        widows: 3;
-      }
-      h2, h3, h4 {
-        page-break-after: avoid;
-      }
-    }
     p {
       margin: 1em 0;
     }
-    a {
-      color: #1a1a1a;
-    }
-    a:visited {
-      color: #1a1a1a;
+    a, a:visited {
+      color: inherit;
     }
     img {
       max-width: 100%;
@@ -87,8 +70,11 @@
     blockquote {
       margin: 1em 0 1em 1.7em;
       padding-left: 1em;
-      border-left: 2px solid #e6e6e6;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
       color: #606060;
+      color: light-dark(#606060, #b6b6b6);
     }
     code {
       white-space: pre-wrap;
@@ -112,7 +98,7 @@
     }
     hr {
       border: none;
-      border-top: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
       height: 1px;
       margin: 1em 0;
     }
@@ -129,11 +115,11 @@
     }
     tbody {
       margin-top: 0.5em;
-      border-top: 1px solid #1a1a1a;
-      border-bottom: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
     }
     th {
-      border-top: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
       padding: 0.25em 0.5em 0.25em 0.5em;
     }
     td {
@@ -155,9 +141,40 @@
     #TOC a:not(:hover) {
       text-decoration: none;
     }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -168,7 +185,6 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
     /* CSS for syntax highlighting */
     html { -webkit-text-size-adjust: 100%; }
     pre > code.sourceCode { white-space: pre; position: relative; }
@@ -200,7 +216,7 @@
         color: #aaaaaa;
       }
     pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
-    div.sourceCode
+    div.sourceCode, :not(pre) > code.sourceCode
       {   }
     @media screen {
     pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
@@ -264,11 +280,11 @@ that uses generative models”, sits on page 24. The baseline never put
 that page in its top-5 cosine matches, because the question’s words
 don’t textually rhyme with a bullet point in a list of quarterly
 announcements.</p>
-<p>The same naive baseline made up a $1.2 billion catastrophe figure for
-Berkshire that doesn’t exist anywhere in the document, and confidently
-invented “$318 billion” worth of US Treasury Bills (the actual number is
-$286 billion). It also got nearly every multi-section question on AMD
-wrong - every one in a row.</p>
+<p>The same naive baseline took a real $1.2 billion hurricane loss at
+Berkshire and reported it as the wrong event. It also gave “$318
+billion” for US Treasury Bills, when that figure is cash and Treasury
+Bills combined (the actual number is $286 billion). It also got nearly
+every multi-section question on AMD wrong - every one in a row.</p>
 <p>That’s the story I want to tell here. Vector search works
 astonishingly well, except for the bits where it doesn’t, and “the bits
 where it doesn’t” tend to be the bits where you most need the answer to
@@ -291,7 +307,7 @@ top-5) vs <em>Tuned</em> (recursive 500-token chunks, top-8)</p>
 <p>• <strong>Embedding model</strong>:
 <code>text-embedding-3-small</code> vs
 <code>text-embedding-3-large</code></p>
-<p>That’s eight baseline configurations — every cell of the matrix runs.
+<p>That’s eight baseline configurations: every cell of the matrix runs.
 Plus PageIndex with both <code>gpt-5.4-mini</code> and
 <code>gpt-5.4</code> doing the tree-build and navigation. <strong>Ten
 pipelines total.</strong></p>
@@ -406,11 +422,11 @@ pipelines</figcaption>
 <p>I have to admit my prior was wrong here. Going in, I expected
 PageIndex to dominate every benchmark by a wide margin and the baselines
 to look fragile. The story is more interesting than that.</p>
-<p><strong>The vectorless system wins by exactly one question</strong> -
-51/54 vs 50/54 - at <strong>70× the cost</strong> of the cheapest
-baseline that ties it. PageIndex 5.4 is not a runaway leader; it’s a
-Pareto-frontier extremum. Whether you ever pay that premium depends on
-how much that one question is worth to you.</p>
+<p><strong>The best vectorless system and the best baseline are
+effectively tied</strong> - 51/54 vs 50/54 - and PageIndex costs
+<strong>about 70× more</strong>. A one-question gap on 54 questions is
+too small to call a winner. PageIndex 5.4 also scored lower on
+faithfulness: 83% against 98%.</p>
 <p><strong>The tuned baseline (5.4-mini + emb-large) is the dark
 horse.</strong> Recursive splitting + larger embeddings on a
 <em>cheap</em> answer model gets you 93% accuracy and <strong>98%
@@ -431,11 +447,11 @@ frontier</figcaption>
 (because it spans nearly three orders of magnitude); accuracy on the
 y-axis. Anything that isn’t on the upper-left frontier is strictly
 dominated.</p>
-<p>The frontier has three points: • <strong>Naive · 5.4-mini +
-emb-small</strong> - the cheap floor at 78% / $0.18.</p>
+<p>The frontier has three points: • <strong>Tuned · 5.4-mini +
+emb-small</strong> - the cheapest at 85% / $0.159.</p>
 <p>• <strong>Tuned · 5.4-mini + emb-large</strong> - the sweet spot at
-93% / $0.16. Cheaper <em>and</em> much more accurate than the naive
-floor.</p>
+93% / $0.163. Cheaper <em>and</em> much more accurate than the naive
+baseline at 78% / $0.18.</p>
 <p>• <strong>PageIndex · 5.4</strong> - the ceiling at 94% / $11.05.</p>
 <p>Everything else is dominated by one of those three.</p>
 <p>In particular: paying for <code>gpt-5.4</code> on the answer model -
@@ -499,14 +515,16 @@ document.”</em></p>
 <p>• <strong>Naive · 5.4 + emb-large</strong>: <em>“Not in
 document.”</em> ← Bigger embeddings + bigger answer model didn’t
 help.</p>
-<p>• <strong>Tuned · 5.4-mini + emb-large</strong>: got it. Smaller
-chunks meant the announcements bullet ended up in its own chunk and
-survived top-8.</p>
+<p>• <strong>Tuned · 5.4-mini + emb-large</strong>: <em>“Not in
+document.”</em> My overall favourite missed it too.</p>
+<p>• <strong>Tuned + emb-small</strong> (both answer models): got it.
+With the same chunks, the smaller embedding model found the passage and
+the larger one didn’t.</p>
 <p>• <strong>PageIndex</strong> (both): got it. The tree-navigator
 picked the <em>Product, Service and Software Announcements</em> node
 directly.</p>
-<p>The cleanest demonstration that bigger embeddings on naive chunks
-don’t always help.</p>
+<p>The cleanest demonstration that bigger embeddings don’t always
+help.</p>
 <h3 id="berkshire-treasury-bills-numeric-table">Berkshire Treasury Bills
 (numeric table)</h3>
 <blockquote>
@@ -514,14 +532,16 @@ don’t always help.</p>
 US Treasury Bills at 31 Dec 2024 vs 2023? <strong>Ground truth.</strong>
 $286,472M vs $129,619M.</p>
 </blockquote>
-<p>• <strong>Naive · 5.4-mini + emb-small</strong>: invented
+<p>• <strong>Naive · 5.4-mini + emb-small</strong>: answered
 <strong>“$318.0 billion”</strong> for 2024 and <em>“Not in
-document”</em> for 2023. Both wrong.</p>
-<p>• Every other pipeline (including the cheap tuned baseline): got
+document”</em> for 2023. Both wrong. The $318.0 billion is in the
+filing, but it is cash and Treasury Bills combined.</p>
+<p>• Every pipeline using <code>text-embedding-3-large</code>, and both
+PageIndex variants: got it. Tuned chunking with emb-small still missed
 it.</p>
-<p>A textbook case of vector search hallucinating specifics when it
-doesn’t retrieve the right page, and even modest retrieval improvements
-fixing it.</p>
+<p>A textbook case of a real number used for the wrong thing. That is
+harder to spot than an invented one, because the figure really is in the
+document.</p>
 <h3 id="amd-multi-section-where-naive-collapsed">AMD multi-section
 (where naive collapsed)</h3>
 <p>The AMD multi-section bucket is where the naive baseline
@@ -544,16 +564,16 @@ without context. The two best, both at <strong>5/7</strong>: tuned ·
 5.4-mini + emb-large and naive · 5.4-mini + emb-large.</p>
 <h3 id="where-pageindex-loses-on-berkshire">Where PageIndex loses on
 Berkshire</h3>
-<p>PageIndex isn’t infallible. Even at full size it got Berkshire
-questions wrong on faithfulness - 12/15 faithful for PageIndex 5.4 vs
-15/15 for the tuned baselines. The navigator sometimes picked nodes near
-the relevant chairman’s-letter section but not the section itself, then
-politely answered <em>“Not in document.”</em> The baselines, which have
-less semantic understanding, got the right chunk by accident more
-often.</p>
-<p><strong>PageIndex’s failure mode is honest abstention. The naive
-baseline’s failure mode is fabrication.</strong> That asymmetry matters
-more in some domains than others.</p>
+<p>PageIndex 5.4 got all 15 Berkshire questions right, but the judge
+marked only 12 of the 15 answers as faithful. The other three were
+correct and added details the judge could not support.</p>
+<p><strong>PageIndex 5.4 never said “Not in document”.</strong> It
+answered all 54 questions, including the three it got wrong. The tuned
+baseline (5.4-mini + emb-large) abstained on three of its four misses.
+If you need a system that admits when it doesn’t know, that matters.</p>
+<p>One caution: the judge compared answers with my reference answers,
+not with the filing itself. Some details marked unfaithful may be in the
+document, so longer answers are at a disadvantage.</p>
 <hr />
 <h2 id="the-cost-latency-tax">The cost / latency tax</h2>
 <figure>
@@ -596,13 +616,13 @@ same per-query cost.</p>
 <p>• It hit 93% combined accuracy, 98% faithfulness, and 1.1s latency on
 this eval.</p>
 <p><strong>Reach for PageIndex · 5.4 when:</strong></p>
-<p>• The answer absolutely cannot be wrong (regulatory, medical, legal
-contexts).</p>
+<p>• You need every question attempted, and a person checks the
+answers.</p>
 <p>• You can afford 5+ seconds of latency and ~$0.20 per query.</p>
 <p>• The document has a clean TOC the full-fat model can parse. Test it
 on a sample first.</p>
-<p>• The asymmetric failure mode (abstain over fabricate) is worth
-paying for.</p>
+<p>• You have tested it on your own documents and it clearly beats a
+tuned baseline.</p>
 <p><strong>Reach for PageIndex · 5.4-mini when:</strong></p>
 <p>• You want PageIndex’s navigation properties without the full-fat
 cost.</p>
@@ -618,8 +638,9 @@ retrieval.</p>
 <p>The <strong>and</strong> option I’d recommend if you can afford it:
 send the same question to two pipelines (e.g. tuned 5.4-mini + emb-large
 and PageIndex 5.4) and only return the answer if they agree. On this
-eval that policy would have caught essentially every wrong answer.
-Pricey, but defensible for high-stakes use.</p>
+eval at least one wrong answer would still have got through: both gave
+nearly the same answer on Boeing’s tax rate, and both were marked wrong.
+Pricey, and it lowers the risk without removing it.</p>
 <hr />
 <h2 id="what-this-isnt">What this isn’t</h2>
 <p>54 questions across four finance documents. Be appropriately
@@ -785,35 +806,30 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a hr
 <p>The “say <em>Not in document</em>” instruction matters more than I’d
 realised. Without it both pipelines hallucinate noticeably more. The
 tuned baseline respects the instruction reliably (98% faithfulness); the
-naive one ignored it twelve times anyway.</p>
+naive one still gave eight answers the judge marked unfaithful.</p>
 <hr />
 <h2 id="the-takeaway">The takeaway</h2>
-<p>If you only remember one thing: <strong>a well-tuned baseline RAG is
-one question away from vectorless retrieval at 1/70th the cost.</strong>
+<p>If you only remember one thing: <strong>a well-tuned baseline RAG
+matches vectorless retrieval on this test at 1/70th the cost.</strong>
 Recursive separator splitting, smaller chunks, larger top-K, and the
 bigger embedding model close almost all of the accuracy gap, at the
 <em>same</em> per-query cost as the naive baseline.</p>
 <p>Where vectorless retrieval still wins, narrowly:</p>
 <ol type="1">
-<li><strong>The hardest single question.</strong> Of 54 questions,
-PageIndex 5.4 got exactly one more right than the best baseline. If that
-one question is a regulatory disclosure, you pay 70× for it.</li>
-<li><strong>Faithfulness <em>failure mode</em></strong>. PageIndex tends
-to <em>abstain</em> (“Not in document”) when its summaries didn’t
-surface the right node. Naive vector RAG tends to <em>invent
-specifics</em> - a $1.2B catastrophe loss, a $318B in T-Bills, a $5.80
-EPS. The asymmetry matters more in some domains than others.</li>
+<li><strong>Finding passages that embeddings miss.</strong> Both
+PageIndex variants found the Apple Intelligence passage. Six of the
+eight baselines did not.</li>
 <li><strong>Documents with strong, parseable structure</strong> - long
 10-Ks, contracts, policy docs.</li>
 </ol>
 <p>Where vectorless retrieval struggles:</p>
 <ol type="1">
-<li><strong>Cheap models can’t always parse the TOC.</strong> PageIndex
-with 5.4-mini failed entirely on AMD; with 5.4 it scored 100%. Whether
-that’s a feature or a bug depends on your budget.</li>
-<li><strong>Cost-sensitive deployments.</strong> $0.20 per query is fine
-for a regulatory copilot. It’s a non-starter for a high-volume support
-chatbot.</li>
+<li><strong>Cheap models can’t always parse the TOC.</strong> On AMD,
+5.4-mini could not build the tree until I added a fallback, and then
+scored 6/7. With 5.4 it worked first time and scored 7/7.</li>
+<li><strong>Cost-sensitive deployments.</strong> $0.20 per query may be
+fine for a low-volume internal tool. It’s a non-starter for a
+high-volume support chatbot.</li>
 <li><strong>Tree fragmentation.</strong> Boeing showed PageIndex losing
 to baselines because its 281-node tree was over-segmented.</li>
 </ol>
@@ -824,6 +840,9 @@ pipeline tends to fail?”</em></p>
 <p><em>Code, data and the per-question breakdown live in the repo. More
 of my work at <strong><a
 href="https://thejarvis.dev">thejarvis.dev</a></strong>.</em></p>
+<p><em>Updated December 2026: corrected the Apple Intelligence and
+Treasury Bills examples, the cost frontier, and the conclusions about
+how PageIndex fails. The scores have not changed.</em></p>
 <p><em>Built and benchmarked on 10 May 2026. <code>gpt-5.4</code> and
 <code>gpt-5.4-mini</code> for tree construction, retrieval, generation
 and judging. <code>text-embedding-3-small</code> and

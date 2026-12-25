@@ -32,7 +32,7 @@ I wanted to be honest about *which* axis of the baseline mattered. So instead of
 
 • **Embedding model**: `text-embedding-3-small` vs `text-embedding-3-large`
 
-That's eight baseline configurations — every cell of the matrix runs. Plus PageIndex with both `gpt-5.4-mini` and `gpt-5.4` doing the tree-build and navigation. **Ten pipelines total.**
+That's eight baseline configurations: every cell of the matrix runs. Plus PageIndex with both `gpt-5.4-mini` and `gpt-5.4` doing the tree-build and navigation. **Ten pipelines total.**
 
 ### Baseline RAG - what most of us reach for first
 
