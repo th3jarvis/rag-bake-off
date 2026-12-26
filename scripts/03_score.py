@@ -18,6 +18,7 @@ PIPELINES = [
     "pi_small", "pi_large",
     "bl_small", "bl_bn_ml", "bl_bn_fs", "bl_large",
     "bl_bt_ms", "bl_tuned", "bl_bt_fs", "bl_bt_fl",
+    "azs_vector", "azs_hybrid", "azs_semantic",
 ]
 PIPELINE_LABELS = {
     "pi_small":  "PageIndex 5.4-mini",
@@ -30,10 +31,15 @@ PIPELINE_LABELS = {
     "bl_tuned":  "Baseline tuned · 5.4-mini + emb-large",
     "bl_bt_fs":  "Baseline tuned · 5.4 + emb-small",
     "bl_bt_fl":  "Baseline tuned · 5.4 + emb-large",
+    "azs_vector":   "Azure AI Search vector, tuned",
+    "azs_hybrid":   "Azure AI Search hybrid, tuned",
+    "azs_semantic": "Azure AI Search hybrid + semantic ranker, tuned",
 }
 
 
 def pipeline_key(r: dict) -> str:
+    if r["pipeline"].startswith("azs_"):
+        return r["pipeline"]
     short = "pi" if r["pipeline"] == "pageindex" else "bl"
     return f"{short}_{r.get('config', 'small')}"
 
@@ -163,8 +169,10 @@ def main():
     print(f"\ntotal scored: {len(runs)}")
 
     docs = sorted({r["doc"] for r in runs})
-    md = ["# RAG bake-off — 4-pipeline comparison", ""]
-    md.append(f"**Documents:** {', '.join(docs)} ({len(runs)//4} questions × 4 pipelines)")
+    md = ["# RAG bake-off: pipeline comparison", ""]
+    n_q = len({(r["doc"], r["id"]) for r in runs})
+    n_p = len({pipeline_key(r) for r in runs})
+    md.append(f"**Documents:** {', '.join(docs)} ({n_q} questions x {n_p} pipelines)")
     md.append(f"**Judge:** {JUDGE_MODEL}")
     md.append("")
 

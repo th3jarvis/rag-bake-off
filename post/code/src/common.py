@@ -11,8 +11,11 @@ from pathlib import Path
 
 from openai import OpenAI
 
-KEY_PATH = Path("/Users/onyx/.secrets/openai_api_key")
-os.environ.setdefault("OPENAI_API_KEY", KEY_PATH.read_text().strip())
+# The key comes from the environment. Locally it is injected from 1Password:
+#   op run --env-file=config/secrets.op -- uv run python scripts/02_run_eval.py
+if not os.environ.get("OPENAI_API_KEY"):
+    raise SystemExit("OPENAI_API_KEY is not set. Run commands through "
+                     "'op run --env-file=config/secrets.op --' or export the key.")
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
