@@ -1,0 +1,12 @@
+# Azure AI Search retrieval for the bake-off. The admin key is read from the
+# AZURE_SEARCH_KEY environment variable, never from this file.
+endpoint: https://ragbakeoff-th3jarvis.search.windows.net
+index: bakeoff-tuned
+# Reuse the chunks of the best baseline (recursive 500/50) so only retrieval changes.
+chunk_config: tuned
+docs: [apple, berkshire, amd, boeing]
+top_k: 8
+# Candidates passed to the semantic ranker and to the vector leg of hybrid queries.
+candidates: 50
+semantic_config: default
+modes: [vector, hybrid, semantic]

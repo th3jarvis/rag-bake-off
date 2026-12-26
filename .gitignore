@@ -14,3 +14,6 @@ experiment/work/mlx_adapter/
 experiment/work/*.log
 
 # local secret paths are never committed
+
+# local 1Password reference file
+config/secrets.op
