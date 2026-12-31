@@ -1,19 +1,70 @@
-<h1 align="center">RAG bake-off on real 10-K filings</h1>
+<div align="center">
 
-<p align="center">Ten RAG pipelines on four SEC filings and 54 hand-checked questions: tuned chunk-and-embed RAG against vectorless PageIndex.</p>
+<h1>RAG bake-off on real 10-K filings</h1>
 
-<p align="center">
-  <a href="https://medium.com/data-science-collective/vectorless-rag-vs-every-flavour-of-vector-rag-a-head-to-head-on-real-10-ks-85a3f60f5754">Write-up</a> &nbsp;|&nbsp;
-  <a href="#headline">Headline</a> &nbsp;|&nbsp;
-  <a href="#azure-ai-search-rerun">Azure AI Search rerun</a> &nbsp;|&nbsp;
-  <a href="results/">Results</a>
+<p><b>Ten RAG pipelines on four SEC filings and 54 hand-checked questions: tuned chunk-and-embed RAG against vectorless PageIndex, then rerun on Azure AI Search.</b></p>
+
+<p>
+  <a href="https://medium.com/data-science-collective/vectorless-rag-vs-every-flavour-of-vector-rag-a-head-to-head-on-real-10-ks-85a3f60f5754"><img src="https://img.shields.io/badge/Medium-write--up-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium: write-up"></a>
+  <a href="results/comparison.md"><img src="https://img.shields.io/badge/Results-comparison-257de0?style=for-the-badge" alt="Results: comparison"></a>
+  <a href="#azure-ai-search-rerun"><img src="https://img.shields.io/badge/Azure%20AI%20Search-rerun-0078D4?style=for-the-badge" alt="Azure AI Search: rerun"></a>
+  <a href="post/"><img src="https://img.shields.io/badge/Post-charts-f47230?style=for-the-badge" alt="Post: charts"></a>
 </p>
+
+<p>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="python: 3.11+"></a>
+  <a href="#azure-ai-search-rerun"><img src="https://img.shields.io/badge/retrieval-FAISS%20and%20Azure%20AI%20Search-0078D4?style=flat-square" alt="retrieval: FAISS and Azure AI Search"></a>
+  <a href="#reproducing"><img src="https://img.shields.io/badge/secrets-1Password%20CLI-0094F5?style=flat-square&logo=1password&logoColor=white" alt="secrets: 1Password CLI"></a>
+  <a href="https://docs.astral.sh/uv/"><img src="https://img.shields.io/badge/deps-uv-DE5FE9?style=flat-square&logo=uv&logoColor=white" alt="deps: uv"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-yellow?style=flat-square" alt="licence: MIT"></a>
+</p>
+
+</div>
 
 <p align="center"><img src="assets/banner.png" width="100%" alt="rag-bake-off banner"></p>
 
 A ten-pipeline RAG bake-off on four real SEC filings (Apple FY2024, Berkshire 2024, AMD and Boeing FY2022), 54 hand-checked questions, scored by an LLM judge on correctness and faithfulness. It compares standard chunk-and-embed vector RAG against PageIndex (a vectorless, LLM-navigated table-of-contents tree), across a 2x2x2 matrix of chunking, answer model, and embedding model.
 
 The full write-up, with charts and the per-question failure cases, is in [`post/`](post/).
+
+- **Ten pipelines, four real filings, 54 hand-checked questions.** Apple FY2024, Berkshire 2024, AMD and Boeing FY2022, scored by an LLM judge on correctness and faithfulness.
+- **Tuned vector RAG: 50/54 correct and 53/54 faithful** at about $0.003 per question, with recursive 500-token chunks, top-8 and the larger embedding model.
+- **Vectorless PageIndex: 51/54, effectively a tie,** at roughly 70 times the cost and with lower faithfulness (83%).
+- **Azure AI Search changes nothing that matters.** Vector, hybrid and semantic-ranker retrieval all land within one question of FAISS, on the free tier.
+- **The gap is retrieval quality,** not the answer model.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A["Four 10-K filings"]:::data --> B["Chunk and embed<br>2 chunkers x 2 embedders"]:::train
+    B --> C["FAISS or<br>Azure AI Search"]:::azure
+    C --> D["Top-8 chunks"]:::train
+    A --> E["PageIndex<br>table-of-contents tree"]:::train
+    E --> F["LLM navigates<br>the tree"]:::train
+    D --> G["Answer model<br>one of two"]:::train
+    F --> G
+    G --> H["LLM judge<br>correct, faithful"]:::score
+    H --> I["results/comparison.md"]:::score
+    classDef data fill:#e8f1fd,stroke:#257de0,color:#0b1020
+    classDef train fill:#fff1e8,stroke:#f47230,color:#0b1020
+    classDef azure fill:#0078d4,stroke:#004e8c,color:#ffffff
+    classDef score fill:#e9f8ef,stroke:#2ea043,color:#0b1020
+```
+
+<p align="center"><em>Vector RAG and vectorless PageIndex answer the same 54 questions and are judged the same way.</em></p>
+
+## Contents
+
+- [Architecture](#architecture)
+- [Headline](#headline)
+- [Azure AI Search rerun](#azure-ai-search-rerun)
+- [Layout](#layout)
+- [Reproducing](#reproducing)
+- [Related](#related)
+- [Notes](#notes)
+- [Citation](#citation)
+- [Licence](#licence)
 
 ## Headline
 
@@ -62,6 +113,19 @@ A follow-on study takes the same questions and asks the other architectural ques
 ## Notes
 
 Regenerable binary artifacts (FAISS indexes, the intro video) are gitignored. The per-question scored runs are kept so the numbers are auditable without a rerun.
+
+## Citation
+
+If this work is useful to you, please cite the repository:
+
+```bibtex
+@misc{saikia2026_rag_bake_off,
+  author       = {Bhaskar Saikia},
+  title        = {RAG bake-off on real 10-K filings},
+  year         = {2026},
+  howpublished = {\url{https://github.com/th3jarvis/rag-bake-off}}
+}
+```
 
 ## Licence
 
