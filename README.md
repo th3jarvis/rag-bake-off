@@ -1,4 +1,15 @@
-# rag-bake-off
+<h1 align="center">RAG bake-off on real 10-K filings</h1>
+
+<p align="center">Ten RAG pipelines on four SEC filings and 54 hand-checked questions: tuned chunk-and-embed RAG against vectorless PageIndex.</p>
+
+<p align="center">
+  <a href="https://medium.com/data-science-collective/vectorless-rag-vs-every-flavour-of-vector-rag-a-head-to-head-on-real-10-ks-85a3f60f5754">Write-up</a> &nbsp;|&nbsp;
+  <a href="#headline">Headline</a> &nbsp;|&nbsp;
+  <a href="#azure-ai-search-rerun">Azure AI Search rerun</a> &nbsp;|&nbsp;
+  <a href="results/">Results</a>
+</p>
+
+<p align="center"><img src="assets/banner.png" width="100%" alt="rag-bake-off banner"></p>
 
 A ten-pipeline RAG bake-off on four real SEC filings (Apple FY2024, Berkshire 2024, AMD and Boeing FY2022), 54 hand-checked questions, scored by an LLM judge on correctness and faithfulness. It compares standard chunk-and-embed vector RAG against PageIndex (a vectorless, LLM-navigated table-of-contents tree), across a 2x2x2 matrix of chunking, answer model, and embedding model.
 
