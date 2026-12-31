@@ -42,7 +42,7 @@ flowchart LR
     C --> D["Top-8 chunks"]:::train
     A --> E["PageIndex<br>table-of-contents tree"]:::train
     E --> F["LLM navigates<br>the tree"]:::train
-    D --> G["Answer model<br>2 sizes"]:::train
+    D --> G["Answer model<br>one of two"]:::train
     F --> G
     G --> H["LLM judge<br>correct, faithful"]:::score
     H --> I["results/comparison.md"]:::score
